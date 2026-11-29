@@ -2,8 +2,8 @@
   "channel": "RTV",
   "date": "2026-11-30",
   "source": "kayo",
-  "fetchedAt": 1795957151884,
-  "fetchedAtIST": "29/11/2026, 6:29:11 pm",
+  "fetchedAt": 1795991471128,
+  "fetchedAtIST": "30/11/2026, 4:01:11 am",
   "events": [
     {
       "programTitle": "Raceday Review",
@@ -83,15 +83,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-11-29_SH059999130000_115889569416_2025-10-15T06:41:06Z_p30993149_b_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Flashback: Ballarat Cup",
+      "programTitle": "Racing Live",
       "episodeTitle": "",
-      "description": "As features racing returns to Ballarat, a reflection on some of the great editions of the Ballarat Cup.",
+      "description": "Features comprehensive coverage of some of the top horse racing events taking place in Australia and Hong Kong.",
       "scheduledDate": 1796000400000,
-      "duration": 60,
+      "duration": 315,
       "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Special, Horse racing, Documentary",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-11-30_SH036823310000_115890904428_2021-01-08T05:52:06Z_p19092350_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Series",
+      "genre": "Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-11-30_SH029317280000_112642301077_2019-10-09T21:00:41Z_p15322312_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Racing Live",
@@ -249,8 +249,8 @@
     },
     {
       "programTitle": "Champions",
-      "episodeTitle": "Lonhro",
-      "description": "The team take a look back at some horse racing champions, winners of multiple Melbourne Cups and millions of dollars in prize money.",
+      "episodeTitle": "Vo Rogue",
+      "description": "Looks at Vo Rogue, the daring front-running racehorse who captivated racing fans.",
       "scheduledDate": 1796042700000,
       "duration": 15,
       "parentalRating": "",
