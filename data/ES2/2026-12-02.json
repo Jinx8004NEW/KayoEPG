@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-02",
   "source": "kayo",
-  "fetchedAt": 1796020921638,
-  "fetchedAtIST": "30/11/2026, 12:12:01 pm",
+  "fetchedAt": 1796072011781,
+  "fetchedAtIST": "1/12/2026, 2:23:31 am",
   "events": [
     {
       "programTitle": "The Pat McAfee Show",
@@ -17,26 +17,26 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-01_SH048483860000_111648065422_2020-09-10T14:31:07Z_p18762527_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Baseball Tonight",
+      "programTitle": "The Point",
       "episodeTitle": "",
-      "description": "Major League Baseball highlights, news, and information show providing comprehensive season long coverage.",
+      "description": "Featuring all the latest news and stories from around the NHL.",
       "scheduledDate": 1796158800000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
-      "genre": "News, Baseball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-01_SH033235530000_112980364972_2026-08-10T19:26:00Z_p337588_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Hockey",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-01_SH040354190000_115369811488_2021-10-29T09:26:18Z_p20632879_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "College Football Live",
-      "episodeTitle": "",
-      "description": "Breaking news, analysis, features, roundtable discussions, and interviews covering all the latest events from the world of college football.",
+      "programTitle": "College Basketball",
+      "episodeTitle": "Georgia vs Boston College",
+      "description": "From Stegeman Coliseum in Athens, Ga.",
       "scheduledDate": 1796162400000,
-      "duration": 30,
+      "duration": 120,
       "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Football, News",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-01_SH033651660000_114502000521_2017-12-12T23:22:00Z_p221266_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-01_EP066460661631_116407433235_2026-10-24T22:40:20Z_GNLZZGG003TTBS1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Pardon the Interruption",
@@ -50,15 +50,37 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-01_SH032424080000_114840902253_2021-04-08T22:26:28Z_p186288_i_h8_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
+      "programTitle": "College Football Playoff: Top 25",
       "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "description": "College football's top teams are debated and discussed in anticipation of the College Football Playoff Selection Committee's first meeting. Rece Davis hosts with analysis from David Pollack, Joey Galloway, and Kirk Herbstreit.",
       "scheduledDate": 1796169600000,
-      "duration": 240,
+      "duration": 30,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH027575020000_116194687311_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH033458380000_116407433712_2019-10-15T18:00:31Z_p17487834_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "North Carolina vs Arkansas",
+      "description": "From the Smith Center in Chapel Hill, N.C.",
+      "scheduledDate": 1796171400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP066460661674_116407433383_2026-10-24T22:57:44Z_GNLZZGG003TTRWS/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Florida vs Duke",
+      "description": "Coverage of Men's college basketball games from the USA.",
+      "scheduledDate": 1796178600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP066460661695_116407433388_2026-10-25T01:51:27Z_GNLZZGG003TTLZY/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -72,6 +94,39 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH027575020000_116194687311_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "SportsCenter With Scott Van Pelt",
+      "episodeTitle": "",
+      "description": "Scott Van Pelt presents the day in sport through his unique perspective with highlights, special guests and his One Big Thing commentary.",
+      "scheduledDate": 1796185800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH034580420000_115578556198_2017-02-22T22:01:00Z_p13816005_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Georgia vs Boston College",
+      "description": "From Stegeman Coliseum in Athens, Ga.",
+      "scheduledDate": 1796189400000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP066460661631_116407433235_2026-10-24T22:40:20Z_GNLZZGG003TTBS1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "North Carolina vs Arkansas",
+      "description": "From the Smith Center in Chapel Hill, N.C.",
+      "scheduledDate": 1796194800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP066460661674_116407433383_2026-10-24T22:57:44Z_GNLZZGG003TTRWS/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
       "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
@@ -81,6 +136,39 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH027575020000_116194687311_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026-27: Minnesota Timberwolves vs LA Clippers",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1796200200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH035801090000_115013696310_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Chicago Bulls vs New York Knicks",
+      "description": "From the United Center in Chicago.",
+      "scheduledDate": 1796202000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP030658785790_116407433438_2026-09-02T20:05:41Z_GNLZZGG003M9GVQ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Florida vs Duke",
+      "description": "Coverage of Men's college basketball games from the USA.",
+      "scheduledDate": 1796209200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP066460661695_116407433388_2026-10-25T01:51:27Z_GNLZZGG003TTLZY/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -94,15 +182,59 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH027575020000_116194687311_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1796227200000,
-      "duration": 240,
+      "programTitle": "College Basketball",
+      "episodeTitle": "Louisville vs Texas",
+      "description": "From the KFC Yum! Center in Louisville, Ky.",
+      "scheduledDate": 1796214600000,
+      "duration": 90,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH027575020000_116194687311_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP066460661689_116407433046_2026-11-02T20:12:44Z_GNLZZGG003WDKRV/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Tennessee vs Florida State",
+      "description": "From Thompson-Boling Arena in Knoxville, Tenn.",
+      "scheduledDate": 1796220000000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_EP066460661659_116416741735_2026-10-24T22:53:46Z_GNLZZGG003TTNGR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026-27: Minnesota Timberwolves vs LA Clippers",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1796225400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH035801090000_115013696310_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Get Up",
+      "episodeTitle": "",
+      "description": "Mike Greenberg, Laura Rutledge and Jalen Rose discuss and analyse the latest news from the world of sports.",
+      "scheduledDate": 1796227200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "First Take",
+      "episodeTitle": "",
+      "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
+      "scheduledDate": 1796234400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, News, Debate",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-02_SH033280060000_108193810385_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
