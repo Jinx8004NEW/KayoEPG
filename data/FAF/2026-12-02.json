@@ -2,8 +2,8 @@
   "channel": "FAF",
   "date": "2026-12-02",
   "source": "kayo",
-  "fetchedAt": 1796072011753,
-  "fetchedAtIST": "1/12/2026, 2:23:31 am",
+  "fetchedAt": 1796136371879,
+  "fetchedAtIST": "1/12/2026, 8:16:11 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -212,7 +212,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103064/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-02_SH055209020000_116433390068_2026-12-01T07:08:48Z_p29187393_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
@@ -318,7 +318,7 @@
       "episodeTitle": "Round 1: Essendon Bombers v Hawthorn Hawks",
       "description": "Coverage of Round 1 played between Essendon Bombers and Hawthorn Hawks.",
       "scheduledDate": 1796234400000,
-      "duration": 120,
+      "duration": 150,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
