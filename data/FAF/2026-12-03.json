@@ -2,8 +2,8 @@
   "channel": "FAF",
   "date": "2026-12-03",
   "source": "kayo",
-  "fetchedAt": 1796136371879,
-  "fetchedAtIST": "1/12/2026, 8:16:11 pm",
+  "fetchedAt": 1796218644216,
+  "fetchedAtIST": "2/12/2026, 7:07:24 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -72,15 +72,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-02_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Classic AFL",
-      "episodeTitle": "2015 Round 1: Hawthorn v Geelong",
-      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "programTitle": "Footy Legends",
+      "episodeTitle": "Lewis",
+      "description": "Australian footy icons revisit iconic matches, career triumphs and life beyond the game.",
       "scheduledDate": 1796259600000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH067028820000_116506523780_2026-11-07T07:34:59Z_p34564338_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
@@ -96,19 +96,30 @@
     {
       "programTitle": "Best Games Ever",
       "episodeTitle": "2013 Round 14: Melbourne v Western Bulldogs",
-      "description": "Enjoy a selection of clashes from the game's past featuring memorable moments, great rivalries, inspirational performances and thrilling finishes.",
+      "description": "Highlights of the 2013 Round 14 played between Melbourne and Western Bulldogs.",
       "scheduledDate": 1796274000000,
-      "duration": 120,
+      "duration": 125,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Rugby league",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103064/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH034980260000_116397369911_2021-03-31T11:57:56Z_p18238950_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
       "episodeTitle": "2011 Prelim Final: Collingwood vs Hawthorn",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
       "scheduledDate": 1796281200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "2011 Prelim Final: Collingwood vs Hawthorn",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796281500000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
@@ -127,6 +138,17 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "Mini Match: 1971 Grand Final Hawthorn v St Kilda",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796288700000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "Open Mike Top 30",
       "episodeTitle": "Denis Pagan",
       "description": "Respected AFL journalist Mike Sheahan takes a trip down memory lane with his top 30 interviews with legends of the game.",
@@ -136,6 +158,17 @@
       "programType": "Series",
       "genre": "Australian rules football, Interview",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103064/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Open Mike Top 30",
+      "episodeTitle": "Denis Pagan",
+      "description": "Respected AFL journalist Mike Sheahan takes a trip down memory lane with his top 30 interviews with legends of the game.",
+      "scheduledDate": 1796290500000,
+      "duration": 33,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Australian rules football, Interview",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH038194500000_116256540148_2021-04-06T05:16:45Z_p19742105_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
@@ -150,9 +183,31 @@
     },
     {
       "programTitle": "Classic AFL",
+      "episodeTitle": "Best Games Ever: 2011 Preliminary Final, Collingwood Magpies vs Hawthorn Hawks",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796292480000,
+      "duration": 27,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
       "episodeTitle": "2012 Round 19: Adelaide Crows v Essendon Bombers",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
       "scheduledDate": 1796293800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "2012 Round 19: Adelaide Crows v Essendon Bombers",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796294100000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports non-event",
@@ -172,10 +227,32 @@
     },
     {
       "programTitle": "Classic AFL",
+      "episodeTitle": "1986 Elimination Final: Fitzroy v Essendon Bombers",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796295900000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
       "episodeTitle": "2000 Round 7 Adelaide v Port Adelaide",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
       "scheduledDate": 1796297400000,
       "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-03_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "2000 Round 7 Adelaide v Port Adelaide",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796297700000,
+      "duration": 25,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",

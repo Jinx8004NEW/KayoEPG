@@ -2,8 +2,8 @@
   "channel": "RTV",
   "date": "2026-12-03",
   "source": "kayo",
-  "fetchedAt": 1796136371903,
-  "fetchedAtIST": "1/12/2026, 8:16:11 pm",
+  "fetchedAt": 1796218644246,
+  "fetchedAtIST": "2/12/2026, 7:07:24 pm",
   "events": [
     {
       "programTitle": "Cup Dreaming - Grahame Begg",
@@ -116,26 +116,26 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-03_SH036823310000_115890904428_2021-01-08T05:52:06Z_p19092350_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Raceday Review",
-      "episodeTitle": "",
-      "description": "A look back at the action from events on the Australian horse racing calendar with analytics and in-depth reviews from the track.",
-      "scheduledDate": 1796268600000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Horse racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-03_SH029304380000_107969744569_2019-10-09T23:20:18Z_p15316396_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
       "programTitle": "Kingston Rule",
       "episodeTitle": "",
       "description": "A summary of the racing career of Melbourne Cup winner Kingston Rule, the fastest winner of the great race.",
-      "scheduledDate": 1796270400000,
+      "scheduledDate": 1796268600000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Horse racing",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-03_SH036567350000_116057116889_2020-11-09T18:20:17Z_p18994702_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Racing Live",
+      "episodeTitle": "",
+      "description": "Features comprehensive coverage of some of the top horse racing events taking place in Australia and Hong Kong.",
+      "scheduledDate": 1796270400000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-03_SH029317280000_112642301077_2019-10-09T21:00:41Z_p15322312_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Racing Live",

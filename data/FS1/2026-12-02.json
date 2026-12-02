@@ -2,8 +2,8 @@
   "channel": "FS1",
   "date": "2026-12-02",
   "source": "kayo",
-  "fetchedAt": 1796136371867,
-  "fetchedAtIST": "1/12/2026, 8:16:11 pm",
+  "fetchedAt": 1796218644156,
+  "fetchedAtIST": "2/12/2026, 7:07:24 pm",
   "events": [
     {
       "programTitle": "Test Cricket",
@@ -366,7 +366,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-02_EP046121590130_116407433054_2026-11-18T23:01:14Z_GNLZZGG003ZBZVH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-02_EP046121590130_116495061222_2026-11-18T23:01:14Z_GNLZZGG003ZBZVH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -381,14 +381,14 @@
     },
     {
       "programTitle": "One-Day International Cricket",
-      "episodeTitle": "South Africa vs Bangladesh",
-      "description": "From Buffalo Park in Eastern Cape, South Africa.",
+      "episodeTitle": "1st ODI: South Africa v Bangladesh",
+      "description": "After their success in the Test arena, the Proteas face Bangladesh in the first of three ODIs.",
       "scheduledDate": 1796235000000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-02_EP029804690384_116425419208_2026-11-15T16:47:44Z_GNLZZGG003XZ168/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-02_SH034583010000_115459994361_2026-03-24T13:16:18Z_p8509066_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
