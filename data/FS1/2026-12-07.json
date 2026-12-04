@@ -2,19 +2,30 @@
   "channel": "FS1",
   "date": "2026-12-07",
   "source": "kayo",
-  "fetchedAt": 1796378822473,
-  "fetchedAtIST": "4/12/2026, 3:37:02 pm",
+  "fetchedAt": 1796415927134,
+  "fetchedAtIST": "5/12/2026, 1:55:27 am",
   "events": [
     {
       "programTitle": "Cricket Stunts",
       "episodeTitle": "Border v Hadlee: 1985 First Test",
       "description": "Legends collide at the Gabba as Australia's Alan Border takes on New Zealand's best-ever bowler, Sir Richard Hadlee, in a series talked about for decades.",
       "scheduledDate": 1796581800000,
-      "duration": 90,
+      "duration": 60,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH049879290000_79093812306_2024-01-11T06:53:17Z_p26489997_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "",
+      "description": "Coverage and highlights from international test cricket matches.",
+      "scheduledDate": 1796585400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH033446590000_98978823590_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -26,6 +37,50 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "Border v Hadlee: 1985 Third Test",
+      "description": "Coverage and highlights from international test cricket matches.",
+      "scheduledDate": 1796589000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH033446590000_98978823590_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's Big Bash",
+      "episodeTitle": "Knockout: Melbourne Renegades v Brisbane Heat",
+      "description": "The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger.",
+      "scheduledDate": 1796592600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH033446640000_114747163399_2018-11-16T14:00:00Z_p13556473_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's Big Bash",
+      "episodeTitle": "Challenger: Perth Scorchers v Brisbane Heat",
+      "description": "The second-placed finishers in the WBBL take on the winner of the Knockout for a place in the final.",
+      "scheduledDate": 1796596200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH033446640000_114747163399_2018-11-16T14:00:00Z_p13556473_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's Big Bash",
+      "episodeTitle": "Final: Sydney Sixers v Perth Scorchers",
+      "description": "The champions are crowned in the climax to the 2026 WBBL campaign.",
+      "scheduledDate": 1796599800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH033446640000_114747163399_2018-11-16T14:00:00Z_p13556473_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

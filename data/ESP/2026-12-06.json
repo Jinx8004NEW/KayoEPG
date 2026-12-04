@@ -2,30 +2,30 @@
   "channel": "ESP",
   "date": "2026-12-06",
   "source": "kayo",
-  "fetchedAt": 1796378822523,
-  "fetchedAtIST": "4/12/2026, 3:37:02 pm",
+  "fetchedAt": 1796415927416,
+  "fetchedAtIST": "5/12/2026, 1:55:27 am",
   "events": [
     {
-      "programTitle": "College Football",
-      "episodeTitle": "Florida State vs Florida",
-      "description": "From Doak S. Campbell Stadium in Tallahassee, Fla.",
+      "programTitle": "College Football Scoreboard",
+      "episodeTitle": "",
+      "description": "Highlights and up to the minute scores during the college football season, with a look at the major storylines in the competition.",
       "scheduledDate": 1796500800000,
       "duration": 60,
       "parentalRating": "",
-      "programType": "Sports event",
+      "programType": "Sports non-event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-05_EP064738031578_116553993161_2026-06-21T10:16:27Z_GNLZZGG00373DCG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-05_SH033268260000_112437273027_2019-12-21T18:40:07Z_p629287_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "College Football",
+      "programTitle": "College Football Kickoff Show",
       "episodeTitle": "",
-      "description": "American college football action.",
+      "description": "",
       "scheduledDate": 1796504400000,
       "duration": 10,
       "parentalRating": "",
-      "programType": "Sports event",
+      "programType": "Sports non-event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-05_SH064738030000_116146722033_2021-12-22T16:16:53Z_p191261_i_h8_ag/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-05_SH041355040000_116613934069_2021-12-22T06:17:00Z_p8227294_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "College Football",
@@ -179,7 +179,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP029371132017_116553992756_2026-07-15T07:32:30Z_GNLZZGG0039LQ4Q/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP029371132017_116616935854_2026-07-15T07:32:30Z_GNLZZGG0039LQ4Q/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

@@ -2,19 +2,30 @@
   "channel": "ES2",
   "date": "2026-12-07",
   "source": "kayo",
-  "fetchedAt": 1796378822530,
-  "fetchedAtIST": "4/12/2026, 3:37:02 pm",
+  "fetchedAt": 1796415927421,
+  "fetchedAtIST": "5/12/2026, 1:55:27 am",
   "events": [
     {
-      "programTitle": "To Be Announced",
+      "programTitle": "College Football Final",
       "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "description": "Matt Barrie, Joey Galloway and Jesse Palmer take a look at the latest college football action, recapping the games and discussing the highlights.",
       "scheduledDate": 1796587200000,
-      "duration": 240,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-06_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-06_SH033308190000_116618440935_2018-01-20T00:41:00Z_p221262_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Arizona Cardinals vs Philadelphia Eagles",
+      "description": "From State Farm Stadium in Glendale, Ariz.",
+      "scheduledDate": 1796590800000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-06_EP029371132023_116618440957_2026-07-15T07:33:01Z_GNLZZGG0039QR1B/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
