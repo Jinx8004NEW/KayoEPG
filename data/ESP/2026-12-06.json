@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-06",
   "source": "kayo",
-  "fetchedAt": 1796320465885,
-  "fetchedAtIST": "3/12/2026, 11:24:25 pm",
+  "fetchedAt": 1796378822523,
+  "fetchedAtIST": "4/12/2026, 3:37:02 pm",
   "events": [
     {
       "programTitle": "College Football",
@@ -36,7 +36,150 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-05_EP064738033720_116553994086_2026-11-28T19:43:53Z_GNLZZGG003K9TM7/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-05_EP064738033720_116584219591_2026-11-28T19:43:53Z_GNLZZGG003K9TM7/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football Scoreboard",
+      "episodeTitle": "",
+      "description": "Highlights and up to the minute scores during the college football season, with a look at the major storylines in the competition.",
+      "scheduledDate": 1796515200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_SH033268260000_112437273027_2019-12-21T18:40:07Z_p629287_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Saban",
+      "episodeTitle": "The Process",
+      "description": "Amid high expectations, Nick Saban arrives in Alabama to rebuild the program using his \"process.\"",
+      "scheduledDate": 1796518800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP066455750001_116553992622_2026-10-22T19:25:38Z_p33978877_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Baylor vs Memphis",
+      "description": "From Paul and Alejandra Foster Pavilion in Waco, Texas.",
+      "scheduledDate": 1796522400000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP066460661836_116553994699_2026-10-25T05:02:37Z_GNLZZGG003TVJFH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1796527800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_SH066608350000_114796305168_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Melbourne United vs Brisbane Bullets",
+      "description": "From John Cain Arena in Melbourne, Victoria, Australia.",
+      "scheduledDate": 1796529600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP029269501456_116553993135_2026-10-23T20:01:27Z_GNLZZGG003TPJBG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Sydney Kings vs Perth Wildcats",
+      "description": "",
+      "scheduledDate": 1796536800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP029269501457_116553993577_2026-10-23T19:57:47Z_GNLZZGG003TPG70/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "ACC Championship: Wake Forest vs. Miami",
+      "description": "From Bank of America Stadium in Charlotte, N.C.",
+      "scheduledDate": 1796544000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP064738033721_116553355374_2026-11-23T04:43:49Z_GNLZZGG003ZSBDX/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "SEC Championship: Texas vs. Georgia",
+      "description": "From Mercedes-Benz Stadium in Atlanta.",
+      "scheduledDate": 1796551200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP064738033720_116584219591_2026-11-28T19:43:53Z_GNLZZGG003K9TM7/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "MAC Championship: Toledo vs. Buffalo",
+      "description": "From Ford Field in Detroit.",
+      "scheduledDate": 1796558400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP064738033722_116553994338_2026-11-28T10:45:53Z_GNLZZGG003K9CWR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1796565600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_SH033259060000_115863159434_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Sunday NFL Countdown",
+      "episodeTitle": "",
+      "description": "Samantha Ponder, with a team of analysts, introduces the features and directs the storylines associated with the day's games.",
+      "scheduledDate": 1796569200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_SH033308210000_116553993764_2019-09-06T20:20:11Z_p924452_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "CFP Selection Show",
+      "episodeTitle": "",
+      "description": "Teams, matchups, dates and times are announced for the 2026 12-team College Football Playoffs. Experts analyse the bracket and look at which teams are favoured to advance, why the committee chose the teams they did and why others were left out.",
+      "scheduledDate": 1796576400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, Sports talk, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_SH067493810000_116584374301_2026-11-24T19:25:17Z_p34567805_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "New York Giants vs San Francisco 49ers",
+      "description": "From MetLife Stadium in East Rutherford, N.J.",
+      "scheduledDate": 1796580000000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-06_EP029371132017_116553992756_2026-07-15T07:32:30Z_GNLZZGG0039LQ4Q/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

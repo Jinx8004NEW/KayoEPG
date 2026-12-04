@@ -1,0 +1,31 @@
+{
+  "channel": "FS1",
+  "date": "2026-12-07",
+  "source": "kayo",
+  "fetchedAt": 1796378822473,
+  "fetchedAtIST": "4/12/2026, 3:37:02 pm",
+  "events": [
+    {
+      "programTitle": "Cricket Stunts",
+      "episodeTitle": "Border v Hadlee: 1985 First Test",
+      "description": "Legends collide at the Gabba as Australia's Alan Border takes on New Zealand's best-ever bowler, Sir Richard Hadlee, in a series talked about for decades.",
+      "scheduledDate": 1796581800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH049879290000_79093812306_2024-01-11T06:53:17Z_p26489997_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1796587200000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-06_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

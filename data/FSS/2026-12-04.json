@@ -2,8 +2,8 @@
   "channel": "FSS",
   "date": "2026-12-04",
   "source": "kayo",
-  "fetchedAt": 1796320465877,
-  "fetchedAtIST": "3/12/2026, 11:24:25 pm",
+  "fetchedAt": 1796378822516,
+  "fetchedAtIST": "4/12/2026, 3:37:02 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -109,11 +109,11 @@
       "episodeTitle": "Nedbank Golf Challenge, First Round",
       "description": "From Gary Player Country Club in South Africa.",
       "scheduledDate": 1796374800000,
-      "duration": 330,
+      "duration": 270,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-04_EP040914080747_116523916776_2026-11-24T19:39:11Z_GNLZZGG003ZYNNK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-04_EP040914080747_116579401235_2026-11-24T19:39:11Z_GNLZZGG003ZYNNK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -125,6 +125,17 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-04_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Champions Golf",
+      "episodeTitle": "World Champions Cup, Day 2",
+      "description": "Elite golfers aged 50 and over compete in the PGA Tour's official senior tournament circuit.",
+      "scheduledDate": 1796391000000,
+      "duration": 450,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-04_SH051073670000_115412344384_2020-11-09T05:21:00Z_p18099468_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "PGA Tour Champions Golf",

@@ -2,8 +2,8 @@
   "channel": "FAF",
   "date": "2026-12-04",
   "source": "kayo",
-  "fetchedAt": 1796320465858,
-  "fetchedAtIST": "3/12/2026, 11:24:25 pm",
+  "fetchedAt": 1796378822496,
+  "fetchedAtIST": "4/12/2026, 3:37:02 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -183,9 +183,31 @@
     },
     {
       "programTitle": "Classic AFL",
+      "episodeTitle": "2009 Round 14: Geelong Cats v St Kilda Saints",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796378700000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-04_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
       "episodeTitle": "2003 Melbourne Demons v Hawthorn Hawks",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
       "scheduledDate": 1796380200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-04_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "2003 Melbourne Demons v Hawthorn Hawks",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796380500000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports non-event",
@@ -198,6 +220,17 @@
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
       "scheduledDate": 1796382000000,
       "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-04_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "1990 Quarterfinal: Collingwood vs West Coast",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1796382300000,
+      "duration": 25,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
