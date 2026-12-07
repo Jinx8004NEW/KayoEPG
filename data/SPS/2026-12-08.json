@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-08",
   "source": "kayo",
-  "fetchedAt": 1796625743838,
-  "fetchedAtIST": "7/12/2026, 12:12:23 pm",
+  "fetchedAt": 1796678925077,
+  "fetchedAtIST": "8/12/2026, 2:58:45 am",
   "events": [
     {
       "programTitle": "MotoGP Racing",
@@ -28,26 +28,114 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-07_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1796688000000,
-      "duration": 240,
+      "programTitle": "Pro Bull Riding",
+      "episodeTitle": "Hawkesbury",
+      "description": "The best bull riders in Australia and the world compete for prize money on the professional bull riding circuit.",
+      "scheduledDate": 1796677200000,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Bull riding",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-07_SH029446100000_108472165776_2018-05-25T09:42:00Z_p15394895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1796702400000,
-      "duration": 240,
+      "programTitle": "Auto Racing",
+      "episodeTitle": "Shannons SpeedSeries: Round 1 - Phillip Island, Day 1",
+      "description": "Coverage of motor racing events.",
+      "scheduledDate": 1796680800000,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-07_SH031965880000_112449921438_2024-07-02T08:13:30Z_p334889_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Auto Racing",
+      "episodeTitle": "Shannons SpeedSeries: Round 1 - Phillip Island, Day 2",
+      "description": "Coverage of motor racing events.",
+      "scheduledDate": 1796684400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-07_SH031965880000_112449921438_2024-07-02T08:13:30Z_p334889_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Asian Le Mans Series Highlights",
+      "episodeTitle": "France",
+      "description": "Highlights of the Asian Le Mans Series, where professional drivers compete against each other to win the title.",
+      "scheduledDate": 1796688000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH067404190000_116707817032_2025-03-11T08:43:36Z_p27274760_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIA Formula 2 Championship",
+      "episodeTitle": "Round 14: Yas Island, Feature Race",
+      "description": "From Yas Marina Circuit in Yas Island, Abu Z¸aby, United Arab Emirates.",
+      "scheduledDate": 1796691600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_EP033280150286_116613933676_2026-09-11T09:35:02Z_GNLZZGG003NZJBT/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Formula 1",
+      "episodeTitle": "Abu Dhabi Grand Prix",
+      "description": "From Yas Marina Circuit in Yas Island, Abu Z¸aby, United Arab Emirates.",
+      "scheduledDate": 1796695200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_EP027326820900_116613934276_2026-11-06T21:24:51Z_GNLZZGG003X5L2H/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Formula 1 Chequered Flag",
+      "episodeTitle": "Abu Dhabi Grand Prix",
+      "description": "A recap of all the Formula 1 racing action, featuring highlights and analysis.",
+      "scheduledDate": 1796702400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH038537820000_108756450962_2020-03-11T21:20:06Z_p17998973_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ted's Notebook",
+      "episodeTitle": "Abu Dhabi Grand Prix: Race",
+      "description": "Ted Kravitz gives an exciting behind-the-scenes look at the world of Formula 1.",
+      "scheduledDate": 1796706000000,
+      "duration": 35,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Auto racing, Motorsports",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH038161890000_106370532176_2021-03-17T07:49:14Z_p9739735_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Formula 1",
+      "episodeTitle": "Australian Grand Prix: Race",
+      "description": "Features all the action and highlights from Formula 1 racing.",
+      "scheduledDate": 1796708100000,
+      "duration": 122,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Motorsports, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH035915380000_116503051908_2023-09-29T11:04:19Z_p8544413_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Tim Tszyu vs Errol Spence Jr",
+      "description": "All the boxing action.",
+      "scheduledDate": 1796715420000,
+      "duration": 28,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -59,6 +147,83 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Main Event",
+      "episodeTitle": "2023 Tszyu v Mendoza",
+      "description": "Tim Tszyu defends his WBO super-welterweight title against Brian Mendoza in a high-stakes Gold Coast showdown.",
+      "scheduledDate": 1796717100000,
+      "duration": 29,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH040762160000_109848028169_2021-11-29T03:07:43Z_p20931271_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "IBF Welterweight Title Eliminator : Liam Paro v David Papot",
+      "description": "All the boxing action.",
+      "scheduledDate": 1796718840000,
+      "duration": 29,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Lewis Crocker vs. Liam Paro",
+      "description": "All the boxing action.",
+      "scheduledDate": 1796720580000,
+      "duration": 29,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Kostya Tszyu vs Sharmba Mitchell 1",
+      "description": "From 3 February 2001.",
+      "scheduledDate": 1796722320000,
+      "duration": 28,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Boxing, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH034907390000_115409720646_2026-09-15T17:36:34Z_p343934_i_h8_ak/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "2000: Kosta Tszyu v Julio Cesar Chavez",
+      "description": "From July 29th, 2000 in Phoenix, Arizona, United States.",
+      "scheduledDate": 1796724000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Boxing, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH034907390000_115409720646_2026-09-15T17:36:34Z_p343934_i_h8_ak/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Tim Tszyu vs Errol Spence Jr",
+      "description": "All the boxing action.",
+      "scheduledDate": 1796725800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Tennis Premier League",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1796727600000,
+      "duration": 360,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Tennis",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH061966980000_116707816952_2025-04-28T04:13:36Z_p26310471_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -81,6 +246,17 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH027575020000_116438541919_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "European PGA Tour Highlights",
+      "episodeTitle": "Australian PGA Championship, Final Round",
+      "description": "All the action and highlights from European Tour golf.",
+      "scheduledDate": 1796749200000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-08_SH037026900000_116144711277_2022-09-05T13:56:59Z_p9656797_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
