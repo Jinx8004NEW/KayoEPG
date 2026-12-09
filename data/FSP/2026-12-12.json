@@ -1,0 +1,53 @@
+{
+  "channel": "FSP",
+  "date": "2026-12-12",
+  "source": "kayo",
+  "fetchedAt": 1796810656577,
+  "fetchedAtIST": "9/12/2026, 3:34:16 pm",
+  "events": [
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Knockout: Hobart Hurricanes v Melbourne Stars",
+      "description": "Third meets fourth in a Big Bash League Knockout. A spot in the Challenger is up for grabs here as the loser of the Qualifier awaits.",
+      "scheduledDate": 1797013800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Challenger: Sydney Sixers v Hobart Hurricanes",
+      "description": "A place in the Big Bash League final is on the line as the Knockout winner faces the loser of the Qualifier in the Challenger.",
+      "scheduledDate": 1797017400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's Big Bash",
+      "episodeTitle": "Final: Sydney Sixers v Perth Scorchers",
+      "description": "The champions are crowned in the climax to the 2026 WBBL campaign.",
+      "scheduledDate": 1797021000000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033446640000_116665672479_2018-11-16T14:00:00Z_p13556473_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's T20 Cricket",
+      "episodeTitle": "New Zealand vs Bangladesh",
+      "description": "Saxton Oval",
+      "scheduledDate": 1797031800000,
+      "duration": 270,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_EP034350490284_116743201099_2026-11-22T13:49:54Z_GNLZZGG003ZS1S3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
