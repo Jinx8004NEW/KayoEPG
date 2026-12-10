@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-11",
   "source": "kayo",
-  "fetchedAt": 1796869934683,
-  "fetchedAtIST": "10/12/2026, 8:02:14 am",
+  "fetchedAt": 1796930282564,
+  "fetchedAtIST": "11/12/2026, 12:48:02 am",
   "events": [
     {
       "programTitle": "MotoGP Racing",
@@ -142,7 +142,18 @@
       "episodeTitle": "Miami Grand Prix: Race",
       "description": "Pole-sitter Kimi Antonelli seeks a third consecutive Mercedes win; McLaren and Ferrari bring upgrades to challenge the Silver Arrows amid wet weather forecasts.",
       "scheduledDate": 1796963400000,
-      "duration": 60,
+      "duration": 58,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Motorsports, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-11_SH035915380000_116503051908_2023-09-29T11:04:19Z_p8544413_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Formula 1",
+      "episodeTitle": "Miami Grand Prix: Race",
+      "description": "Pole-sitter Kimi Antonelli seeks a third consecutive Mercedes win; McLaren and Ferrari bring upgrades to challenge the Silver Arrows amid wet weather forecasts.",
+      "scheduledDate": 1796966880000,
+      "duration": 123,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Motorsports, Auto racing",
@@ -165,6 +176,17 @@
       "description": "Fox Sports reporters take a look at the UFC results, previews, and news from the previous UFC Fight Week.",
       "scheduledDate": 1796974200000,
       "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Sports talk, Mixed martial arts, Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-11_SH028549290000_114483146878_2024-01-18T22:33:02Z_p14982509_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Fight Week",
+      "episodeTitle": "UFC 335",
+      "description": "Fox Sports reporters take a look at the UFC results, previews, and news from the previous UFC Fight Week.",
+      "scheduledDate": 1796974260000,
+      "duration": 29,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Sports talk, Mixed martial arts, Boxing",
