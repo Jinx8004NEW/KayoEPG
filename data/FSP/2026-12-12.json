@@ -2,8 +2,8 @@
   "channel": "FSP",
   "date": "2026-12-12",
   "source": "kayo",
-  "fetchedAt": 1796810656577,
-  "fetchedAtIST": "9/12/2026, 3:34:16 pm",
+  "fetchedAt": 1796869934679,
+  "fetchedAtIST": "10/12/2026, 8:02:14 am",
   "events": [
     {
       "programTitle": "Big Bash",
@@ -48,6 +48,116 @@
       "programType": "Sports event",
       "genre": "Cricket",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_EP034350490284_116743201099_2026-11-22T13:49:54Z_GNLZZGG003ZS1S3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Qualifier: Perth Scorchers v Sydney Sixers",
+      "description": "In the Big Bash League Qualifier, the top two in the table compete for automatic progression to the final. The loser here will get a second chance to advance in the Challenger.",
+      "scheduledDate": 1797048000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Knockout: Hobart Hurricanes v Melbourne Stars",
+      "description": "Third meets fourth in a Big Bash League Knockout. A spot in the Challenger is up for grabs here as the loser of the Qualifier awaits.",
+      "scheduledDate": 1797051600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Challenger: Sydney Sixers v Hobart Hurricanes",
+      "description": "A place in the Big Bash League final is on the line as the Knockout winner faces the loser of the Qualifier in the Challenger.",
+      "scheduledDate": 1797055200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Final: Perth Scorchers v Sydney Sixers",
+      "description": "Putting an end to the reign of the Hurricanes, Steve Smith and the Sixers are rewarded with a trip to Perth to compete for the 25-26 BBL crown against the table-topping Scorchers.",
+      "scheduledDate": 1797058800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Pre Game: Melbourne Renegades vs Perth Scorchers",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797062400000,
+      "duration": 70,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Melbourne Renegades vs Perth Scorchers",
+      "description": "From Marvel Stadium in Melbourne, Australia.",
+      "scheduledDate": 1797066600000,
+      "duration": 230,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_EP029260530761_116745871924_2026-12-08T13:57:22Z_GNLZZGG003KZFY2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Keepin' It Cricket",
+      "episodeTitle": "",
+      "description": "Adam, Alyssa and Hadds preview the New Zealand Test series, discuss selection calls and tackle the latest cricket talking points.",
+      "scheduledDate": 1797080400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH065972560000_115920270230_2026-10-23T19:38:09Z_p34015117_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WBBL Mini",
+      "episodeTitle": "Final: Sydney Sixers vs Perth Scorchers",
+      "description": "The latest highlights, reaction and analysis of the biggest sports stories from Australia and around the world.",
+      "scheduledDate": 1797084000000,
+      "duration": 25,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH048957470000_114999026223_2023-10-11T04:14:19Z_p25853183_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ILT20",
+      "episodeTitle": "Abu Dhabi Knight Riders vs Desert Vipers",
+      "description": "From Dubai International Cricket Stadium in Dubai, United Arab Emirates.",
+      "scheduledDate": 1797085500000,
+      "duration": 225,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_EP046121590144_116743200198_2026-11-20T22:52:54Z_GNLZZGG003ZMZQT/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Renegades v Perth Scorchers",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797099000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "channel": "RTV",
   "date": "2026-12-11",
   "source": "kayo",
-  "fetchedAt": 1796810656593,
-  "fetchedAtIST": "9/12/2026, 3:34:16 pm",
+  "fetchedAt": 1796869934758,
+  "fetchedAtIST": "10/12/2026, 8:02:14 am",
   "events": [
     {
       "programTitle": "Better Loosen Up Tribute",
@@ -72,11 +72,22 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-10_SH059999130000_115889569416_2025-10-15T06:41:06Z_p30993149_b_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "Kingmaker",
+      "episodeTitle": "",
+      "description": "Gavin Bedggood takes viewers inside the spring campaign for his mighty stallion, Kingswood, with an international Group 1 tilt in the Hong Kong Vase next on the agenda.",
+      "scheduledDate": 1796950800000,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-11_SH067471620000_116604983766_2026-12-03T07:21:53Z_p34772631_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "Racing Live",
       "episodeTitle": "",
       "description": "Features comprehensive coverage of some of the top horse racing events taking place in Australia and Hong Kong.",
-      "scheduledDate": 1796950800000,
-      "duration": 345,
+      "scheduledDate": 1796951700000,
+      "duration": 330,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Horse racing",
