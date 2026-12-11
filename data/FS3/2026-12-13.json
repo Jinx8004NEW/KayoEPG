@@ -2,9 +2,20 @@
   "channel": "FS3",
   "date": "2026-12-13",
   "source": "kayo",
-  "fetchedAt": 1796930282550,
-  "fetchedAtIST": "11/12/2026, 12:48:02 am",
+  "fetchedAt": 1796983176386,
+  "fetchedAtIST": "11/12/2026, 3:29:36 pm",
   "events": [
+    {
+      "programTitle": "PGA Tour Golf",
+      "episodeTitle": "Grant Thornton Invitational, Second Round",
+      "description": "From Tiburon Golf Club in Naples, Fla.",
+      "scheduledDate": 1797102000000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-12_EP030899371018_116850408705_2024-12-02T20:53:41Z_p28795782_b_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
     {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
@@ -15,6 +26,127 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-12_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Tim Tszyu vs Errol Spence Jr",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797112800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-12_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Main Event",
+      "episodeTitle": "2023 Tszyu v Mendoza",
+      "description": "Tim Tszyu defends his WBO super-welterweight title against Brian Mendoza in a high-stakes Gold Coast showdown.",
+      "scheduledDate": 1797114600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-12_SH040762160000_109848028169_2021-11-29T03:07:43Z_p20931271_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "No Limit Boxing",
+      "episodeTitle": "2023: Tim Tszyu vs Tony Harrison",
+      "description": "Brings the biggest fights and the best boxers by delivering world-class events to the fans.",
+      "scheduledDate": 1797116400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103070/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Main Event",
+      "episodeTitle": "2025 Tszyu v Spencer",
+      "description": "Tim Tszyu is back in the hunt, facing a dangerous test in Joey Spencer.",
+      "scheduledDate": 1797118200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-12_SH040762160000_109848028169_2021-11-29T03:07:43Z_p20931271_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Tim Tszyu vs. Erislandy Lara - Prelims",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797120000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-13_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Challenger PGA Tour of Australasia",
+      "episodeTitle": "Victorian PGA Championship, Final Round",
+      "description": "",
+      "scheduledDate": 1797127200000,
+      "duration": 300,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103070/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 The Open Official Film",
+      "episodeTitle": "",
+      "description": "Relive an unforgettable week at the Royal Birkdale Golf Club.",
+      "scheduledDate": 1797145200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-13_SH066540960000_116880936869_2026-10-31T07:20:24Z_p34323455_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "AfrAsia Bank Mauritius Open, Final Round",
+      "description": "From Mont Choisy Le Golf in Grand Baie, Rivière du Rempart, Mauritius.",
+      "scheduledDate": 1797148800000,
+      "duration": 300,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-13_EP040914080753_116881741939_2026-11-24T19:40:21Z_GNLZZGG003ZYNL1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "How Good is Golf",
+      "episodeTitle": "",
+      "description": "Paul Gow talks everything golf, taking people through the greatest game of all, showing them how to play, where to play and what equipment to use.",
+      "scheduledDate": 1797166800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-13_SH047697570000_112826563949_2026-01-16T17:55:26Z_p24911210_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Golf",
+      "episodeTitle": "Grant Thornton Invitational, Final Round",
+      "description": "From Tiburon Golf Club in Naples, Fla.",
+      "scheduledDate": 1797168600000,
+      "duration": 270,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-13_EP030899371019_116879349328_2024-12-02T20:53:41Z_p28795789_b_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Golf",
+      "episodeTitle": "Grant Thornton Invitational, Final Round",
+      "description": "From Tiburon Golf Club in Naples, Fla.",
+      "scheduledDate": 1797184800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-13_EP030899371019_116879349328_2024-12-02T20:53:41Z_p28795789_b_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "channel": "ESP",
+  "date": "2026-12-14",
+  "source": "kayo",
+  "fetchedAt": 1796983176411,
+  "fetchedAtIST": "11/12/2026, 3:29:36 pm",
+  "events": [
+    {
+      "programTitle": "In Depth With Graham Bensinger",
+      "episodeTitle": "Steve Young",
+      "description": "Steve Young reflects on his early days in the NFL and reveals his anxiety when stepping into Joe Montana's shoes. He also opens up about his upbringing as one of the few Mormon families in Greenwich, Connecticut and how his father instilled a strong work ethic that shaped his career.",
+      "scheduledDate": 1797195600000,
+      "duration": 25,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Sports talk, Interview",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH033308670000_112801614915_2026-01-13T18:05:19Z_p8178298_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "San Francisco 49ers vs Los Angeles Rams",
+      "description": "Live from Levi's Stadium. Start time: 8:30am AEDT.",
+      "scheduledDate": 1797197100000,
+      "duration": 185,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP029371132038_116837637138_2026-07-15T07:33:11Z_GNLZZGG0039QNDL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

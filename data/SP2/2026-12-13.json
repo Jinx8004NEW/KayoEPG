@@ -2,8 +2,8 @@
   "channel": "SP2",
   "date": "2026-12-13",
   "source": "kayo",
-  "fetchedAt": 1796930282546,
-  "fetchedAtIST": "11/12/2026, 12:48:02 am",
+  "fetchedAt": 1796983176382,
+  "fetchedAtIST": "11/12/2026, 3:29:36 pm",
   "events": [
     {
       "programTitle": "NRL",
@@ -59,6 +59,215 @@
       "programType": "Sports event",
       "genre": "Playoff sports, Rugby league, Rugby",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-12_EP031720961247_116845471966_2026-09-27T13:42:48Z_GNLZZGG003PYM7N/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "International Rugby League",
+      "episodeTitle": "2012: Australia vs New Zealand",
+      "description": "Coverage of all the action from international rugby league matches.",
+      "scheduledDate": 1797120000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH033508240000_116845344813_2019-10-16T13:00:30Z_p8325101_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Classic Match",
+      "episodeTitle": "2022 Round 19: North Queensland Cowboys v Wests Tigers",
+      "description": "Re-live some of the best rugby league clashes from the Premiership's past.",
+      "scheduledDate": 1797123600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH034822800000_100794011205_2020-04-08T22:50:08Z_p18168517_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Classic Match",
+      "episodeTitle": "2014 Round 17: St. George Illawarra Dragons v North Queensland Cowboys",
+      "description": "Highlights of Round 17 of the 2014 match played between St George Illawarra Dragons and North Queensland Cowboys.",
+      "scheduledDate": 1797127200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH034822800000_100794011205_2020-04-08T22:50:08Z_p18168517_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Classic Match",
+      "episodeTitle": "2004 Preliminary Final: Sydney Roosters v North Queensland Cowboys",
+      "description": "Re-live some of the best rugby league clashes from the Premiership's past.",
+      "scheduledDate": 1797130800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby, Classic sport event, Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH034822800000_100794011205_2020-04-08T22:50:08Z_p18168517_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Classic Match",
+      "episodeTitle": "2016 Round 13: South Sydney Rabbitohs v Gold Coast Titans",
+      "description": "Re-live some of the best rugby league clashes from the Premiership's past.",
+      "scheduledDate": 1797134400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH034822800000_100794011205_2020-04-08T22:50:08Z_p18168517_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Classic Match",
+      "episodeTitle": "2017 Round 5: Sydney Roosters v Manly Sea Eagles",
+      "description": "Re-live some of the best rugby league clashes from the Premiership's past.",
+      "scheduledDate": 1797138000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH034822800000_100794011205_2020-04-08T22:50:08Z_p18168517_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Greatest Test Matches",
+      "episodeTitle": "2018 Australia v Tonga",
+      "description": "A preview of the thrilling 2018 match between Australia and Tonga.",
+      "scheduledDate": 1797141600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH053177030000_100906053540_2025-10-15T06:38:51Z_p28430202_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Speedsters",
+      "episodeTitle": "Brett Mullins: 1994 Round 18, Newcastle Knights vs Canberra Raiders",
+      "description": "Showcases the fastest talents in the NRL, highlighting incredible plays and unbelievable runs.",
+      "scheduledDate": 1797145200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103065/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Speedsters",
+      "episodeTitle": "Rhys Wesser",
+      "description": "Showcases the fastest talents in the NRL, highlighting incredible plays and unbelievable runs.",
+      "scheduledDate": 1797148800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103065/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Speedsters",
+      "episodeTitle": "Jason Saab: 2021 Round 16, Canterbury Bankstown Bulldogs vs Manly-Warringah Sea Eagles",
+      "description": "Showcases the fastest talents in the NRL, highlighting incredible plays and unbelievable runs.",
+      "scheduledDate": 1797152400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103065/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Speedsters",
+      "episodeTitle": "Darren Albert: 2003 Round 3, Newcastle Knights vs Wests Tigers",
+      "description": "Showcases the fastest talents in the NRL, highlighting incredible plays and unbelievable runs.",
+      "scheduledDate": 1797156000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103065/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Speedsters",
+      "episodeTitle": "Hamiso Tabuai-Fidow",
+      "description": "Showcases the fastest talents in the NRL, highlighting incredible plays and unbelievable runs.",
+      "scheduledDate": 1797159600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103065/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Rugby League Rewind",
+      "episodeTitle": "1978: Australia v New Zealand, 3rd Test",
+      "description": "A journey back to some of the most historic moments in rugby league history.",
+      "scheduledDate": 1797163200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_SH035309220000_101997306219_2020-06-04T05:30:16Z_p18385895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Parramatta Eels vs Canterbury-Bankstown Bulldogs",
+      "description": "From CommBank Stadium in Parramatta, New South Wales, Australia.",
+      "scheduledDate": 1797166800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_EP031720961089_116845471930_2026-03-10T22:37:10Z_GNLZZGG0030F777/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Wests Tigers vs Canberra Raiders",
+      "description": "From Leichhardt Oval in Leichhardt, New South Wales, Australia.",
+      "scheduledDate": 1797170400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_EP031720961090_116845471963_2026-03-11T06:41:48Z_GNLZZGG0030HDEN/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "North Queensland Cowboys vs Cronulla-Sutherland Sharks",
+      "description": "From Queensland Country Bank Stadium in Townsville, Queensland, Australia.",
+      "scheduledDate": 1797174000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_EP031720961091_116845471735_2026-03-11T08:50:59Z_GNLZZGG0030J7KP/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Brisbane Broncos vs Canterbury-Bankstown Bulldogs",
+      "description": "From Suncorp Stadium in Milton, Queensland, Australia.",
+      "scheduledDate": 1797177600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_EP031720961092_116845472270_2026-03-11T08:51:13Z_GNLZZGG0030J9V4/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "St. George Illawarra Dragons vs Sydney Roosters",
+      "description": "From Allianz Stadium in Sydney.",
+      "scheduledDate": 1797181200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_EP031720961093_116844528574_2026-03-11T04:26:22Z_GNLZZGG0030GQ1V/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "New Zealand Warriors vs Dolphins",
+      "description": "From Sky Stadium in Wellington, New Zealand.",
+      "scheduledDate": 1797184800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-13_EP031720961094_116845471725_2026-03-11T08:50:55Z_GNLZZGG0030JDNC/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
