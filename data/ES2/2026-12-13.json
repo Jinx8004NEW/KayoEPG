@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-13",
   "source": "kayo",
-  "fetchedAt": 1796983176415,
-  "fetchedAtIST": "11/12/2026, 3:29:36 pm",
+  "fetchedAt": 1797052746563,
+  "fetchedAtIST": "12/12/2026, 10:49:06 am",
   "events": [
     {
       "programTitle": "College Football Scoreboard",
@@ -28,6 +28,28 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-12_SH033422280000_111816992655_2024-05-17T01:23:08Z_p191278_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "College Basketball Scoreboard",
+      "episodeTitle": "",
+      "description": "All the coverage of the best highlights, moments, and game-play analysis from the world of college basketball.",
+      "scheduledDate": 1797105600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-12_SH033626130000_116888367024_2020-03-09T08:15:08Z_p221222_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Kentucky vs Louisville",
+      "description": "From Rupp Arena in Lexington, Ky.",
+      "scheduledDate": 1797109200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-12_EP066460662180_116887465143_2026-10-26T01:57:09Z_GNLZZGG003TYG91/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "In Depth With Graham Bensinger",
       "episodeTitle": "",
       "description": "Renowned journalist Graham Bensinger interviews some of the biggest names in sports, discussing their lives and careers and some controversial topics.",
@@ -39,26 +61,48 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-12_SH033308670000_112801614915_2026-01-13T18:05:19Z_p8178298_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "NBA Basketball",
+      "programTitle": "SportsCenter",
       "episodeTitle": "",
-      "description": "All the latest basketball action from the NBA.",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
       "scheduledDate": 1797116400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-12_SH033259060000_115863159434_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Heisman Trophy Ceremony",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797120000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH067634160000_116887465130_2026-12-11T06:42:48Z_p34846201_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Tip-Off",
+      "episodeTitle": "",
+      "description": "Sports Broadcasting Hall of Famer Ernie Johnson hosts with analysts Charles Barkley, Shaquille O'Neal and Kenny Smith.",
+      "scheduledDate": 1797123600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH061297720000_116888367055_2026-06-05T22:05:12Z_p267533_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Miami Heat vs New York Knicks",
+      "description": "From Kaseya Center in Miami.",
+      "scheduledDate": 1797125400000,
       "duration": 150,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-12_SH030658780000_113072568368_2022-04-15T12:55:40Z_p191276_i_h8_af/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "In Depth With Graham Bensinger",
-      "episodeTitle": "",
-      "description": "Renowned journalist Graham Bensinger interviews some of the biggest names in sports, discussing their lives and careers and some controversial topics.",
-      "scheduledDate": 1797125400000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Series",
-      "genre": "Sports talk, Interview",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH033308670000_112801614915_2026-01-13T18:05:19Z_p8178298_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_EP030658785813_116896567003_2026-09-02T22:50:41Z_GNLZZGG003M9RGT/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NHL Hockey",
@@ -72,37 +116,125 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH033422280000_111816992655_2024-05-17T01:23:08Z_p191278_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
+      "programTitle": "Inside the NBA",
       "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "description": "Sports Broadcasting Hall of Famer Ernie Johnson hosts Inside the NBA with analysts Charles Barkley, Shaquille O'Neal and Kenny Smith.",
       "scheduledDate": 1797134400000,
-      "duration": 240,
+      "duration": 30,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH061081850000_116887484022_2025-11-20T15:55:04Z_p248610_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
+      "programTitle": "Inside the NBA",
       "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "description": "Sports Broadcasting Hall of Famer Ernie Johnson hosts Inside the NBA with analysts Charles Barkley, Shaquille O'Neal and Kenny Smith.",
+      "scheduledDate": 1797136200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH061081850000_116887484022_2025-11-20T15:55:04Z_p248610_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Cricket Celebration Bowl: Prairie View A&M vs. South Carolina State",
+      "description": "From Mercedes-Benz Stadium in Atlanta.",
+      "scheduledDate": 1797138000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH064738030000_116146722033_2021-12-22T16:16:53Z_p191261_i_h8_ag/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Heisman Trophy Ceremony",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797145200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH067634160000_116887465130_2026-12-11T06:42:48Z_p34846201_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN FC",
+      "episodeTitle": "",
+      "description": "ESPN FC brings you a round-up of the latest news from the world of football, including in-depth analysis and exclusive interviews.",
       "scheduledDate": 1797148800000,
-      "duration": 240,
+      "duration": 30,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Series",
+      "genre": "Soccer, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1797163200000,
-      "duration": 240,
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026-27: New York Knicks at Miami Heat",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1797150600000,
+      "duration": 30,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "St. John's vs Alabama",
+      "description": "From Legacy Arena in Birmingham, Ala.",
+      "scheduledDate": 1797152400000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_EP066460662174_116887465127_2026-12-09T23:32:40Z_GNLZZGG003KEXH2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Kentucky vs Louisville",
+      "description": "From Rupp Arena in Lexington, Ky.",
+      "scheduledDate": 1797157800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_EP066460662180_116887465143_2026-10-26T01:57:09Z_GNLZZGG003TYG91/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Miami vs Texas",
+      "description": "From the Toyota Center in Houston.",
+      "scheduledDate": 1797163200000,
+      "duration": 85,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_EP066460662195_116887602827_2026-11-02T20:16:40Z_GNLZZGG003WDQZJ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Eredivisie Soccer",
+      "episodeTitle": "FC Groningen vs Feyenoord",
+      "description": "From Euroborg in Groningen, Groningen, Netherlands.",
+      "scheduledDate": 1797168300000,
+      "duration": 125,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_EP059662140403_116887509197_2026-07-08T22:30:09Z_GNLZZGG0038L046/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Fantasy Focus Countdown",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797175800000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH066496310000_116887484024_2026-08-27T17:24:29Z_p33917763_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -114,6 +246,17 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Washington Commanders vs Houston Texans",
+      "description": "From Northwest Field in Landover, Md.",
+      "scheduledDate": 1797184800000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-13_EP029371132031_116794729299_2026-07-15T07:29:54Z_GNLZZGG0039LRGY/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

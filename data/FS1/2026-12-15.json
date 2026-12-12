@@ -1,0 +1,86 @@
+{
+  "channel": "FS1",
+  "date": "2026-12-15",
+  "source": "kayo",
+  "fetchedAt": 1797052746497,
+  "fetchedAtIST": "12/12/2026, 10:49:06 am",
+  "events": [
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2019/20: Australia v New Zealand, 3rd Test",
+      "description": "Australia take a 2-0 series lead heading into the third and final Test in Sydney.",
+      "scheduledDate": 1797274800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-14_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "1st Test, Day 5: Australia v New Zealand",
+      "description": "Test match cricket action from Australia.",
+      "scheduledDate": 1797278400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-14_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Renegades v Perth Scorchers",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797282000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-14_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India v Sri Lanka, Game 1",
+      "description": "Coverage of one-day cricket matches contested by international teams.",
+      "scheduledDate": 1797283200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-14_SH034583010000_115459994361_2026-03-24T13:16:18Z_p8509066_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "The Fox Box",
+      "episodeTitle": "Australia v New Zealand, 1st Test",
+      "description": "An inside look at the FOX CRICKET Commentary team.",
+      "scheduledDate": 1797284400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket, Special",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-14_SH049616690000_112285146045_2023-12-15T10:23:44Z_p26321909_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "A Brief History Of Cricket Downunder",
+      "episodeTitle": "Out Of Left Field",
+      "description": "Dives into the history and development of cricket in Australia over the years.",
+      "scheduledDate": 1797285600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Documentary, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-14_SH066688310000_115994389792_2024-12-11T07:23:57Z_p26299675_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "A Brief History Of Cricket Downunder",
+      "episodeTitle": "Controversy",
+      "description": "Dives into the history and development of cricket in Australia over the years.",
+      "scheduledDate": 1797289200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Documentary, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-14_SH066688310000_115994389792_2024-12-11T07:23:57Z_p26299675_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

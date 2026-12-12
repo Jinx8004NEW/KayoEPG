@@ -1,0 +1,42 @@
+{
+  "channel": "FSS",
+  "date": "2026-12-15",
+  "source": "kayo",
+  "fetchedAt": 1797052746549,
+  "fetchedAtIST": "12/12/2026, 10:49:06 am",
+  "events": [
+    {
+      "programTitle": "Darts",
+      "episodeTitle": "PDC World Darts Championship: Day 4",
+      "description": "Covering of all the action from darts events around the world.",
+      "scheduledDate": 1797274800000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-14_SH032967320000_116705426601_2024-10-04T13:14:55Z_p644283_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "30 Years Of History",
+      "description": "The PDC World Darts Championship proudly marks its 30th glorious anniversary. This milestone celebrates its journey from the inaugural championship at the Circus Tavern to the magnificent annual celebration at Alexandra Palace.",
+      "scheduledDate": 1797289200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-14_EP049576240001_116793581234_2025-12-08T08:25:01Z_p26288389_e_h11_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "The Phil Taylor Years",
+      "description": "Phil Taylor is undeniably the greatest darts player in history, having secured an unmatched 16 world championship titles. The legendary star reflects on his triumphant years in the PDC World Darts Championship.",
+      "scheduledDate": 1797291000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-14_SH049576240000_116791778228_2024-06-10T11:33:33Z_p26016095_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

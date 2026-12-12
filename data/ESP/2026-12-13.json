@@ -2,19 +2,41 @@
   "channel": "ESP",
   "date": "2026-12-13",
   "source": "kayo",
-  "fetchedAt": 1796983176411,
-  "fetchedAtIST": "11/12/2026, 3:29:36 pm",
+  "fetchedAt": 1797052746555,
+  "fetchedAtIST": "12/12/2026, 10:49:06 am",
   "events": [
     {
-      "programTitle": "To Be Announced",
+      "programTitle": "College Basketball Scoreboard",
       "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "description": "All the coverage of the best highlights, moments, and game-play analysis from the world of college basketball.",
       "scheduledDate": 1797105600000,
-      "duration": 240,
+      "duration": 30,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-12_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-12_SH033626130000_116888367024_2020-03-09T08:15:08Z_p221222_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "St. John's vs Alabama",
+      "description": "From Legacy Arena in Birmingham, Ala.",
+      "scheduledDate": 1797107400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-12_EP066460662174_116887465127_2026-12-09T23:32:40Z_GNLZZGG003KEXH2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Miami vs Texas",
+      "description": "From the Toyota Center in Houston.",
+      "scheduledDate": 1797114600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-12_EP066460662195_116887602827_2026-11-02T20:16:40Z_GNLZZGG003WDQZJ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -28,37 +50,114 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "programTitle": "Saban",
+      "episodeTitle": "Home",
+      "description": "Featuring hundreds of hours of never-before-seen footage and interviews with more than 70 voices, the series chronicles Nick Saban's career and legacy, including his championship runs at Alabama and LSU.",
+      "scheduledDate": 1797121800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP066455750004_116887465142_2026-10-22T19:44:56Z_p33978880_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Saban",
+      "episodeTitle": "The Mountain",
+      "description": "Saban's bold coaching hire brings wins, tension and a decision that could define his legacy.",
+      "scheduledDate": 1797125400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP066455750005_116887465138_2026-10-22T19:44:56Z_p33978881_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's College Basketball",
+      "episodeTitle": "Oklahoma State vs Oklahoma",
+      "description": "From Paycom Center in Oklahoma City.",
+      "scheduledDate": 1797129000000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP066460471815_116887465139_2026-11-07T07:52:22Z_GNLZZGG003X6NX0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Sydney Kings vs Adelaide 36ers",
+      "description": "Live from Adelaide Entertainment Centre. Tip off at 3:06PM AEDT.",
       "scheduledDate": 1797134400000,
-      "duration": 240,
+      "duration": 120,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP029269501467_116888367060_2026-12-08T22:57:28Z_GNLZZGG003KZYPL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "programTitle": "NBL",
+      "episodeTitle": "South East Melbourne Phoenix vs. Perth Wildcats",
+      "description": "",
+      "scheduledDate": 1797141600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP029269501474_116888901339_2026-12-11T10:55:56Z_GNLZZGG003L9DRL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WNBL",
+      "episodeTitle": "Perth Lynx vs Tasmania Jewels",
+      "description": "Coverage of games played as part of Australia's professional women's basketball league.",
       "scheduledDate": 1797148800000,
-      "duration": 240,
+      "duration": 120,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP029292910564_116887483971_2026-11-22T16:49:11Z_GNLZZGG003ZS41L/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1797163200000,
-      "duration": 240,
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Miami Heat vs New York Knicks",
+      "description": "From Kaseya Center in Miami.",
+      "scheduledDate": 1797156000000,
+      "duration": 120,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP030658785813_116896567003_2026-09-02T22:50:41Z_GNLZZGG003M9RGT/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Tarleton State vs South Dakota",
+      "description": "From Memorial Stadium in Stephenville, Texas.",
+      "scheduledDate": 1797163200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP064738033736_116887465129_2026-12-07T17:02:03Z_GNLZZGG003KWX8E/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1797170400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH033259060000_115863159434_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Sunday NFL Countdown",
+      "episodeTitle": "",
+      "description": "Samantha Ponder, with a team of analysts, introduces the features and directs the storylines associated with the day's games.",
+      "scheduledDate": 1797174000000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH033308210000_116888367057_2019-09-06T20:20:11Z_p924452_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -70,6 +169,17 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH027575020000_116835347460_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Cincinnati Bengals vs Kansas City Chiefs",
+      "description": "From Paycor Stadium in Cincinnati.",
+      "scheduledDate": 1797184800000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP029371132036_116853547703_2026-07-15T07:33:32Z_GNLZZGG0039Q47Z/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

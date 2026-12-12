@@ -1,207 +1,163 @@
 {
   "channel": "FSP",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "kayo",
-  "fetchedAt": 1796983176397,
-  "fetchedAtIST": "11/12/2026, 3:29:36 pm",
+  "fetchedAt": 1797052746536,
+  "fetchedAtIST": "12/12/2026, 10:49:06 am",
   "events": [
-    {
-      "programTitle": "Test Cricket",
-      "episodeTitle": "2008/09: Australia v New Zealand, 1st Test",
-      "description": "The Second Test, Australia v New Zealand, live from Adelaide.",
-      "scheduledDate": 1796927400000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-10_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Test Day",
-      "episodeTitle": "Australia v New Zealand, 1st Test Day 2",
-      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
-      "scheduledDate": 1796929200000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Classic sport event, Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-10_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Inside Innovation",
-      "episodeTitle": "",
-      "description": "The latest highlights, reaction and analysis of the biggest sports stories from Australia and around the world.",
-      "scheduledDate": 1796932800000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Special",
-      "genre": "Special, Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-10_SH067018170000_116703838833_2026-11-07T06:58:09Z_p34558355_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Big Bash",
-      "episodeTitle": "Qualifier: Perth Scorchers v Sydney Sixers",
-      "description": "In the Big Bash League Qualifier, the top two in the table compete for automatic progression to the final. The loser here will get a second chance to advance in the Challenger.",
-      "scheduledDate": 1796934600000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-10_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
     {
       "programTitle": "Big Bash",
       "episodeTitle": "Knockout: Hobart Hurricanes v Melbourne Stars",
       "description": "Third meets fourth in a Big Bash League Knockout. A spot in the Challenger is up for grabs here as the loser of the Qualifier awaits.",
-      "scheduledDate": 1796938200000,
+      "scheduledDate": 1797013800000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-10_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash",
       "episodeTitle": "Challenger: Sydney Sixers v Hobart Hurricanes",
       "description": "A place in the Big Bash League final is on the line as the Knockout winner faces the loser of the Qualifier in the Challenger.",
-      "scheduledDate": 1796941800000,
+      "scheduledDate": 1797017400000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-10_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Women's Big Bash",
       "episodeTitle": "Final: Sydney Sixers v Perth Scorchers",
       "description": "The champions are crowned in the climax to the 2026 WBBL campaign.",
-      "scheduledDate": 1796945400000,
+      "scheduledDate": 1797021000000,
       "duration": 180,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-10_SH033446640000_116665672479_2018-11-16T14:00:00Z_p13556473_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033446640000_116665672479_2018-11-16T14:00:00Z_p13556473_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's T20 Cricket",
+      "episodeTitle": "New Zealand vs Bangladesh",
+      "description": "Saxton Oval",
+      "scheduledDate": 1797031800000,
+      "duration": 270,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_EP034350490284_116743201099_2026-11-22T13:49:54Z_GNLZZGG003ZS1S3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash",
       "episodeTitle": "Qualifier: Perth Scorchers v Sydney Sixers",
       "description": "In the Big Bash League Qualifier, the top two in the table compete for automatic progression to the final. The loser here will get a second chance to advance in the Challenger.",
-      "scheduledDate": 1796956200000,
+      "scheduledDate": 1797048000000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash",
       "episodeTitle": "Knockout: Hobart Hurricanes v Melbourne Stars",
       "description": "Third meets fourth in a Big Bash League Knockout. A spot in the Challenger is up for grabs here as the loser of the Qualifier awaits.",
-      "scheduledDate": 1796959800000,
+      "scheduledDate": 1797051600000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash",
       "episodeTitle": "Challenger: Sydney Sixers v Hobart Hurricanes",
       "description": "A place in the Big Bash League final is on the line as the Knockout winner faces the loser of the Qualifier in the Challenger.",
-      "scheduledDate": 1796963400000,
+      "scheduledDate": 1797055200000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash",
       "episodeTitle": "Final: Perth Scorchers v Sydney Sixers",
       "description": "Putting an end to the reign of the Hurricanes, Steve Smith and the Sixers are rewarded with a trip to Perth to compete for the 25-26 BBL crown against the table-topping Scorchers.",
-      "scheduledDate": 1796967000000,
+      "scheduledDate": 1797058800000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "T20 Cricket",
-      "episodeTitle": "1st T20: South Africa vs Bangladesh",
-      "description": "All the action and highlights from Twenty20 cricket matches.",
-      "scheduledDate": 1796970600000,
-      "duration": 20,
+      "programTitle": "Big Bash",
+      "episodeTitle": "Pre Game: Melbourne Renegades vs Perth Scorchers",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797062400000,
+      "duration": 70,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033516560000_114889348974_2023-09-05T14:04:06Z_p8414564_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Melbourne Renegades vs Perth Scorchers",
+      "description": "From Marvel Stadium in Melbourne, Australia.",
+      "scheduledDate": 1797066600000,
+      "duration": 230,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_EP029260530761_116919873372_2026-12-08T13:57:22Z_GNLZZGG003KZFY2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Keepin' It Cricket",
+      "episodeTitle": "",
+      "description": "Adam, Alyssa and Hadds preview the New Zealand Test series, discuss selection calls and tackle the latest cricket talking points.",
+      "scheduledDate": 1797080400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH065972560000_115920270230_2026-10-23T19:38:09Z_p34015117_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "WBBL Mini",
       "episodeTitle": "Final: Sydney Sixers vs Perth Scorchers",
       "description": "The latest highlights, reaction and analysis of the biggest sports stories from Australia and around the world.",
-      "scheduledDate": 1796971800000,
-      "duration": 20,
+      "scheduledDate": 1797084000000,
+      "duration": 25,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH048957470000_114999026223_2023-10-11T04:14:19Z_p25853183_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH048957470000_114999026223_2023-10-11T04:14:19Z_p25853183_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "T20 Cricket",
-      "episodeTitle": "1st T20: South Africa vs Bangladesh",
-      "description": "All the action and highlights from Twenty20 cricket matches.",
-      "scheduledDate": 1796973000000,
-      "duration": 20,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033516560000_114889348974_2023-09-05T14:04:06Z_p8414564_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Women's Test Cricket",
-      "episodeTitle": "South Africa vs India",
-      "description": "From St George's Park in South Africa.",
-      "scheduledDate": 1796974200000,
-      "duration": 480,
+      "programTitle": "ILT20",
+      "episodeTitle": "Abu Dhabi Knight Riders vs Desert Vipers",
+      "description": "From Dubai International Cricket Stadium in Dubai, United Arab Emirates.",
+      "scheduledDate": 1797085500000,
+      "duration": 225,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_EP038948900140_116842125145_2026-11-23T18:39:17Z_GNLZZGG003ZK8SJ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_EP046121590144_116743200198_2026-11-20T22:52:54Z_GNLZZGG003ZMZQT/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "A Brief History Of Cricket Downunder",
-      "episodeTitle": "",
-      "description": "Dives into the history and development of cricket in Australia over the years.",
-      "scheduledDate": 1797003000000,
-      "duration": 60,
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Renegades v Perth Scorchers",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797099000000,
+      "duration": 20,
       "parentalRating": "",
-      "programType": "Series",
-      "genre": "Documentary, Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH066688310000_115994389792_2024-12-11T07:23:57Z_p26299675_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "A Brief History Of Cricket Downunder",
-      "episodeTitle": "Young Achievers",
-      "description": "Dives into the history and development of cricket in Australia over the years.",
-      "scheduledDate": 1797006600000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Series",
-      "genre": "Documentary, Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH066688310000_115994389792_2024-12-11T07:23:57Z_p26299675_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Big Bash",
-      "episodeTitle": "Qualifier: Perth Scorchers v Sydney Sixers",
-      "description": "In the Big Bash League Qualifier, the top two in the table compete for automatic progression to the final. The loser here will get a second chance to advance in the Challenger.",
-      "scheduledDate": 1797010200000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-11_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-12_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
