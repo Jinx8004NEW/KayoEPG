@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-15",
   "source": "kayo",
-  "fetchedAt": 1797119095947,
-  "fetchedAtIST": "13/12/2026, 5:14:55 am",
+  "fetchedAt": 1797163306360,
+  "fetchedAtIST": "13/12/2026, 5:31:46 pm",
   "events": [
     {
       "programTitle": "NBA Today",
@@ -48,6 +48,138 @@
       "programType": "Sports non-event",
       "genre": "Basketball",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-14_SH047654740000_108130071776_2023-06-02T12:16:33Z_p24869175_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Orlando Magic vs Philadelphia 76ers",
+      "description": "From Kia Center in Orlando, Fla.",
+      "scheduledDate": 1797292800000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_EP030658785825_116900092897_2026-09-02T22:54:21Z_GNLZZGG003M9TN1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "",
+      "episodeTitle": "Being Ben",
+      "description": "ESPN presents in-depth stories relating to American and international sports, featuring some of the biggest names in the field.",
+      "scheduledDate": 1797301800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH033308270000_115011273216_2019-10-17T14:20:31Z_p229472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Hurricane Hole Louisiana Open Highlights",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797305400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Fishing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH066596930000_116900093005_2026-11-23T17:30:51Z_p34024762_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Men's College Soccer",
+      "episodeTitle": "",
+      "description": "Action from men's college soccer.",
+      "scheduledDate": 1797309000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH038633720000_114487871615_2026-10-09T16:45:09Z_p191265_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Fishing",
+      "episodeTitle": "Sport Fishing Championship: Gulf Division Championship Highlights",
+      "description": "Coverage of fishing events from around the world.",
+      "scheduledDate": 1797316200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Fishing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH036488880000_116900092973_2017-06-23T21:40:00Z_p14209265_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN FC",
+      "episodeTitle": "",
+      "description": "ESPN FC brings you a round-up of the latest news from the world of football, including in-depth analysis and exclusive interviews.",
+      "scheduledDate": 1797319800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Soccer, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "description": "From EverBank Stadium in Jacksonville, Fla.",
+      "scheduledDate": 1797321600000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_EP029371132117_116899970622_2026-10-15T16:56:46Z_GNLZZGG003S7N77/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "14 Days in Gainesville",
+      "episodeTitle": "",
+      "description": "Explores the intersection of the Florida Gators' 1990 football season under Coach Steve Spurrier and the community panic surrounding the \"Gainesville Ripper\" murders.",
+      "scheduledDate": 1797330600000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH066137920000_116900092917_2026-10-14T16:45:04Z_p34100260_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 for 30",
+      "episodeTitle": "Give Me the Ball",
+      "description": "An intimate look at tennis legend and trailblazer Billie Jean King, revealing the inner turmoil and immense sacrifices behind her journey to transform her sport and inspire generations.",
+      "scheduledDate": 1797336000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH023926430000_115420504640_2026-11-10T15:15:12Z_p7817579_i_h10_af/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 for 30",
+      "episodeTitle": "Seau",
+      "description": "A look at the life of American Football legend Junior Seau, from his early life in a Samoan immigrant family, to his experience in the NFL.",
+      "scheduledDate": 1797343200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_EP023926430107_116900092905_2018-09-24T07:41:00Z_p15986998_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Get Up",
+      "episodeTitle": "",
+      "description": "Mike Greenberg, Laura Rutledge and Jalen Rose discuss and analyse the latest news from the world of sports.",
+      "scheduledDate": 1797350400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "First Take",
+      "episodeTitle": "",
+      "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
+      "scheduledDate": 1797357600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, News, Debate",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

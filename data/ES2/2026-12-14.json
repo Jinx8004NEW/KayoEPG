@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-14",
   "source": "kayo",
-  "fetchedAt": 1797119095947,
-  "fetchedAtIST": "13/12/2026, 5:14:55 am",
+  "fetchedAt": 1797163306359,
+  "fetchedAtIST": "13/12/2026, 5:31:46 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -83,15 +83,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-14_SH033259060000_115863159434_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "E",
-      "episodeTitle": "",
-      "description": "",
+      "programTitle": "Women's College Soccer",
+      "episodeTitle": "NCAA Tournament, Championship: Duke vs. Vanderbilt",
+      "description": "From WakeMed Soccer Park in Cary, N.C.",
       "scheduledDate": 1797224400000,
       "duration": 120,
       "parentalRating": "",
-      "programType": "",
-      "genre": "",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103360/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Playoff sports, Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-14_EP038680257023_116946507357_2026-12-11T10:59:25Z_GNLZZGG003L9G9Z/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NFL Football",
@@ -157,7 +157,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-14_EP029371132040_116801520434_2026-07-15T07:32:05Z_GNLZZGG0039QL27/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-14_EP029371132040_116952026074_2026-07-15T07:32:05Z_GNLZZGG0039QL27/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NBA Basketball",
