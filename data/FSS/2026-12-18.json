@@ -1,0 +1,42 @@
+{
+  "channel": "FSS",
+  "date": "2026-12-18",
+  "source": "kayo",
+  "fetchedAt": 1797309332101,
+  "fetchedAtIST": "15/12/2026, 10:05:32 am",
+  "events": [
+    {
+      "programTitle": "Darts",
+      "episodeTitle": "PDC World Darts Championship: Day 7, Night Session",
+      "description": "Covering of all the action from darts events around the world.",
+      "scheduledDate": 1797534000000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-17_SH032967320000_116705426601_2024-10-04T13:14:55Z_p644283_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "Gerwyn Price: Welsh Glory",
+      "description": "Gerwyn Price produced an extraordinary performance to claim the 2021 PDC World Championship title. In an event played mostly behind closed doors due to the COVID-19 pandemic, Price produced his greatest ever display to take the title.",
+      "scheduledDate": 1797548400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-17_EP049576240010_116972634880_2024-03-05T10:53:28Z_p26072335_e_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "The Greatest Leg",
+      "description": "In 2023, both MVG and Michael Smith were on course to record a nine-dart leg; the Dutchman fell short by a single dart, but the Englishman achieved perfection.",
+      "scheduledDate": 1797550200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-17_EP049576240011_116972634928_2023-11-22T14:43:59Z_p26072351_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

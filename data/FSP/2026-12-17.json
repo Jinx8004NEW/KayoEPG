@@ -2,8 +2,8 @@
   "channel": "FSP",
   "date": "2026-12-17",
   "source": "kayo",
-  "fetchedAt": 1797228493096,
-  "fetchedAtIST": "14/12/2026, 11:38:13 am",
+  "fetchedAt": 1797309332087,
+  "fetchedAtIST": "15/12/2026, 10:05:32 am",
   "events": [
     {
       "programTitle": "Keepin' It Cricket",
@@ -17,15 +17,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-16_SH065972560000_115920270230_2026-10-23T19:38:09Z_p34015117_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Big Bash League",
-      "episodeTitle": "Sydney Thunder vs Adelaide Strikers",
-      "description": "Live from Manuka Oval. Start time: 7:15pm AEDT.",
+      "programTitle": "Big Bash",
+      "episodeTitle": "Sydney Thunder v Adelaide Strikers",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
       "scheduledDate": 1797458400000,
       "duration": 60,
       "parentalRating": "",
-      "programType": "Sports event",
+      "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-16_EP029260530763_116793221869_2026-11-04T20:16:16Z_GNLZZGG003WK9B0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-16_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "One-Day International Cricket",
@@ -47,7 +47,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-16_EP049556170051_116895176421_2024-08-26T11:14:28Z_p26518669_e_h11_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-16_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "One-Day International Cricket",
@@ -59,6 +59,171 @@
       "programType": "Sports event",
       "genre": "Cricket",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-16_EP029804690388_116895176434_2026-11-23T22:56:40Z_GNLZZGG003ZLGQ0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Brisbane Heat vs Sydney Sixers",
+      "description": "Live from the Gabba. Start time: 7:15pm AEDT.",
+      "scheduledDate": 1797465600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_EP029260530762_116793199960_2026-11-04T20:15:14Z_GNLZZGG003WK8SL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Sydney Thunder v Adelaide Strikers",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797469200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "A Brief History Of Cricket Downunder",
+      "episodeTitle": "Out Of Left Field",
+      "description": "Dives into the history and development of cricket in Australia over the years.",
+      "scheduledDate": 1797472800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Documentary, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH066688310000_115994389792_2024-12-11T07:23:57Z_p26299675_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "A Brief History Of Cricket Downunder",
+      "episodeTitle": "Controversy",
+      "description": "Dives into the history and development of cricket in Australia over the years.",
+      "scheduledDate": 1797476400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Documentary, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_EP066688310004_116972506278_2026-12-14T06:48:36Z_p34394538_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Inside Innovation",
+      "episodeTitle": "",
+      "description": "The latest highlights, reaction and analysis of the biggest sports stories from Australia and around the world.",
+      "scheduledDate": 1797480000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH067018170000_116703838833_2026-11-07T06:58:09Z_p34558355_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Sydney Thunder v Adelaide Strikers",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797481800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India vs Sri Lanka",
+      "description": "From M. Chinnaswamy Stadium in Bangalore, Karnataka, India.",
+      "scheduledDate": 1797485400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_EP029804690388_116895176434_2026-11-23T22:56:40Z_GNLZZGG003ZLGQ0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Sydney Thunder v Adelaide Strikers",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797486600000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India vs Sri Lanka",
+      "description": "From M. Chinnaswamy Stadium in Bangalore, Karnataka, India.",
+      "scheduledDate": 1797487800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_EP029804690388_116895176434_2026-11-23T22:56:40Z_GNLZZGG003ZLGQ0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Sydney Thunder v Adelaide Strikers",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797489000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "South Africa vs England",
+      "description": "SuperSport Park",
+      "scheduledDate": 1797492600000,
+      "duration": 480,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_EP029804992004_116996059982_2026-11-23T22:55:50Z_GNLZZGG003ZLGF4/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Inside Innovation",
+      "episodeTitle": "",
+      "description": "The latest highlights, reaction and analysis of the biggest sports stories from Australia and around the world.",
+      "scheduledDate": 1797521400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH067018170000_116703838833_2026-11-07T06:58:09Z_p34558355_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 2nd Test Day 1",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1797523200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Brisbane Heat vs Sydney Sixers",
+      "description": "Live from the Gabba. Start time: 7:15pm AEDT.",
+      "scheduledDate": 1797526800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_EP029260530762_116793199960_2026-11-04T20:15:14Z_GNLZZGG003WK8SL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Sydney Thunder v Adelaide Strikers",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797530400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-17_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

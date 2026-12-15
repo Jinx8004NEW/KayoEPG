@@ -1,141 +1,229 @@
 {
   "channel": "ESP",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "kayo",
-  "fetchedAt": 1797228493107,
-  "fetchedAtIST": "14/12/2026, 11:38:13 am",
+  "fetchedAt": 1797309332105,
+  "fetchedAtIST": "15/12/2026, 10:05:32 am",
   "events": [
     {
-      "programTitle": "In Depth With Graham Bensinger",
-      "episodeTitle": "Steve Young",
-      "description": "Steve Young reflects on his early days in the NFL and reveals his anxiety when stepping into Joe Montana's shoes. He also opens up about his upbringing as one of the few Mormon families in Greenwich, Connecticut and how his father instilled a strong work ethic that shaped his career.",
-      "scheduledDate": 1797195600000,
-      "duration": 25,
-      "parentalRating": "",
-      "programType": "Series",
-      "genre": "Sports talk, Interview",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_SH033308670000_112801614915_2026-01-13T18:05:19Z_p8178298_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NFL Football",
-      "episodeTitle": "San Francisco 49ers vs Los Angeles Rams",
-      "description": "Live from Levi's Stadium. Start time: 8:30am AEDT.",
-      "scheduledDate": 1797197100000,
-      "duration": 185,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-13_EP029371132038_116928671533_2026-07-15T07:33:11Z_GNLZZGG0039QNDL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NFL Blitz",
+      "programTitle": "Big Day With Peter Schrager",
       "episodeTitle": "",
-      "description": "All of the best action from the National Football League.",
-      "scheduledDate": 1797208200000,
-      "duration": 45,
+      "description": "Peter Schrager covers the biggest stories from across the sports world each day.",
+      "scheduledDate": 1797274800000,
+      "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
-      "genre": "Family, Football, News, Newsmagazine",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH060667300000_113358670220_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH066067040000_115883408609_2026-09-10T19:25:26Z_p34014283_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Live",
+      "episodeTitle": "",
+      "description": "Wendi Nix and analysts break down the latest news in the NFL, offering views on players, coaches and management.",
+      "scheduledDate": 1797278400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH033280050000_115273006425_2022-08-27T02:25:47Z_p267723_i_h8_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1797285600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH033259060000_115863159434_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Pardon the Interruption",
+      "episodeTitle": "",
+      "description": "Tony Kornheiser and Mike Wilbon have intense discussions and interview guests about the top headlines in news and sports.",
+      "scheduledDate": 1797287400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH032424080000_116887257082_2021-04-08T22:26:28Z_p186288_i_h8_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Monday Night Countdown",
+      "episodeTitle": "",
+      "description": "Analysts Matt Hasselbeck, Robert Griffin III and Scott Van Pelt discuss Sunday's NFL games and the latest league news.",
+      "scheduledDate": 1797289200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH033280040000_116900052534_2024-11-21T10:13:40Z_p806866_i_h11_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Monday Night Kickoff",
+      "episodeTitle": "",
+      "description": "NFL analysts Eric Allen, Merril Hoge, Sean Salisbury, and Mark Schlereth preview the Monday night football action.",
+      "scheduledDate": 1797296400000,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH033280030000_116900092989_2023-09-22T16:44:06Z_p15740913_i_h11_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NFL Football",
-      "episodeTitle": "Green Bay Packers vs Buffalo Bills",
-      "description": "From Lambeau Field in Green Bay, Wis.",
-      "scheduledDate": 1797210900000,
-      "duration": 195,
+      "episodeTitle": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "description": "From EverBank Stadium in Jacksonville, Fla.",
+      "scheduledDate": 1797297300000,
+      "duration": 180,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_EP029371132040_116952026074_2026-07-15T07:32:05Z_GNLZZGG0039QL27/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_EP029371132117_116899970622_2026-10-15T16:56:46Z_GNLZZGG003S7N77/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Monday Night Postgame",
+      "episodeTitle": "",
+      "description": "A recap of the Monday Night Footy match with highlights, interviews and more.",
+      "scheduledDate": 1797308100000,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH039852720000_116900092948_2023-09-22T16:53:40Z_p20481475_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter With Scott Van Pelt",
+      "episodeTitle": "",
+      "description": "Scott Van Pelt presents the day in sport through his unique perspective with highlights, special guests and his One Big Thing commentary.",
+      "scheduledDate": 1797309000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH034580420000_116900092935_2017-02-22T22:01:00Z_p13816005_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1797312600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH033259060000_115863159434_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "Top Plays of November",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1797316200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH033259060000_115863159434_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NFL Football",
-      "episodeTitle": "Cincinnati Bengals vs Kansas City Chiefs",
-      "description": "From Paycor Stadium in Cincinnati.",
-      "scheduledDate": 1797222600000,
-      "duration": 150,
+      "episodeTitle": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "description": "From EverBank Stadium in Jacksonville, Fla.",
+      "scheduledDate": 1797318000000,
+      "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_EP029371132036_116853547703_2026-07-15T07:33:32Z_GNLZZGG0039Q47Z/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_EP029371122228_116900092933_2026-07-15T07:34:33Z_GNLZZGG0039QXZQ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NBA Minis",
-      "episodeTitle": "2026-27: New Orleans Pelicans at Sacramento Kings",
+      "episodeTitle": "2026: Philadelphia 76ers vs. Orlando Magic",
       "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
-      "scheduledDate": 1797231600000,
+      "scheduledDate": 1797319800000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "NBL: Overtime",
-      "episodeTitle": "",
-      "description": "An exclusive overtime look from all the National Basketball League action, with exclusive interviews and play-by-play analysis.",
-      "scheduledDate": 1797233400000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH033308380000_116072569218_2025-09-19T03:53:59Z_p17434396_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NFL Football",
-      "episodeTitle": "Washington Commanders vs Houston Texans",
-      "description": "From Northwest Field in Landover, Md.",
-      "scheduledDate": 1797237000000,
+      "programTitle": "WNBL",
+      "episodeTitle": "University of Canberra Capitals vs Sydney Flames",
+      "description": "From AIS Arena in Bruce, Australian Capital Territory, Australia.",
+      "scheduledDate": 1797321600000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_EP029371132031_116794729299_2026-07-15T07:29:54Z_GNLZZGG0039LRGY/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_EP029292910569_116900092915_2026-11-24T17:04:34Z_GNLZZGG003ZY7TR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Orlando Magic vs Philadelphia 76ers",
+      "description": "From Kia Center in Orlando, Fla.",
+      "scheduledDate": 1797328800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_EP030658785825_116900092897_2026-09-02T22:54:21Z_GNLZZGG003M9TN1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NFL Football",
-      "episodeTitle": "San Francisco 49ers vs Los Angeles Rams",
-      "description": "Live from Levi's Stadium. Start time: 8:30am AEDT.",
-      "scheduledDate": 1797244200000,
-      "duration": 150,
+      "episodeTitle": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "description": "From EverBank Stadium in Jacksonville, Fla.",
+      "scheduledDate": 1797336000000,
+      "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_EP029371132038_116928671533_2026-07-15T07:33:11Z_GNLZZGG0039QNDL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_EP029371122228_116900092933_2026-07-15T07:34:33Z_GNLZZGG0039QXZQ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026: Philadelphia 76ers vs. Orlando Magic",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1797337800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Get Up",
       "episodeTitle": "",
       "description": "Mike Greenberg, Laura Rutledge and Jalen Rose discuss and analyse the latest news from the world of sports.",
-      "scheduledDate": 1797253200000,
+      "scheduledDate": 1797339600000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Sports talk",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "First Take",
       "episodeTitle": "",
       "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
-      "scheduledDate": 1797260400000,
+      "scheduledDate": 1797346800000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Sports talk, News, Debate",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "The Pat McAfee Show",
       "episodeTitle": "",
       "description": "Former NFL punter Pat McAfee brings his humour, sarcasm and candour to the microphone to highlight the day's top stories.",
-      "scheduledDate": 1797267600000,
+      "scheduledDate": 1797354000000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Sports talk",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-14_SH048483860000_111648065422_2020-09-10T14:31:07Z_p18762527_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-15_SH048483860000_111648065422_2020-09-10T14:31:07Z_p18762527_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

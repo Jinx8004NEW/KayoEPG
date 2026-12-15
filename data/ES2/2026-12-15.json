@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-15",
   "source": "kayo",
-  "fetchedAt": 1797228493112,
-  "fetchedAtIST": "14/12/2026, 11:38:13 am",
+  "fetchedAt": 1797309332110,
+  "fetchedAtIST": "15/12/2026, 10:05:32 am",
   "events": [
     {
       "programTitle": "NBA Today",
@@ -84,14 +84,14 @@
     },
     {
       "programTitle": "Men's College Soccer",
-      "episodeTitle": "",
-      "description": "Action from men's college soccer.",
+      "episodeTitle": "Oregon State vs. Marshall",
+      "description": "From WakeMed Soccer Park in Cary, N.C.",
       "scheduledDate": 1797309000000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Soccer",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_SH038633720000_114487871615_2026-10-09T16:45:09Z_p191265_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Playoff sports, Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-15_EP038633724068_117013472441_2026-12-15T02:53:29Z_GNLZZGG003LT41V/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Fishing",
@@ -175,7 +175,7 @@
       "episodeTitle": "",
       "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
       "scheduledDate": 1797357600000,
-      "duration": 60,
+      "duration": 120,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Sports talk, News, Debate",

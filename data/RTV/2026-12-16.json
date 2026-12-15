@@ -2,8 +2,8 @@
   "channel": "RTV",
   "date": "2026-12-16",
   "source": "kayo",
-  "fetchedAt": 1797228493120,
-  "fetchedAtIST": "14/12/2026, 11:38:13 am",
+  "fetchedAt": 1797309332121,
+  "fetchedAtIST": "15/12/2026, 10:05:32 am",
   "events": [
     {
       "programTitle": "Kingston Rule",
@@ -39,26 +39,26 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-15_SH060089860000_116421051402_2025-10-15T06:36:06Z_p31029272_b_h11_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "The Wrap: Group 1 Glory",
-      "episodeTitle": "",
-      "description": "Greg Miles and Terry Bailey take a look back at some of the greatest Australian racehorses that have graced the turf, broken records and won hearts.",
-      "scheduledDate": 1797364800000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Other",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-15_SH032885360000_114979389470_2019-10-09T23:20:17Z_p17229238_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
       "programTitle": "The Emergencies",
       "episodeTitle": "",
       "description": "Michael Felgate, Troy Corstens and Felix Von Hofe, alongside special guests, blend racing chat, entertaining personal stories and light-hearted competition and more.",
-      "scheduledDate": 1797366600000,
+      "scheduledDate": 1797364800000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Special",
       "genre": "Special",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-15_SH066056070000_116592797272_2026-09-14T08:55:20Z_p34059952_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Wednesday Racenet Raceday",
+      "episodeTitle": "",
+      "description": "Preview the Wednesday Victorian race meeting as well as Hong Kong.",
+      "scheduledDate": 1797366600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-15_SH066451550000_116613934447_2026-10-23T13:35:33Z_p34281369_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Giddy Up",
@@ -83,15 +83,26 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-15_SH059999130000_115889569416_2025-10-15T06:41:06Z_p30993149_b_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Wednesday Racenet Raceday",
+      "programTitle": "Silks",
       "episodeTitle": "",
-      "description": "Preview the Wednesday Victorian race meeting as well as Hong Kong.",
+      "description": "Shines a light on the personalities, stories and passion that make Victorian racing so unique.",
       "scheduledDate": 1797382800000,
-      "duration": 30,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Documentary, Sports talk, Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-16_SH066861530000_116710947581_2026-10-29T07:20:37Z_p34479179_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Racing Live",
+      "episodeTitle": "",
+      "description": "Features comprehensive coverage of some of the top horse racing events taking place in Australia and Hong Kong.",
+      "scheduledDate": 1797383700000,
+      "duration": 345,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Horse racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-16_SH066451550000_116613934447_2026-10-23T13:35:33Z_p34281369_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-16_SH029317280000_112642301077_2019-10-09T21:00:41Z_p15322312_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Silks",

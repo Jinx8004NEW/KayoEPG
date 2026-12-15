@@ -1,0 +1,31 @@
+{
+  "channel": "FS1",
+  "date": "2026-12-18",
+  "source": "kayo",
+  "fetchedAt": 1797309332057,
+  "fetchedAtIST": "15/12/2026, 10:05:32 am",
+  "events": [
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2011/12: Australia v New Zealand, 2nd Test",
+      "description": "The Second Test, Australia v New Zealand, live from Adelaide.",
+      "scheduledDate": 1797532200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-17_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1797537600000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-17_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
