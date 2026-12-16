@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-18",
   "source": "kayo",
-  "fetchedAt": 1797391828985,
-  "fetchedAtIST": "16/12/2026, 9:00:28 am",
+  "fetchedAt": 1797433668798,
+  "fetchedAtIST": "16/12/2026, 8:37:48 pm",
   "events": [
     {
       "programTitle": "PGA Tour Highlights",
@@ -131,11 +131,33 @@
       "episodeTitle": "Hobart Hurricanes v Brisbane Heat",
       "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
       "scheduledDate": 1797562800000,
-      "duration": 90,
+      "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's One-Day International Cricket",
+      "episodeTitle": "Sri Lanka v Australia, Game 1",
+      "description": "Action and highlights from a women's One Day International cricket match.",
+      "scheduledDate": 1797566400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH033352060000_116612820570_2019-05-24T11:40:28Z_p11931627_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Fox Cricket Pre Game",
+      "episodeTitle": "Sri Lanka v Australia, 2nd ODI (Women)",
+      "description": "The team present an extensive preview of all the action to come with the latest news, the best analysis, entertainment and interviews.",
+      "scheduledDate": 1797567600000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH035786310000_116629992668_2025-11-20T06:27:30Z_p18624259_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Women's One-Day International Cricket",

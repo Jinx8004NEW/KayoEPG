@@ -2,30 +2,107 @@
   "channel": "FS1",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797391828976,
-  "fetchedAtIST": "16/12/2026, 9:00:28 am",
+  "fetchedAt": 1797433668786,
+  "fetchedAtIST": "16/12/2026, 8:37:48 pm",
   "events": [
     {
       "programTitle": "Test Cricket",
       "episodeTitle": "2008/09: Australia v New Zealand, 1st Test",
       "description": "The Second Test, Australia v New Zealand, live from Adelaide.",
       "scheduledDate": 1797618600000,
-      "duration": 90,
+      "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1797624000000,
-      "duration": 240,
+      "programTitle": "Women's One-Day International Cricket",
+      "episodeTitle": "Sri Lanka v Australia, Game 1",
+      "description": "Action and highlights from a women's One Day International cricket match.",
+      "scheduledDate": 1797620400000,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH033352060000_116612820570_2019-05-24T11:40:28Z_p11931627_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 2nd Test Day 2",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1797624000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Stars vs Adelaide Strikers",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797627600000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 2: Australia vs New Zealand",
+      "description": "The Second Test, Australia v New Zealand, live from Adelaide.",
+      "scheduledDate": 1797628800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "1st Test, Day 2: South Africa v England",
+      "description": "Day two of the opening Test in a three-match series between South Africa and England at the Wanderers in Johannesburg.",
+      "scheduledDate": 1797630000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 2nd Test Day 2",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1797631200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket Daily",
+      "episodeTitle": "Australia vs New Zealand, 2nd Test Day 3",
+      "description": "Jim Callinan and a panel of cricket experts discuss Australia's summer Test matches against the West Indies and South Africa ahead of play.",
+      "scheduledDate": 1797634800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH045509910000_116697404923_2022-11-25T02:36:51Z_p23475819_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 3 Pre Game: Australia vs New Zealand:",
+      "description": "The Second Test, Australia v New Zealand, live from Adelaide.",
+      "scheduledDate": 1797636600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH033446590000_116683553582_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
