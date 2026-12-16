@@ -2,9 +2,20 @@
   "channel": "FS3",
   "date": "2026-12-18",
   "source": "kayo",
-  "fetchedAt": 1797309332073,
-  "fetchedAtIST": "15/12/2026, 10:05:32 am",
+  "fetchedAt": 1797391828985,
+  "fetchedAtIST": "16/12/2026, 9:00:28 am",
   "events": [
+    {
+      "programTitle": "PGA Tour Highlights",
+      "episodeTitle": "Q-School",
+      "description": "Highlights from PGA Tour events featuring the world's best golfers in action. Hosts track the progression of the game while reviewing the changes in technologies and techniques.",
+      "scheduledDate": 1797535800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH032355110000_116686629846_2023-03-16T12:30:24Z_p9060599_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
     {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
@@ -15,6 +26,182 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "On The Bubble",
+      "episodeTitle": "",
+      "description": "Golfers on the brink fight to keep their careers and futures afloat.",
+      "scheduledDate": 1797539400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH067644590000_116895407967_2026-10-28T07:40:21Z_p34455622_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Hobart Hurricanes v Brisbane Heat",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797541200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Devin Haney v Liam Paro: Press Conference",
+      "episodeTitle": "",
+      "description": "Three-division champ Devin Haney and Australia's Liam Paro sit down to officially announce their title unification bout in San Francisco.",
+      "scheduledDate": 1797544800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH067061650000_116665758627_2026-11-10T06:34:16Z_p34580942_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "South Africa vs England",
+      "description": "SuperSport Park",
+      "scheduledDate": 1797548400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_EP029804992004_116996059982_2026-11-23T22:55:50Z_GNLZZGG003ZLGF4/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Hobart Hurricanes v Brisbane Heat",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797549600000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India vs Sri Lanka",
+      "description": "From M. Chinnaswamy Stadium in Bangalore, Karnataka, India.",
+      "scheduledDate": 1797550800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_EP029804690388_116895176434_2026-11-23T22:56:40Z_GNLZZGG003ZLGQ0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Hobart Hurricanes v Brisbane Heat",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797552000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Highlights",
+      "episodeTitle": "Q-School",
+      "description": "Highlights from PGA Tour events featuring the world's best golfers in action. Hosts track the progression of the game while reviewing the changes in technologies and techniques.",
+      "scheduledDate": 1797555600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH032355110000_116686629846_2023-03-16T12:30:24Z_p9060599_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Legends Tour Highlights",
+      "episodeTitle": "2026 Tour Championship",
+      "description": "The best moments and analysis from this year's senior tour.",
+      "scheduledDate": 1797559200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH039624520000_107151323978_2020-09-28T06:30:59Z_p18780386_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Hobart Hurricanes v Brisbane Heat",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797562800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's One-Day International Cricket",
+      "episodeTitle": "Sri Lanka vs. Australia",
+      "description": "Coverage of one-day cricket matches contested by international teams.",
+      "scheduledDate": 1797568200000,
+      "duration": 450,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_EP033300360245_117069388241_2026-12-15T18:36:01Z_GNLZZGG003LQ4JB/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Fox Cricket Post Game",
+      "episodeTitle": "Sri Lanka v Australia, 2nd ODI (Women)",
+      "description": "The Fox Cricket team do an extensive review of the first ODI, with the latest news, analysis and interviews.",
+      "scheduledDate": 1797595200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH054857620000_115498218332_2025-11-20T06:27:51Z_p29064517_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "On The Bubble",
+      "episodeTitle": "",
+      "description": "Golfers on the brink fight to keep their careers and futures afloat.",
+      "scheduledDate": 1797597000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH067644590000_116895407967_2026-10-28T07:40:21Z_p34455622_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "Capitol.com Australian Open - Day 3",
+      "description": "From Kingston Heath Golf Club in Cheltenham/Melbourne, Victoria, Australia.",
+      "scheduledDate": 1797598800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_EP040914080748_117055228090_2026-11-24T19:36:31Z_GNLZZGG003ZYN1R/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "Capitol.com Australian Open - Day 4",
+      "description": "From Kingston Heath Golf Club in Cheltenham/Melbourne, Victoria, Australia.",
+      "scheduledDate": 1797606000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_EP040914080749_116748903023_2026-11-24T19:36:42Z_GNLZZGG003ZYN49/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Champions Golf",
+      "episodeTitle": "PNC Championship, PRO-AM Tournament",
+      "description": "Golfing action from the PGA Tour Champions.",
+      "scheduledDate": 1797613200000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_SH034248570000_115882699231_2017-11-07T21:05:00Z_p14792051_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

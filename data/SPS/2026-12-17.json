@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-17",
   "source": "kayo",
-  "fetchedAt": 1797309332094,
-  "fetchedAtIST": "15/12/2026, 10:05:32 am",
+  "fetchedAt": 1797391828997,
+  "fetchedAtIST": "16/12/2026, 9:00:28 am",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -139,14 +139,14 @@
     },
     {
       "programTitle": "MotoGP Racing",
-      "episodeTitle": "Estrella Galicia 0,0 Grand Prix of Spain, Sprint Race",
-      "description": "From Circuito de Jerez – Ángel Nieto in Jerez de la Frontera, Andalusia, Spain.",
+      "episodeTitle": "2026 Spanish Grand Prix: Sprint Race",
+      "description": "Action from MotoGP racing.",
       "scheduledDate": 1797507000000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Motorcycle racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-17_SH028104880000_116227569555_2025-04-17T20:03:48Z_p445587_i_h8_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Family, Classic sport event, Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-17_SH035853180000_114543852884_2017-10-24T00:43:00Z_p445588_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "MotoGP Racing",
@@ -208,7 +208,7 @@
       "episodeTitle": "Championship Tour: Lexus Pipe Masters",
       "description": "Coverage of surfing action from the WSL.",
       "scheduledDate": 1797530400000,
-      "duration": 120,
+      "duration": 480,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Surfing",

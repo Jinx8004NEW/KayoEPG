@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-18",
   "source": "kayo",
-  "fetchedAt": 1797309332095,
-  "fetchedAtIST": "15/12/2026, 10:05:32 am",
+  "fetchedAt": 1797391828998,
+  "fetchedAtIST": "16/12/2026, 9:00:28 am",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -15,6 +15,204 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-17_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NASCAR Cup Series Highlights",
+      "episodeTitle": "Watkins Glen",
+      "description": "Watkins Glen highlights from 15 Sept. 2024.",
+      "scheduledDate": 1797559200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH046402800000_111930370884_2022-06-26T02:58:55Z_p22437633_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIM Superbike World Championship",
+      "episodeTitle": "French Round, Race 1",
+      "description": "From Circuit de Nevers Magny-Cours in Magny-Cours, Nièvre, France.",
+      "scheduledDate": 1797562800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_EP050933440118_117047501859_2026-09-17T03:21:43Z_GNLZZGG003PB4KY/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIM Superbike World Championship",
+      "episodeTitle": "France: Race 2",
+      "description": "From Circuit de Nevers Magny-Cours in Magny-Cours, Nièvre, France.",
+      "scheduledDate": 1797566400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH050933440000_112305496713_2024-03-13T11:13:41Z_p26891785_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "International Brawling Championship",
+      "episodeTitle": "",
+      "description": "Step inside the raw and uncompromising world of underground fight culture.",
+      "scheduledDate": 1797570000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Mixed martial arts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH065139570000_115084805497_2026-10-16T21:52:11Z_p33539447_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Moto2 GP Racing",
+      "episodeTitle": "Monster Energy Grand Prix of Catalunya",
+      "description": "From Circuit de Barcelona-Catalunya in Barcelona, Spain.",
+      "scheduledDate": 1797571800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH046925380000_115137788891_2025-11-10T09:54:32Z_p13059050_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIA Formula 2 Championship",
+      "episodeTitle": "Round 4: Monaco, Feature Race",
+      "description": "From Circuit de Monaco in Monaco.",
+      "scheduledDate": 1797575400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH033280150000_116006778950_2024-03-04T05:43:06Z_p13929005_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Formula 1 Racing",
+      "episodeTitle": "Hungarian Grand Prix",
+      "description": "From Hungaroring in Budapest, Hungary.",
+      "scheduledDate": 1797579000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_EP029400250119_117047501570_2026-06-18T03:56:15Z_p32387462_b_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "IBF Welterweight Title Eliminator : Liam Paro v David Papot",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797586200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Lewis Crocker vs. Liam Paro",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797588000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Main Event",
+      "episodeTitle": "2025 Paro v Navarro",
+      "description": "A look at some of the best fights in Canelo Álvarez's career as he looks at becoming the unified Super Middleweight champion.",
+      "scheduledDate": 1797589800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH040762160000_109848028169_2021-11-29T03:07:43Z_p20931271_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "IBF Welterweight Title Eliminator : Liam Paro v David Papot",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797591600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "Michelin Grand Prix de France, Sprint Race",
+      "description": "From Bugatti Circuit in Le Mans, Sarthe, France.",
+      "scheduledDate": 1797593400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH028104880000_116227569555_2025-04-17T20:03:48Z_p445587_i_h8_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "Michelin Grand Prix of France",
+      "description": "From Circuit des 24 Heures du Mans in Le Mans, Sarthe, France.",
+      "scheduledDate": 1797595200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH028104880000_116227569555_2025-04-17T20:03:48Z_p445587_i_h8_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SailGP",
+      "episodeTitle": "Auckland, Day 1",
+      "description": "",
+      "scheduledDate": 1797598800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Sailing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH051028760000_116407128559_2021-04-23T21:46:53Z_p19827810_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SailGP",
+      "episodeTitle": "Auckland, Day 2",
+      "description": "",
+      "scheduledDate": 1797604200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Sailing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH051028760000_116407128559_2021-04-23T21:46:53Z_p19827810_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NASCAR Cup Series Highlights",
+      "episodeTitle": "Watkins Glen",
+      "description": "Watkins Glen highlights from 15 Sept. 2024.",
+      "scheduledDate": 1797609600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH046402800000_111930370884_2022-06-26T02:58:55Z_p22437633_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "2026 Season Review",
+      "description": "Action from MotoGP racing.",
+      "scheduledDate": 1797613200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Family, Classic sport event, Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH035853180000_114543852884_2017-10-24T00:43:00Z_p445588_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WSL Tour",
+      "episodeTitle": "Championship Tour: Lexus Pipe Masters",
+      "description": "Coverage of surfing action from the WSL.",
+      "scheduledDate": 1797616800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Surfing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH033247690000_115896627033_2019-03-19T05:40:29Z_p16589355_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

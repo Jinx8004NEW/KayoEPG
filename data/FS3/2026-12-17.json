@@ -2,9 +2,20 @@
   "channel": "FS3",
   "date": "2026-12-17",
   "source": "kayo",
-  "fetchedAt": 1797309332073,
-  "fetchedAtIST": "15/12/2026, 10:05:32 am",
+  "fetchedAt": 1797391828984,
+  "fetchedAtIST": "16/12/2026, 9:00:28 am",
   "events": [
+    {
+      "programTitle": "Getting a Round In",
+      "episodeTitle": "Season Review",
+      "description": "Australian professional golfer, Paul Gow hosts celebrities as his playing partners who share his love for the game of golf.",
+      "scheduledDate": 1797447600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf, Interview",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-16_SH048121120000_110998856207_2023-07-18T05:56:16Z_p25221374_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
     {
       "programTitle": "Legends Tour Highlights",
       "episodeTitle": "2026 Tour Championship",
@@ -226,15 +237,37 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_EP040914080741_116979421637_2026-11-24T19:34:49Z_GNLZZGG003ZYMFJ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "DP World Tour Golf",
-      "episodeTitle": "BMW Australian PGA Championship, Second Round",
-      "description": "From The Lakes Golf Club in Sydney.",
+      "programTitle": "On The Bubble",
+      "episodeTitle": "",
+      "description": "Golfers on the brink fight to keep their careers and futures afloat.",
       "scheduledDate": 1797519600000,
-      "duration": 120,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH067644590000_116895407967_2026-10-28T07:40:21Z_p34455622_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "My Game: Tiger Woods",
+      "episodeTitle": "Driver Control",
+      "description": "Distance has certainly been one of Tiger's biggest advantages, but as he explains, the key to great driving is finding the fairway. He demonstrates his preferred slap slice as well as his famous stinger.",
+      "scheduledDate": 1797521400000,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH035435950000_107134189906_2019-09-11T08:00:16Z_p17353505_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Saudi League Soccer",
+      "episodeTitle": "Al Hilal vs Abha",
+      "description": "From Kingdom Arena in Ar Riyad, Saudi Arabia.",
+      "scheduledDate": 1797522300000,
+      "duration": 135,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_EP040914080742_116979420991_2026-11-24T19:34:33Z_GNLZZGG003ZYM9F/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_EP046468500921_117080554705_2026-07-30T05:47:03Z_GNLZZGG003D0BBN/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "My Game: Tiger Woods",
@@ -257,6 +290,17 @@
       "programType": "Sports event",
       "genre": "Soccer",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_EP046468500921_116979422057_2026-07-30T05:47:03Z_GNLZZGG003D0BBN/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL",
+      "episodeTitle": "Los Angeles Golf Club v Boston Common Golf Club",
+      "description": "In the WGTL, Los Angeles Golf Club take on Boston Common at the SoFi Centre.",
+      "scheduledDate": 1797530400000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-17_SH066911130000_116893074507_2026-10-27T13:15:13Z_p34457857_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

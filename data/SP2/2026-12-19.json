@@ -1,0 +1,64 @@
+{
+  "channel": "SP2",
+  "date": "2026-12-19",
+  "source": "kayo",
+  "fetchedAt": 1797391828981,
+  "fetchedAtIST": "16/12/2026, 9:00:28 am",
+  "events": [
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Canterbury-Bankstown Bulldogs vs Manly-Warringah Sea Eagles",
+      "description": "From Accor Stadium in Sydney.",
+      "scheduledDate": 1797620400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-18_EP031720961150_117047501428_2026-04-07T15:08:27Z_GNLZZGG00325SN4/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "New Zealand Warriors vs North Queensland Cowboys",
+      "description": "From One NZ Stadium in Christchurch, New Zealand.",
+      "scheduledDate": 1797624000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-18_EP031720961151_117047501990_2026-04-07T15:08:05Z_GNLZZGG00325G4M/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Devin Haney v Liam Paro: Press Conference",
+      "episodeTitle": "",
+      "description": "Three-division champ Devin Haney and Australia's Liam Paro sit down to officially announce their title unification bout in San Francisco.",
+      "scheduledDate": 1797627600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-18_SH067061650000_116665758627_2026-11-10T06:34:16Z_p34580942_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Sydney Roosters vs Cronulla-Sutherland Sharks",
+      "description": "From Allianz Stadium in Sydney.",
+      "scheduledDate": 1797631200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-18_EP031720961243_117047501923_2026-09-13T13:41:51Z_GNLZZGG003NE49Y/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Parramatta Eels vs South Sydney Rabbitohs",
+      "description": "From CommBank Stadium in Parramatta, New South Wales, Australia.",
+      "scheduledDate": 1797634800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-18_EP031720961154_117047501835_2026-04-07T13:08:23Z_GNLZZGG00324QLN/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
