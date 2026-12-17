@@ -2,30 +2,85 @@
   "channel": "RTV",
   "date": "2026-12-20",
   "source": "kayo",
-  "fetchedAt": 1797483356036,
-  "fetchedAtIST": "17/12/2026, 10:25:56 am",
+  "fetchedAt": 1797519278039,
+  "fetchedAtIST": "17/12/2026, 8:24:38 pm",
   "events": [
     {
       "programTitle": "Racing Review",
       "episodeTitle": "",
       "description": "A full recap of racing from Wangaratta.",
       "scheduledDate": 1797705900000,
-      "duration": 75,
+      "duration": 30,
       "parentalRating": "NC",
       "programType": "Sports non-event",
       "genre": "Horse racing",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH065368570000_116895176401_2022-09-19T11:46:59Z_p872189_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
+      "programTitle": "Racing Review",
       "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "description": "A full recap of racing from Wangaratta.",
+      "scheduledDate": 1797707700000,
+      "duration": 45,
+      "parentalRating": "NC",
+      "programType": "Sports non-event",
+      "genre": "Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH065368570000_116895176401_2022-09-19T11:46:59Z_p872189_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Raceday Review",
+      "episodeTitle": "",
+      "description": "A look back at the action from events on the Australian horse racing calendar with analytics and in-depth reviews from the track.",
       "scheduledDate": 1797710400000,
-      "duration": 240,
-      "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "duration": 30,
+      "parentalRating": "NC",
+      "programType": "Sports non-event",
+      "genre": "Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH029304380000_107969744569_2019-10-09T23:20:18Z_p15316396_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "The Emergencies",
+      "episodeTitle": "",
+      "description": "Michael Felgate, Troy Corstens and Felix Von Hofe, alongside special guests, blend racing chat, entertaining personal stories and light-hearted competition and more.",
+      "scheduledDate": 1797712200000,
+      "duration": 30,
+      "parentalRating": "NC",
+      "programType": "Special",
+      "genre": "Special",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH066056070000_116592797272_2026-09-14T08:55:20Z_p34059952_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Cup Dreaming - Grahame Begg",
+      "episodeTitle": "",
+      "description": "Go behind the scenes with Grahame Begg as we follow Zakouma's journey through his spring preparation, culminating in the 2026 Melbourne Cup.",
+      "scheduledDate": 1797714000000,
+      "duration": 60,
+      "parentalRating": "NC",
+      "programType": "Special",
+      "genre": "Special, Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH067397440000_116995798147_2026-11-28T06:53:42Z_p34736146_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Correct Weight",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797717600000,
+      "duration": 110,
+      "parentalRating": "NC",
+      "programType": "Series",
+      "genre": "Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH064779780000_117203543851_2026-10-30T21:45:44Z_p33353868_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Correct Weight",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797724200000,
+      "duration": 10,
+      "parentalRating": "NC",
+      "programType": "Series",
+      "genre": "Horse racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/148460_2026-12-19_SH064779780000_117203543851_2026-10-30T21:45:44Z_p33353868_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

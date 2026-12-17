@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797483356013,
-  "fetchedAtIST": "17/12/2026, 10:25:56 am",
+  "fetchedAt": 1797519278009,
+  "fetchedAtIST": "17/12/2026, 8:24:38 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -72,10 +72,65 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_EP028104880159_117133031682_2020-09-17T20:00:19Z_p18757767_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "Boxing",
+      "episodeTitle": "Lewis Crocker vs. Liam Paro",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797661800000,
+      "duration": 29,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ski Classics",
+      "episodeTitle": "Bad Gastein",
+      "description": "",
+      "scheduledDate": 1797663000000,
+      "duration": 190,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cross-country skiing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH050116400000_116704940780_2022-12-13T18:26:12Z_p23621112_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Main Event",
+      "episodeTitle": "2025 Paro v Navarro",
+      "description": "A look at some of the best fights in Canelo Álvarez's career as he looks at becoming the unified Super Middleweight champion.",
+      "scheduledDate": 1797663540000,
+      "duration": 31,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH040762160000_109848028169_2021-11-29T03:07:43Z_p20931271_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "IBF Welterweight Title Eliminator : Liam Paro v David Papot",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797665400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Lewis Crocker vs. Liam Paro",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797667200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "Supercars Championship",
       "episodeTitle": "Bathurst 12 Hour - Race",
       "description": "Highlights and replays of classic races of the international motor racing series for Supercars.",
-      "scheduledDate": 1797661800000,
+      "scheduledDate": 1797669000000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Series",
@@ -86,8 +141,8 @@
       "programTitle": "Ski Classics",
       "episodeTitle": "Bad Gastein",
       "description": "",
-      "scheduledDate": 1797663000000,
-      "duration": 190,
+      "scheduledDate": 1797670200000,
+      "duration": 220,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cross-country skiing",
@@ -125,6 +180,17 @@
       "programType": "Sports non-event",
       "genre": "Special, Awards",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH067643970000_117133032254_2026-12-03T06:47:53Z_p34778360_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Main Event",
+      "episodeTitle": "2025 Paro v Navarro",
+      "description": "A look at some of the best fights in Canelo Álvarez's career as he looks at becoming the unified Super Middleweight champion.",
+      "scheduledDate": 1797683400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH040762160000_109848028169_2021-11-29T03:07:43Z_p20931271_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "SailGP",
@@ -175,7 +241,7 @@
       "episodeTitle": "Championship Tour: Lexus Pipe Masters",
       "description": "Coverage of surfing action from the WSL.",
       "scheduledDate": 1797703200000,
-      "duration": 120,
+      "duration": 480,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Surfing",

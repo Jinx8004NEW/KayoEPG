@@ -2,19 +2,85 @@
   "channel": "FS1",
   "date": "2026-12-20",
   "source": "kayo",
-  "fetchedAt": 1797483355985,
-  "fetchedAtIST": "17/12/2026, 10:25:55 am",
+  "fetchedAt": 1797519277985,
+  "fetchedAtIST": "17/12/2026, 8:24:37 pm",
   "events": [
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 3 Session 3: Australia vs. New Zealand",
+      "description": "From Adelaide Oval in Adelaide, South Australia, Australia.",
       "scheduledDate": 1797710400000,
-      "duration": 240,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_EP029804992036_116972634893_2026-12-09T02:00:37Z_GNLZZGG003KK27T/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Sydney Thunder v Sydney Sixers",
+      "description": "Highlights from Big Bash League matches.",
+      "scheduledDate": 1797714000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 3 Session 3: Australia vs. New Zealand",
+      "description": "From Adelaide Oval in Adelaide, South Australia, Australia.",
+      "scheduledDate": 1797715200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_EP029804992036_116972634893_2026-12-09T02:00:37Z_GNLZZGG003KK27T/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "1st Test, Day 3: South Africa v England",
+      "description": "Day three of the opening Test in a three-match series between South Africa and England at the Wanderers in Johannesburg.",
+      "scheduledDate": 1797716400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_SH033446590000_117206314909_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 3 Session 3: Australia vs. New Zealand",
+      "description": "From Adelaide Oval in Adelaide, South Australia, Australia.",
+      "scheduledDate": 1797717600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_EP029804992036_116972634893_2026-12-09T02:00:37Z_GNLZZGG003KK27T/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket Daily",
+      "episodeTitle": "Australia vs New Zealand, 2nd Test Day 4",
+      "description": "Jim Callinan and a panel of cricket experts discuss Australia's summer Test matches against the West Indies and South Africa ahead of play.",
+      "scheduledDate": 1797721200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_SH045509910000_116697404923_2022-11-25T02:36:51Z_p23475819_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 4 Pre Game: Australia vs New Zealand",
+      "description": "New Zealand resume at the crease after a strong opening session from the Black Caps.",
+      "scheduledDate": 1797723000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-19_SH033446590000_117206314909_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

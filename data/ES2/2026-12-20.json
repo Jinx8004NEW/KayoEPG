@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-20",
   "source": "kayo",
-  "fetchedAt": 1797483356030,
-  "fetchedAtIST": "17/12/2026, 10:25:56 am",
+  "fetchedAt": 1797519278033,
+  "fetchedAtIST": "17/12/2026, 8:24:38 pm",
   "events": [
     {
       "programTitle": "College Football Scoreboard",
@@ -26,6 +26,39 @@
       "programType": "Sports event",
       "genre": "Hockey",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH033422280000_111816992655_2024-05-17T01:23:08Z_p191278_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football Postgame",
+      "episodeTitle": "",
+      "description": "Highlights, news and expert analysis on bowl game action and key matchups.",
+      "scheduledDate": 1797712800000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH045953520000_104352075422_2022-12-29T03:05:36Z_p23735211_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN FC Shorts",
+      "episodeTitle": "1988 FA Cup Final",
+      "description": "Presents top football highlights in YouTube Shorts.",
+      "scheduledDate": 1797713400000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH046564100000_117214079561_2023-05-17T15:16:11Z_p24027877_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Ferris State vs. Harding",
+      "description": "From McKinney ISD Stadium in McKinney, Texas.",
+      "scheduledDate": 1797714000000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP064738033758_117214078951_2026-12-16T10:55:48Z_GNLZZGG003Q1C4E/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "In Depth With Graham Bensinger",

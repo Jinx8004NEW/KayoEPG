@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797483355995,
-  "fetchedAtIST": "17/12/2026, 10:25:55 am",
+  "fetchedAt": 1797519277994,
+  "fetchedAtIST": "17/12/2026, 8:24:37 pm",
   "events": [
     {
       "programTitle": "WTGL",
@@ -149,15 +149,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH066911130000_116893074507_2026-10-27T13:15:13Z_p34457857_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "PGA Tour Champions Golf",
-      "episodeTitle": "PNC Championship, First Round",
+      "programTitle": "PNC Championship Golf",
+      "episodeTitle": "Round 1",
       "description": "From Ritz-Carlton Golf Club in Orlando, Fla.",
       "scheduledDate": 1797703200000,
-      "duration": 120,
+      "duration": 300,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH034248570000_115882699231_2017-11-07T21:05:00Z_p14792051_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH067700280000_117203319679_2025-12-17T15:35:29Z_p31981368_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
