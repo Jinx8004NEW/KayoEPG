@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797461726316,
-  "fetchedAtIST": "17/12/2026, 4:25:26 am",
+  "fetchedAt": 1797483355995,
+  "fetchedAtIST": "17/12/2026, 10:25:55 am",
   "events": [
     {
       "programTitle": "WTGL",
@@ -48,6 +48,116 @@
       "programType": "Sports event",
       "genre": "Golf",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-18_EP030899371439_117047501461_2026-11-08T09:23:20Z_GNLZZGG003X76SE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 U.S. Open Golf Championship",
+      "episodeTitle": "Final Round",
+      "description": "From Shinnecock Hills Golf Club in Southampton, N.Y.",
+      "scheduledDate": 1797642000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH064542240000_112499598926_2026-05-15T14:55:51Z_p32512180_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 Open Championship",
+      "episodeTitle": "Final Round",
+      "description": "From Royal Birkdale Golf Club in Southport, Lancashire, England.",
+      "scheduledDate": 1797649200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH065192120000_117047501435_2026-06-18T14:36:18Z_p32512173_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Season in Review",
+      "description": "Moments from the season.",
+      "scheduledDate": 1797656400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH042951570000_107487114339_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "On The Bubble",
+      "episodeTitle": "",
+      "description": "Golfers on the brink fight to keep their careers and futures afloat.",
+      "scheduledDate": 1797660000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH067644590000_116895407967_2026-10-28T07:40:21Z_p34455622_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL",
+      "episodeTitle": "Los Angeles Golf Club v Boston Common Golf Club",
+      "description": "In the WGTL, Los Angeles Golf Club take on Boston Common at the SoFi Centre.",
+      "scheduledDate": 1797661800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH066911130000_116893074507_2026-10-27T13:15:13Z_p34457857_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India vs Sri Lanka",
+      "description": "From M. Chinnaswamy Stadium in Bangalore, Karnataka, India.",
+      "scheduledDate": 1797667200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_EP029804690388_116895176434_2026-11-23T22:56:40Z_GNLZZGG003ZLGQ0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India vs Sri Lanka",
+      "description": "From Narendra Modi Stadium in Ahmedabad, India.",
+      "scheduledDate": 1797668400000,
+      "duration": 480,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_EP029804690389_117047501248_2026-11-23T23:01:16Z_GNLZZGG003ZLMHK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India vs Sri Lanka",
+      "description": "From Narendra Modi Stadium in Ahmedabad, India.",
+      "scheduledDate": 1797697200000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_EP029804690389_117047501248_2026-11-23T23:01:16Z_GNLZZGG003ZLMHK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL",
+      "episodeTitle": "Los Angeles Golf Club v Boston Common Golf Club",
+      "description": "In the WGTL, Los Angeles Golf Club take on Boston Common at the SoFi Centre.",
+      "scheduledDate": 1797697800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH066911130000_116893074507_2026-10-27T13:15:13Z_p34457857_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Champions Golf",
+      "episodeTitle": "PNC Championship, First Round",
+      "description": "From Ritz-Carlton Golf Club in Orlando, Fla.",
+      "scheduledDate": 1797703200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH034248570000_115882699231_2017-11-07T21:05:00Z_p14792051_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

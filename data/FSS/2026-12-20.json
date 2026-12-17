@@ -1,0 +1,42 @@
+{
+  "channel": "FSS",
+  "date": "2026-12-20",
+  "source": "kayo",
+  "fetchedAt": 1797483356019,
+  "fetchedAtIST": "17/12/2026, 10:25:56 am",
+  "events": [
+    {
+      "programTitle": "Darts",
+      "episodeTitle": "PDC World Darts Championship: Day 9, Night Session",
+      "description": "Covering of all the action from darts events around the world.",
+      "scheduledDate": 1797706800000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-19_SH032967320000_116705426601_2024-10-04T13:14:55Z_p644283_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "The Phil Taylor Years",
+      "description": "Phil Taylor is undeniably the greatest darts player in history, having secured an unmatched 16 world championship titles. The legendary star reflects on his triumphant years in the PDC World Darts Championship.",
+      "scheduledDate": 1797721200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-19_SH049576240000_116791778228_2024-06-10T11:33:33Z_p26016095_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "John Part's World Championship Journey from 2001 to 2008",
+      "description": "John Part, the first non-UK player to reach the PDC World Darts Championship final in 2001, discusses his remarkable journey. He later went on to win two world championships.",
+      "scheduledDate": 1797723000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-19_EP049576240005_116973700370_2024-02-29T13:23:25Z_p26016118_e_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

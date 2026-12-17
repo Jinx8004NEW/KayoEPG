@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797461726335,
-  "fetchedAtIST": "17/12/2026, 4:25:26 am",
+  "fetchedAt": 1797483356029,
+  "fetchedAtIST": "17/12/2026, 10:25:56 am",
   "events": [
     {
       "programTitle": "NBA Today",
@@ -59,6 +59,149 @@
       "programType": "Sports event",
       "genre": "Basketball",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-18_EP066460472014_117146094229_2026-10-17T04:55:10Z_GNLZZGG003SFFT3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "",
+      "description": "All of the best action from the National Football League.",
+      "scheduledDate": 1797642000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH060667300000_113358670220_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Spirit of Yachting",
+      "episodeTitle": "Rolex SailGP 2026",
+      "description": "The yachting enthusiast host reports all the latest news, coverage of all the key events related to the world of yachts.",
+      "scheduledDate": 1797643800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Yacht racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH033277510000_117118444485_2016-12-12T18:21:00Z_p8754277_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ONE Fight Night 50",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797645600000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Mixed martial arts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH067715050000_117133031501_2026-12-14T13:57:20Z_p34706693_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's College Basketball",
+      "episodeTitle": "Baylor vs Tennessee",
+      "description": "From Bridgestone Arena in Nashville, Tenn.",
+      "scheduledDate": 1797660000000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP066460472014_117146094229_2026-10-17T04:55:10Z_GNLZZGG003SFFT3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN FC",
+      "episodeTitle": "",
+      "description": "ESPN FC brings you a round-up of the latest news from the world of football, including in-depth analysis and exclusive interviews.",
+      "scheduledDate": 1797665400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Soccer, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WNBL",
+      "episodeTitle": "Tasmania Jewels vs. University of Canberra Capitals",
+      "description": "From MyState Bank Arena in Hobart, Tasmania, Australia.",
+      "scheduledDate": 1797667200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP029292910585_117133032045_2026-12-16T07:58:38Z_GNLZZGG003Q12YJ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NHL Hockey",
+      "episodeTitle": "Chicago Blackhawks vs Ottawa Senators",
+      "description": "From PSD Bank Dome in Düsseldorf, Germany.",
+      "scheduledDate": 1797674400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Hockey",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP033422285037_117133031873_2026-08-02T05:35:52Z_GNLZZGG003DJDY0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Florida Atlantic vs. UConn",
+      "description": "From Flagler Credit Union Stadium in Boca Raton, Fla.",
+      "scheduledDate": 1797681600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP064738033754_117133032212_2026-12-15T22:44:05Z_GNLZZGG003LEZPT/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Cincinnati vs. Alabama",
+      "description": "From Raymond James Stadium in Tampa, Fla.",
+      "scheduledDate": 1797688800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP064738033755_117133032077_2026-12-10T01:34:01Z_GNLZZGG003L1RWE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "UEFA Women's Champions League Football",
+      "episodeTitle": "Best Goals of the League Phase",
+      "description": "Covers the competition involving the top club teams from countries affiliated with UEFA.",
+      "scheduledDate": 1797696000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH057461280000_117033647167_2022-10-13T10:48:35Z_p8694945_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "UEFA Women's Champions League Football",
+      "episodeTitle": "League Phase Review",
+      "description": "Covers the competition involving the top club teams from countries affiliated with UEFA.",
+      "scheduledDate": 1797697800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH057461280000_117033647167_2022-10-13T10:48:35Z_p8694945_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football Kickoff Show",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1797699600000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH041355040000_117133031366_2021-12-22T06:17:00Z_p8227294_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Tennessee vs Iowa",
+      "description": "From Neyland Stadium in Knoxville, Tenn.",
+      "scheduledDate": 1797700200000,
+      "duration": 110,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP064738033732_117181755463_2026-12-17T00:22:53Z_GNLZZGG003Q6DQK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

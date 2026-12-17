@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797391828998,
-  "fetchedAtIST": "16/12/2026, 9:00:28 am",
+  "fetchedAt": 1797483356013,
+  "fetchedAtIST": "17/12/2026, 10:25:56 am",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -15,6 +15,171 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-18_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NASCAR Cup Series Highlights",
+      "episodeTitle": "All Star Race",
+      "description": "Highlights from the All Star Race held as part of the NASCAR Cup Series, where professional racecar drivers compete against each other for victory.",
+      "scheduledDate": 1797645600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH046402800000_111930370884_2022-06-26T02:58:55Z_p22437633_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIM Superbike World Championship",
+      "episodeTitle": "Italian Round, Race 1",
+      "description": "From Cremona Circuit in Lombardy, Italy.",
+      "scheduledDate": 1797649200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_EP050933440122_117133031691_2026-09-24T19:24:12Z_GNLZZGG003PKNCT/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIM Superbike World Championship",
+      "episodeTitle": "Italian Round, Race 2",
+      "description": "From Cremona Circuit in Lombardy, Italy.",
+      "scheduledDate": 1797652800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_EP050933440123_117133031569_2026-09-25T15:23:40Z_GNLZZGG003PQGPY/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "Monster Energy Grand Prix of Catalunya, Sprint Race",
+      "description": "From Circuit de Barcelona-Catalunya in Barcelona, Spain.",
+      "scheduledDate": 1797656400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_EP028104881509_117133031701_2026-03-30T15:25:30Z_p32391000_b_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "Catalunya, MotoGP: Race",
+      "description": "From Circuit de Barcelona-Catalunya in Barcelona, Spain.",
+      "scheduledDate": 1797658200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_EP028104880159_117133031682_2020-09-17T20:00:19Z_p18757767_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Championship",
+      "episodeTitle": "Bathurst 12 Hour - Race",
+      "description": "Highlights and replays of classic races of the international motor racing series for Supercars.",
+      "scheduledDate": 1797661800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH035728470000_113699461789_2018-12-17T21:00:00Z_p16276370_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ski Classics",
+      "episodeTitle": "Bad Gastein",
+      "description": "",
+      "scheduledDate": 1797663000000,
+      "duration": 190,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cross-country skiing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH050116400000_116704940780_2022-12-13T18:26:12Z_p23621112_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "IBF Welterweight Title Eliminator : Liam Paro v David Papot",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797674400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Boxing",
+      "episodeTitle": "Lewis Crocker vs. Liam Paro",
+      "description": "All the boxing action.",
+      "scheduledDate": 1797676200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Boxing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH034582530000_115283538146_2026-09-15T20:15:19Z_p343935_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIA Awards",
+      "episodeTitle": "",
+      "description": "The FIA Awards is the main celebration of world motorsport, bringing together FIA World Champions, legendary figures and leading manufacturers for an end-of-season show.",
+      "scheduledDate": 1797678000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Awards",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH067643970000_117133032254_2026-12-03T06:47:53Z_p34778360_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SailGP",
+      "episodeTitle": "Sydney: Day 1",
+      "description": "Returning to the iconic waters of Sydney Harbour, round nine of the SailGP season begins. Led by Olympic gold medallist Tom Slingsby, Australia sailed to victory here in season two.",
+      "scheduledDate": 1797685200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sailing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH039936010000_114533717210_2024-11-22T10:14:23Z_p16560598_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Bowls",
+      "episodeTitle": "Bowls Premier League 24: Final Day",
+      "description": "",
+      "scheduledDate": 1797690600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Bowling, Bowls",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH046610930000_117133031506_2023-03-13T13:30:43Z_p8381640_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "My Game: Tiger Woods",
+      "episodeTitle": "My Equipment",
+      "description": "Tiger explains the detailed process he goes through to select his equipment.",
+      "scheduledDate": 1797694200000,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH035435950000_107134189906_2019-09-11T08:00:16Z_p17353505_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Saudi Super Cup Soccer",
+      "episodeTitle": "Al Qadsiah vs Al Ahli",
+      "description": "From Prince Mohamed bin Fahd Stadium in Ad Dammam, Ash Sharqiyah, Saudi Arabia.",
+      "scheduledDate": 1797695100000,
+      "duration": 135,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_EP052506390006_117133032037_2026-11-05T23:33:23Z_GNLZZGG003X2K1Y/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WSL Tour",
+      "episodeTitle": "Championship Tour: Lexus Pipe Masters",
+      "description": "Coverage of surfing action from the WSL.",
+      "scheduledDate": 1797703200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Surfing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-19_SH033247690000_115896627033_2019-03-19T05:40:29Z_p16589355_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
