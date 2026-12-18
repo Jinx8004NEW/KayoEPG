@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797567488184,
-  "fetchedAtIST": "18/12/2026, 9:48:08 am",
+  "fetchedAt": 1797605072091,
+  "fetchedAtIST": "18/12/2026, 8:14:32 pm",
   "events": [
     {
       "programTitle": "WTGL",
@@ -65,7 +65,7 @@
       "episodeTitle": "Final Round",
       "description": "From Royal Birkdale Golf Club in Southport, Lancashire, England.",
       "scheduledDate": 1797649200000,
-      "duration": 120,
+      "duration": 125,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Golf",
@@ -77,6 +77,17 @@
       "description": "Moments from the season.",
       "scheduledDate": 1797656400000,
       "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH042951570000_107487114339_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Season in Review",
+      "description": "Moments from the season.",
+      "scheduledDate": 1797656700000,
+      "duration": 55,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Golf",
@@ -157,7 +168,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH067700280000_117203319679_2025-12-17T15:35:29Z_p31981368_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-19_SH067700280000_117292867028_2025-12-17T15:35:29Z_p31981368_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

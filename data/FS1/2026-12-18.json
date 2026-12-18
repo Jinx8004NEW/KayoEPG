@@ -2,8 +2,8 @@
   "channel": "FS1",
   "date": "2026-12-18",
   "source": "kayo",
-  "fetchedAt": 1797567488169,
-  "fetchedAtIST": "18/12/2026, 9:48:08 am",
+  "fetchedAt": 1797605072084,
+  "fetchedAtIST": "18/12/2026, 8:14:32 pm",
   "events": [
     {
       "programTitle": "Test Cricket",
@@ -216,8 +216,8 @@
     },
     {
       "programTitle": "ILT20",
-      "episodeTitle": "Qualifier 2: Teams TBA",
-      "description": "From Sharjah Cricket Stadium in Sharjah, Ash Shariqah, United Arab Emirates.",
+      "episodeTitle": "Qualifier 2: Gulf Giants vs Dubai Capitals",
+      "description": "From Dubai International Cricket Stadium in Dubai, United Arab Emirates.",
       "scheduledDate": 1797603900000,
       "duration": 225,
       "parentalRating": "",
@@ -227,14 +227,14 @@
     },
     {
       "programTitle": "One-Day International Cricket",
-      "episodeTitle": "India vs Sri Lanka",
-      "description": "From M. Chinnaswamy Stadium in Bangalore, Karnataka, India.",
+      "episodeTitle": "3rd ODI: India vs Sri Lanka",
+      "description": "Highlights from the 3rd ODI match played between India and Sri Lanka.",
       "scheduledDate": 1797617400000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_EP029804690388_116895176434_2026-11-23T22:56:40Z_GNLZZGG003ZLGQ0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-18_SH034583010000_117294330743_2026-12-17T11:05:48Z_p8509066_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

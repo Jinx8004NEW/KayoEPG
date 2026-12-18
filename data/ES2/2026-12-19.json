@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-19",
   "source": "kayo",
-  "fetchedAt": 1797567488230,
-  "fetchedAtIST": "18/12/2026, 9:48:08 am",
+  "fetchedAt": 1797605072112,
+  "fetchedAtIST": "18/12/2026, 8:14:32 pm",
   "events": [
     {
       "programTitle": "NBA Today",
@@ -153,22 +153,22 @@
       "episodeTitle": "Cincinnati vs. Alabama",
       "description": "From Raymond James Stadium in Tampa, Fla.",
       "scheduledDate": 1797688800000,
-      "duration": 150,
+      "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_EP064738033755_117193329481_2026-12-10T01:34:01Z_GNLZZGG003L1RWE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "UEFA Women's Champions League Football",
-      "episodeTitle": "Best Goals of the League Phase",
-      "description": "Covers the competition involving the top club teams from countries affiliated with UEFA.",
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "",
+      "description": "",
       "scheduledDate": 1797696000000,
       "duration": 30,
       "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Classic sport event, Soccer",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH057461280000_117033647167_2022-10-13T10:48:35Z_p8694945_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-19_SH066608350000_114796305168_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "UEFA Women's Champions League Football",
