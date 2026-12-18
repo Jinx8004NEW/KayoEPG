@@ -1,0 +1,42 @@
+{
+  "channel": "FSS",
+  "date": "2026-12-21",
+  "source": "kayo",
+  "fetchedAt": 1797567488217,
+  "fetchedAtIST": "18/12/2026, 9:48:08 am",
+  "events": [
+    {
+      "programTitle": "Darts",
+      "episodeTitle": "PDC World Darts Championship: Day 10, Night Session",
+      "description": "Covering of all the action from darts events around the world.",
+      "scheduledDate": 1797793200000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-20_SH032967320000_116705426601_2024-10-04T13:14:55Z_p644283_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "The Rise Of MVG",
+      "description": "Examines first-hand accounts of Michael Van Gerwen's incredible rise, from his 2008 debut to taking the great Phil Taylor all the way in 2013.",
+      "scheduledDate": 1797807600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-20_EP049576240006_116979420185_2024-12-12T10:03:37Z_p26016135_e_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "Gary Anderson Back-to-Back",
+      "description": "Gary Anderson became only the third player to win back-to-back PDC World Championship titles with wins in 2015 and 2016. Gary talks about his journey from the moment he first threw a dart to how he reached the very summit of the sport.",
+      "scheduledDate": 1797809400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-20_EP049576240007_116972634899_2023-11-22T14:23:52Z_p26016149_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

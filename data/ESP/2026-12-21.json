@@ -1,0 +1,31 @@
+{
+  "channel": "ESP",
+  "date": "2026-12-21",
+  "source": "kayo",
+  "fetchedAt": 1797567488225,
+  "fetchedAtIST": "18/12/2026, 9:48:08 am",
+  "events": [
+    {
+      "programTitle": "In Depth With Graham Bensinger",
+      "episodeTitle": "T.J. Watt",
+      "description": "Renowned journalist Graham Bensinger interviews some of the biggest names in sports, discussing their lives and careers and some controversial topics.",
+      "scheduledDate": 1797800400000,
+      "duration": 25,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Sports talk, Interview",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP033308670151_117214079714_2025-09-05T17:14:09Z_p31054958_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Los Angeles Rams vs Dallas Cowboys",
+      "description": "From SoFi Stadium in Inglewood, Calif.",
+      "scheduledDate": 1797801900000,
+      "duration": 185,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP029371132054_117245461646_2026-07-15T07:37:37Z_GNLZZGG0039LNVX/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

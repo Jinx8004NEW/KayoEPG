@@ -1,0 +1,31 @@
+{
+  "channel": "FS3",
+  "date": "2026-12-21",
+  "source": "kayo",
+  "fetchedAt": 1797567488185,
+  "fetchedAtIST": "18/12/2026, 9:48:08 am",
+  "events": [
+    {
+      "programTitle": "2026 U.S. Women's Open Golf Championship",
+      "episodeTitle": "Final Round",
+      "description": "",
+      "scheduledDate": 1797802200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-20_SH064542250000_117224860820_2026-05-18T04:35:47Z_p32655999_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 AIG Women's Open",
+      "episodeTitle": "Final Round",
+      "description": "From Royal Lytham & St. Annes Golf Club in Lancashire, England.",
+      "scheduledDate": 1797809400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-20_SH065393740000_117224860806_2026-06-24T18:05:53Z_p33089184_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
