@@ -1,0 +1,42 @@
+{
+  "channel": "FS3",
+  "date": "2026-12-22",
+  "source": "kayo",
+  "fetchedAt": 1797653626112,
+  "fetchedAtIST": "19/12/2026, 9:43:46 am",
+  "events": [
+    {
+      "programTitle": "European PGA Tour Highlights",
+      "episodeTitle": "Race to Dubai",
+      "description": "All the action and highlights from European Tour golf.",
+      "scheduledDate": 1797886800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH037026900000_116981180056_2022-09-05T13:56:59Z_p9656797_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "LPGA Tour Golf",
+      "episodeTitle": "Cme Group Tour Championship, Final Round",
+      "description": "Professional female golfers compete against each other during the LPGA Tour Dow Championship to win the title.",
+      "scheduledDate": 1797888600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH047138530000_117224860810_2025-08-07T09:24:15Z_p8768636_i_h10_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "New York Golf Club vs. Atlanta Drive GC",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1797895800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

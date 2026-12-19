@@ -1,0 +1,31 @@
+{
+  "channel": "ESP",
+  "date": "2026-12-22",
+  "source": "kayo",
+  "fetchedAt": 1797653626132,
+  "fetchedAtIST": "19/12/2026, 9:43:46 am",
+  "events": [
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Texas State vs. Western Michigan",
+      "description": "From Albertsons Stadium in Boise, Idaho.",
+      "scheduledDate": 1797881400000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-21_EP064738033763_117282030786_2026-12-08T16:58:42Z_GNLZZGG003KZRKE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Monday Night Countdown",
+      "episodeTitle": "",
+      "description": "Analysts Matt Hasselbeck, Robert Griffin III and Scott Van Pelt discuss Sunday's NFL games and the latest league news.",
+      "scheduledDate": 1797894000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-21_SH033280040000_117294629426_2024-11-21T10:13:40Z_p806866_i_h11_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

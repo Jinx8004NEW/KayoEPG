@@ -1,0 +1,64 @@
+{
+  "channel": "SP2",
+  "date": "2026-12-22",
+  "source": "kayo",
+  "fetchedAt": 1797653626108,
+  "fetchedAtIST": "19/12/2026, 9:43:46 am",
+  "events": [
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "South Sydney Rabbitohs vs Melbourne Storm",
+      "description": "From Accor Stadium in Sydney.",
+      "scheduledDate": 1797879600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-21_EP031720961186_117294629263_2026-02-24T08:13:41Z_GNLZZGG002YYEHZ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Canberra Raiders vs Wests Tigers",
+      "description": "From GIO Stadium Canberra in Bruce, Australian Capital Territory, Australia.",
+      "scheduledDate": 1797883200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-21_EP031720961181_117294629439_2026-02-24T16:30:55Z_GNLZZGG002E1FW2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Canterbury-Bankstown Bulldogs vs New Zealand Warriors",
+      "description": "From Accor Stadium in Sydney.",
+      "scheduledDate": 1797886800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-21_EP031720961187_117294629349_2026-02-24T10:33:07Z_GNLZZGG002YEGX5/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "North Queensland Cowboys vs Brisbane Broncos",
+      "description": "From Queensland Country Bank Stadium in Townsville, Queensland, Australia.",
+      "scheduledDate": 1797890400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-21_EP031720961188_117279641793_2026-02-16T07:49:55Z_GNLZZGG002QQDEB/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "St. George Illawarra Dragons vs Gold Coast Titans",
+      "description": "From Jubilee Stadium in Sydney.",
+      "scheduledDate": 1797894000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-21_EP031720961189_117294629244_2026-02-10T03:00:44Z_GNLZZGG002QDZ6F/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
