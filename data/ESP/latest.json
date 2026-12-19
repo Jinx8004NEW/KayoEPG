@@ -1,196 +1,185 @@
 {
   "channel": "ESP",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "kayo",
-  "fetchedAt": 1797688422937,
-  "fetchedAtIST": "19/12/2026, 7:23:42 pm",
+  "fetchedAt": 1797708844027,
+  "fetchedAtIST": "20/12/2026, 1:04:04 am",
   "events": [
     {
       "programTitle": "College Football",
-      "episodeTitle": "Cincinnati vs. Alabama",
-      "description": "From Raymond James Stadium in Tampa, Fla.",
-      "scheduledDate": 1797622200000,
+      "episodeTitle": "Texas vs. Boise State",
+      "description": "From Darrell K. Royal - Texas Memorial Stadium in Austin, Texas.",
+      "scheduledDate": 1797712800000,
       "duration": 210,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-18_EP064738033755_117193329481_2026-12-10T01:34:01Z_GNLZZGG003L1RWE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1797624000000,
-      "duration": 240,
-      "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-18_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "College GameDay",
-      "episodeTitle": "",
-      "description": "Rece Davis, Lee Corso, Kirk Herbstreit, and Desmond Howard provide their take on US football, complete with reports and unique analysis.",
-      "scheduledDate": 1797634800000,
-      "duration": 120,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-18_SH033268870000_116956969840_2024-11-04T17:34:02Z_p629309_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "College Football Kickoff Show",
-      "episodeTitle": "",
-      "description": "",
-      "scheduledDate": 1797642000000,
-      "duration": 10,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH041355040000_117133031366_2021-12-22T06:17:00Z_p8227294_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "College Football",
-      "episodeTitle": "CFP First Round: Indiana vs BYU",
-      "description": "From LaVell Edwards Stadium in Provo, Utah",
-      "scheduledDate": 1797642600000,
-      "duration": 210,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Playoff sports, Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_EP064738033743_117341243626_2026-12-18T23:21:31Z_GNLZZGG003QRXM5/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_EP064738033757_117315832768_2026-12-18T15:13:28Z_GNLZZGG003QJ7FG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "College Football Postgame",
       "episodeTitle": "",
       "description": "Highlights, news and expert analysis on bowl game action and key matchups.",
-      "scheduledDate": 1797655200000,
+      "scheduledDate": 1797725400000,
       "duration": 10,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH045953520000_104352075422_2022-12-29T03:05:36Z_p23735211_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH045953520000_104352075422_2022-12-29T03:05:36Z_p23735211_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "SportsCenter With Scott Van Pelt",
-      "episodeTitle": "",
-      "description": "Scott Van Pelt presents the day in sport through his unique perspective with highlights, special guests and his One Big Thing commentary.",
-      "scheduledDate": 1797655800000,
-      "duration": 70,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "News, Sports talk",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH034580420000_116900092935_2017-02-22T22:01:00Z_p13816005_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Ball or Nothin'",
+      "programTitle": "College Football Pregame",
       "episodeTitle": "",
       "description": "",
-      "scheduledDate": 1797660000000,
-      "duration": 30,
+      "scheduledDate": 1797726000000,
+      "duration": 10,
       "parentalRating": "",
       "programType": "Sports non-event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH066608350000_114796305168_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH045952700000_117133032156_2022-12-29T02:55:49Z_p23734866_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "NBL",
-      "episodeTitle": "Brisbane Bullets vs Adelaide 36ers",
-      "description": "Transmisja z hali Adelaide Entertainment Centre w Hindmarsh, Australia.",
-      "scheduledDate": 1797661800000,
-      "duration": 120,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_EP029269501468_117133031420_2026-12-08T22:55:59Z_GNLZZGG003KZY8S/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NBL Pregame",
+      "programTitle": "College Football Playoff Showcase",
       "episodeTitle": "",
-      "description": "A preview of upcoming games from the National Basketball League.",
-      "scheduledDate": 1797669000000,
-      "duration": 30,
+      "description": "",
+      "scheduledDate": 1797726600000,
+      "duration": 10,
       "parentalRating": "",
       "programType": "Sports non-event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH048723300000_116979419714_2023-09-20T11:04:17Z_p25650942_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NBL",
-      "episodeTitle": "South East Melbourne Phoenix vs Sydney Kings",
-      "description": "From John Cain Arena in Melbourne, Victoria, Australia.",
-      "scheduledDate": 1797670800000,
-      "duration": 120,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_EP029269501334_112101006879_2026-01-16T22:31:17Z_GNLZZGG002SKWHV/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH041658340000_117133031879_2022-01-12T01:37:05Z_p12263405_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "College Football",
-      "episodeTitle": "CFP First Round: Indiana vs BYU",
-      "description": "From LaVell Edwards Stadium in Provo, Utah",
-      "scheduledDate": 1797678000000,
+      "episodeTitle": "Miami vs. Texas Tech",
+      "description": "From Hard Rock Stadium in Miami Gardens, Fla.",
+      "scheduledDate": 1797727200000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP064738033759_117181755455_2026-12-17T00:31:40Z_GNLZZGG003Q6M95/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's College Basketball",
+      "episodeTitle": "USC vs Notre Dame",
+      "description": "From Michelob ULTRA Arena in Las Vegas.",
+      "scheduledDate": 1797739800000,
+      "duration": 110,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP066460472121_117334168225_2026-12-14T21:54:42Z_GNLZZGG003LMNRF/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1797746400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH033259060000_117229511372_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026: Chicago Bulls vs. Dallas Mavericks",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1797750000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN FC",
+      "episodeTitle": "",
+      "description": "ESPN FC brings you a round-up of the latest news from the world of football, including in-depth analysis and exclusive interviews.",
+      "scheduledDate": 1797751800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Soccer, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Dallas Mavericks vs Chicago Bulls",
+      "description": "From American Airlines Center in Dallas.",
+      "scheduledDate": 1797753600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP030658785866_117133031868_2026-09-02T23:08:45Z_GNLZZGG003M9YQR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Texas vs. Boise State",
+      "description": "From Darrell K. Royal - Texas Memorial Stadium in Austin, Texas.",
+      "scheduledDate": 1797760800000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_EP064738033743_117355034334_2026-12-19T03:53:14Z_GNLZZGG003QV54F/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP064738033757_117315832768_2026-12-18T15:13:28Z_GNLZZGG003QJ7FG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Ball or Nothin'",
-      "episodeTitle": "",
-      "description": "",
-      "scheduledDate": 1797685200000,
-      "duration": 30,
+      "programTitle": "College Football",
+      "episodeTitle": "Miami vs. Texas Tech",
+      "description": "From Hard Rock Stadium in Miami Gardens, Fla.",
+      "scheduledDate": 1797768000000,
+      "duration": 120,
       "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH066608350000_114796305168_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP064738033759_117181755455_2026-12-17T00:31:40Z_GNLZZGG003Q6M95/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NFL Blitz",
       "episodeTitle": "",
       "description": "All of the best action from the National Football League.",
-      "scheduledDate": 1797687000000,
+      "scheduledDate": 1797775200000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Family, Football, News, Newsmagazine",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH060667300000_113358670220_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH060667300000_117383427515_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "College GameDay",
+      "programTitle": "NFL Matchup",
       "episodeTitle": "",
-      "description": "Rece Davis, Lee Corso, Kirk Herbstreit, and Desmond Howard provide their take on US football, complete with reports and unique analysis.",
-      "scheduledDate": 1797688800000,
+      "description": "Get the latest news, info, analysis and straight talk from around all the action of the National Football League.",
+      "scheduledDate": 1797777000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH033308410000_117133032145_2022-08-28T09:45:48Z_p816920_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Sunday NFL Countdown",
+      "episodeTitle": "",
+      "description": "Samantha Ponder, with a team of analysts, introduces the features and directs the storylines associated with the day's games.",
+      "scheduledDate": 1797778800000,
       "duration": 180,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH033268870000_116956969840_2024-11-04T17:34:02Z_p629309_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_SH033308210000_117133031369_2019-09-06T20:20:11Z_p924452_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "College Football Kickoff Show",
-      "episodeTitle": "",
-      "description": "",
-      "scheduledDate": 1797699600000,
-      "duration": 10,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_SH041355040000_117133031366_2021-12-22T06:17:00Z_p8227294_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "College Football",
-      "episodeTitle": "Tennessee vs Iowa",
-      "description": "From Neyland Stadium in Knoxville, Tenn.",
-      "scheduledDate": 1797700200000,
-      "duration": 210,
+      "programTitle": "NFL Football",
+      "episodeTitle": "Carolina Panthers vs Cincinnati Bengals",
+      "description": "From Bank of America Stadium in Charlotte, N.C.",
+      "scheduledDate": 1797789600000,
+      "duration": 180,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Playoff sports, Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-19_EP064738033732_117181755463_2026-12-17T00:22:53Z_GNLZZGG003Q6DQK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-20_EP029371132047_117313447469_2026-07-15T07:35:02Z_GNLZZGG0039QP87/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
