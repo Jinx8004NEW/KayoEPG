@@ -1,0 +1,64 @@
+{
+  "channel": "SP2",
+  "date": "2026-12-23",
+  "source": "kayo",
+  "fetchedAt": 1797738997575,
+  "fetchedAtIST": "20/12/2026, 9:26:37 am",
+  "events": [
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Brisbane Broncos vs Newcastle Knights",
+      "description": "From Suncorp Stadium in Milton, Queensland, Australia.",
+      "scheduledDate": 1797966000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-22_EP031720961196_117320058686_2026-02-24T06:08:16Z_GNLZZGG002YQG7R/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Cronulla-Sutherland Sharks vs South Sydney Rabbitohs",
+      "description": "From Ocean Protect Stadium in Woolooware, New South Wales, Australia.",
+      "scheduledDate": 1797969600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-22_EP031720961197_117320058682_2026-02-10T03:20:12Z_GNLZZGG002QDLD2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Wests Tigers vs Parramatta Eels",
+      "description": "From CommBank Stadium in Parramatta, New South Wales, Australia.",
+      "scheduledDate": 1797973200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-22_EP031720961198_117320058672_2026-02-24T16:26:35Z_GNLZZGG002E1S43/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Gold Coast Titans vs North Queensland Cowboys",
+      "description": "From Cbus Super Stadium in Robina, Australia.",
+      "scheduledDate": 1797976800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-22_EP031720961199_117320058071_2026-02-10T03:16:44Z_GNLZZGG002QDSWV/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "New Zealand Warriors vs Penrith Panthers",
+      "description": "From Go Media Stadium in Penrose, Auckland, New Zealand.",
+      "scheduledDate": 1797980400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-22_EP031720961200_117320057773_2026-02-24T08:14:04Z_GNLZZGG002YYQYD/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "channel": "FS1",
+  "date": "2026-12-23",
+  "source": "kayo",
+  "fetchedAt": 1797738997564,
+  "fetchedAtIST": "20/12/2026, 9:26:37 am",
+  "events": [
+    {
+      "programTitle": "Test Wrap",
+      "episodeTitle": "Australia v New Zealand, 2nd Test",
+      "description": "",
+      "scheduledDate": 1797964200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH066958010000_117282030796_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1797969600000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

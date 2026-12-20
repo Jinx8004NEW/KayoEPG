@@ -2,8 +2,8 @@
   "channel": "FS1",
   "date": "2026-12-22",
   "source": "kayo",
-  "fetchedAt": 1797720585171,
-  "fetchedAtIST": "20/12/2026, 4:19:45 am",
+  "fetchedAt": 1797738997563,
+  "fetchedAtIST": "20/12/2026, 9:26:37 am",
   "events": [
     {
       "programTitle": "Test Cricket",
@@ -81,6 +81,171 @@
       "programType": "Series",
       "genre": "Cricket",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-21_SH066958010000_117282030796_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Keepin' It Cricket",
+      "episodeTitle": "Australia v New Zealand, 2nd Test Day 5",
+      "description": "Hosts Alyssa Healy, Brad Haddin and Adam Peacock deliver tactical breakdowns, squad debates and daily reviews of Australian men's and women's cricket, alongside industry news and in-depth chats with stars.",
+      "scheduledDate": 1797898500000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH065972560000_115920270230_2026-10-23T19:38:09Z_p34015117_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 2nd Test Day 1",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1797900300000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 2nd Test Day 2",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1797903900000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 3 Session 3: Australia vs. New Zealand",
+      "description": "From Adelaide Oval in Adelaide, South Australia, Australia.",
+      "scheduledDate": 1797907500000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_EP029804992036_116972634893_2026-12-09T02:00:37Z_GNLZZGG003KK27T/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "Australia v New Zealand: 2nd Test, Day 4",
+      "description": "Action from day four of the second Test between Australia and New Zealand at the iconic MCG in Melbourne.",
+      "scheduledDate": 1797911100000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 5: Australia vs New Zealand",
+      "description": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval.",
+      "scheduledDate": 1797914700000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Keepin' It Cricket",
+      "episodeTitle": "Australia v New Zealand, 2nd Test Day 5",
+      "description": "Hosts Alyssa Healy, Brad Haddin and Adam Peacock deliver tactical breakdowns, squad debates and daily reviews of Australian men's and women's cricket, alongside industry news and in-depth chats with stars.",
+      "scheduledDate": 1797918300000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH065972560000_115920270230_2026-10-23T19:38:09Z_p34015117_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Wrap",
+      "episodeTitle": "Australia v New Zealand, 2nd Test",
+      "description": "",
+      "scheduledDate": 1797920100000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH066958010000_117282030796_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Keepin' It Cricket",
+      "episodeTitle": "Australia v New Zealand, 2nd Test Day 5",
+      "description": "Hosts Alyssa Healy, Brad Haddin and Adam Peacock deliver tactical breakdowns, squad debates and daily reviews of Australian men's and women's cricket, alongside industry news and in-depth chats with stars.",
+      "scheduledDate": 1797923700000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH065972560000_115920270230_2026-10-23T19:38:09Z_p34015117_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Pre-Game: Sydney Sixers vs Melbourne Renegades",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1797925500000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Sydney Sixers vs Melbourne Renegades",
+      "description": "Live from the SCG. Start time: 7:15pm AEDT.",
+      "scheduledDate": 1797927300000,
+      "duration": 225,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_EP029260530768_117121345614_2026-11-09T17:14:09Z_GNLZZGG003X9BS2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Wrap",
+      "episodeTitle": "Australia v New Zealand, 2nd Test",
+      "description": "",
+      "scheduledDate": 1797940800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH066958010000_117282030796_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "3rd ODI: India vs Sri Lanka",
+      "description": "Highlights from the 3rd ODI match played between India and Sri Lanka.",
+      "scheduledDate": 1797944400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH034583010000_117294330743_2026-12-17T11:05:48Z_p8509066_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "India v Sri Lanka, Game 1",
+      "description": "Highlights, reaction and analysis of Game 1 played between India and Sri Lanka.",
+      "scheduledDate": 1797945600000,
+      "duration": 250,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH034583010000_117294330743_2026-12-17T11:05:48Z_p8509066_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2024: New Zealand v Australia, 2nd Test",
+      "description": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval.",
+      "scheduledDate": 1797960600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-22_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
