@@ -2,8 +2,8 @@
   "channel": "FSP",
   "date": "2026-12-22",
   "source": "kayo",
-  "fetchedAt": 1797827062593,
-  "fetchedAtIST": "21/12/2026, 9:54:22 am",
+  "fetchedAt": 1797874728627,
+  "fetchedAtIST": "21/12/2026, 11:08:48 pm",
   "events": [
     {
       "programTitle": "WBBL Mini",
@@ -117,14 +117,14 @@
     },
     {
       "programTitle": "Test Cricket",
-      "episodeTitle": "South Africa vs England",
-      "description": "SuperSport Park",
+      "episodeTitle": "1st Test, Day 1: South Africa v England",
+      "description": "Day one of the opening Test in a three-match series between South Africa and England at the Wanderers in Johannesburg.",
       "scheduledDate": 1797894000000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-21_EP029804992004_116996059982_2026-11-23T22:55:50Z_GNLZZGG003ZLGF4/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-21_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Cricket",
@@ -135,7 +135,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-21_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-21_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Cricket",
@@ -146,7 +146,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-21_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-21_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Cricket",
@@ -157,22 +157,22 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Test Cricket",
-      "episodeTitle": "South Africa vs England",
-      "description": "SuperSport Park",
+      "programTitle": "One-Day International Cricket",
+      "episodeTitle": "3rd ODI: India vs Sri Lanka",
+      "description": "Highlights from the 3rd ODI match played between India and Sri Lanka.",
       "scheduledDate": 1797898800000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_EP029804992008_117134342573_2026-11-23T22:56:51Z_GNLZZGG003ZLH03/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH034583010000_117294330743_2026-12-17T11:05:48Z_p8509066_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "BBL Minis",
-      "episodeTitle": "Melbourne Stars vs Brisbane Heat",
+      "episodeTitle": "Melbourne Stars v Brisbane Heat",
       "description": "Highlights from Big Bash League matches.",
       "scheduledDate": 1797900000000,
       "duration": 20,
@@ -237,15 +237,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH067018170000_117262920032_2026-11-07T06:58:09Z_p34558355_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Big Bash League",
-      "episodeTitle": "Perth Scorchers vs Hobart Hurricanes",
-      "description": "Live from Optus Stadium. Start time: 7:15pm AEDT.",
+      "programTitle": "Big Bash",
+      "episodeTitle": "Perth Scorchers v Hobart Hurricanes",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
       "scheduledDate": 1797910200000,
       "duration": 60,
       "parentalRating": "",
-      "programType": "Sports event",
+      "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_EP029260530766_116977589218_2026-11-04T23:02:37Z_GNLZZGG003WKMG3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash League",
@@ -260,7 +260,7 @@
     },
     {
       "programTitle": "BBL Minis",
-      "episodeTitle": "Melbourne Stars vs Brisbane Heat",
+      "episodeTitle": "Melbourne Stars v Brisbane Heat",
       "description": "Highlights from Big Bash League matches.",
       "scheduledDate": 1797917400000,
       "duration": 20,
@@ -271,14 +271,14 @@
     },
     {
       "programTitle": "Test Cricket",
-      "episodeTitle": "South Africa vs England",
-      "description": "SuperSport Park",
+      "episodeTitle": "1st Test, Day 1: South Africa v England",
+      "description": "Day one of the opening Test in a three-match series between South Africa and England at the Wanderers in Johannesburg.",
       "scheduledDate": 1797918600000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_EP029804992004_116996059982_2026-11-23T22:55:50Z_GNLZZGG003ZLGF4/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Cricket",
@@ -289,7 +289,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Cricket",
@@ -300,7 +300,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Cricket",
@@ -311,18 +311,18 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Test Cricket",
-      "episodeTitle": "South Africa vs England",
-      "description": "SuperSport Park",
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Stars v Brisbane Heat",
+      "description": "Highlights from Big Bash League matches.",
       "scheduledDate": 1797923400000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_EP029804992008_117134342573_2026-11-23T22:56:51Z_GNLZZGG003ZLH03/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH049556170000_116740809333_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "One-Day International Cricket",
@@ -358,15 +358,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH034583010000_117294330743_2026-12-17T11:05:48Z_p8509066_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Test Wrap",
-      "episodeTitle": "Australia v New Zealand, 2nd Test",
-      "description": "",
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 5: Australia vs New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
       "scheduledDate": 1797928200000,
       "duration": 60,
       "parentalRating": "",
-      "programType": "Series",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH066958010000_117282030796_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-22_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "One-Day International Cricket",
@@ -439,7 +439,7 @@
       "episodeTitle": "South Africa vs India, Game 3",
       "description": "Action and highlights from a women's One Day International cricket match.",
       "scheduledDate": 1797939600000,
-      "duration": 500,
+      "duration": 480,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Cricket",

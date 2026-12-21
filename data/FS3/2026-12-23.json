@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-23",
   "source": "kayo",
-  "fetchedAt": 1797827062580,
-  "fetchedAtIST": "21/12/2026, 9:54:22 am",
+  "fetchedAt": 1797874728619,
+  "fetchedAtIST": "21/12/2026, 11:08:48 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -17,6 +17,39 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "2026 FedExCup Playoffs Official Film",
+      "episodeTitle": "",
+      "description": "A look back at the final three events of the 2026 PGA Tour season with exclusive coverage of the Tour Championship.",
+      "scheduledDate": 1797973200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067765790000_117294629229_2026-10-02T12:32:03Z_p34254134_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "New York Golf Club vs. Atlanta Drive GC",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1797976800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "Los Angeles Golf Club vs Motor City Golf Club",
+      "description": "",
+      "scheduledDate": 1797982200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
       "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
@@ -26,6 +59,28 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "Finale, Game 1: New York Golf Club vs TBA",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1797987600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 AIG Women's Open",
+      "episodeTitle": "Final Round",
+      "description": "From Royal Lytham & St. Annes Golf Club in Lancashire, England.",
+      "scheduledDate": 1797994800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH065393740000_117224860806_2026-06-24T18:05:53Z_p33089184_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -39,6 +94,50 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "European PGA Tour Highlights",
+      "episodeTitle": "Race to Dubai",
+      "description": "All the action and highlights from European Tour golf.",
+      "scheduledDate": 1798002000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH037026900000_116981180056_2022-09-05T13:56:59Z_p9656797_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Fitz",
+      "description": "",
+      "scheduledDate": 1798003800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH042951570000_107487114339_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WSL Replay",
+      "episodeTitle": "2026 Lexus Pipe Masters",
+      "description": "Presents the replay and highlights of WSL Championship Tour and Challenger Series.",
+      "scheduledDate": 1798005600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Surfing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH051672730000_115210501307_2026-09-09T04:34:58Z_p27411189_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL",
+      "episodeTitle": "Finals, Match 1: TBA v TBA",
+      "description": "The inaugural WTGL finals commence with match one at the SoFi Centre.",
+      "scheduledDate": 1798009200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH066911130000_117472994782_2026-10-27T13:15:13Z_p34457857_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
       "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
@@ -48,6 +147,39 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Season in Review",
+      "description": "Moments from the season.",
+      "scheduledDate": 1798014600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH042951570000_107487114339_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL",
+      "episodeTitle": "Finals, Match 1: TBA v TBA",
+      "description": "The inaugural WTGL finals commence with match one at the SoFi Centre.",
+      "scheduledDate": 1798018200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH066911130000_117472994782_2026-10-27T13:15:13Z_p34457857_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "LPGA Tour Golf",
+      "episodeTitle": "Cme Group Tour Championship, Final Round",
+      "description": "Professional female golfers compete against each other during the LPGA Tour Dow Championship to win the title.",
+      "scheduledDate": 1798023600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH047138530000_117224860810_2025-08-07T09:24:15Z_p8768636_i_h10_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -61,6 +193,28 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "U.S. Open Golf Highlights",
+      "episodeTitle": "Round 1",
+      "description": "Highlights of the U.S. Open.",
+      "scheduledDate": 1798030800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH067808420000_117479604892_2026-05-29T19:15:49Z_p519339_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "U.S. Open Golf Highlights",
+      "episodeTitle": "Round 2",
+      "description": "Highlights of the U.S. Open.",
+      "scheduledDate": 1798038000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH067808420000_117479604892_2026-05-29T19:15:49Z_p519339_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
       "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
@@ -70,6 +224,17 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "U.S. Open Golf Highlights",
+      "episodeTitle": "Round 3",
+      "description": "Highlights of the U.S. Open.",
+      "scheduledDate": 1798045200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-23_SH067808420000_117479604892_2026-05-29T19:15:49Z_p519339_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

@@ -2,19 +2,74 @@
   "channel": "SPS",
   "date": "2026-12-24",
   "source": "kayo",
-  "fetchedAt": 1797827062599,
-  "fetchedAtIST": "21/12/2026, 9:54:22 am",
+  "fetchedAt": 1797874728632,
+  "fetchedAtIST": "21/12/2026, 11:08:48 pm",
   "events": [
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1798056000000,
-      "duration": 240,
+      "programTitle": "Moto2 GP Racing",
+      "episodeTitle": "Liqui Moly Grand Prix of Germany",
+      "description": "From Sachsenring in Hohenstein-Ernstthal, Sachsen, Germany.",
+      "scheduledDate": 1798052400000,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-23_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-23_SH046925380000_115137788891_2025-11-10T09:54:32Z_p13059050_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "Inside Ducati: GP Thailand",
+      "description": "Shows authentic and vibrant look behind-the-scenes of the Ducati Lenovo Team through travel, events and life in the paddock.",
+      "scheduledDate": 1798056000000,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-23_SH035853180000_117435887247_2026-12-17T13:56:09Z_p445588_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Porsche Carrera Cup Highlights",
+      "episodeTitle": "Round 2: Darwin",
+      "description": "Highlights and all the excitement from the Porsche Carrera Cup Australia Championship, taking place on the many exhilarating circuits around Australia.",
+      "scheduledDate": 1798056900000,
+      "duration": 55,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-23_SH028104900000_104205968067_2018-04-17T14:01:00Z_p14745524_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIM Endurance World Championship Motorcycle Racing",
+      "episodeTitle": "24 Hours of Le Mans",
+      "description": "Coverage of motorcycle racing action.",
+      "scheduledDate": 1798060200000,
+      "duration": 50,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Motorcycle",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-23_EP034903020014_117472995125_2025-04-29T05:14:00Z_p30101803_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Pro Bull Riding",
+      "episodeTitle": "",
+      "description": "The best bull riders in Australia and the world compete for prize money on the professional bull riding circuit.",
+      "scheduledDate": 1798063200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Bull riding",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-23_SH029446100000_108472165776_2018-05-25T09:42:00Z_p15394895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Pro Bull Riding",
+      "episodeTitle": "",
+      "description": "The best bull riders in Australia and the world compete for prize money on the professional bull riding circuit.",
+      "scheduledDate": 1798066800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Bull riding",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-23_SH029446100000_108472165776_2018-05-25T09:42:00Z_p15394895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
