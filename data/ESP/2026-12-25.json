@@ -1,0 +1,86 @@
+{
+  "channel": "ESP",
+  "date": "2026-12-25",
+  "source": "kayo",
+  "fetchedAt": 1797904744856,
+  "fetchedAtIST": "22/12/2026, 7:29:04 am",
+  "events": [
+    {
+      "programTitle": "SportsCenter Special",
+      "episodeTitle": "My Wish 2026",
+      "description": "Presenting the latest news, current affairs and game analysis from the world of sports, complete with exclusive interviews.",
+      "scheduledDate": 1798138800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_SH033422010000_109441977906_2020-04-08T16:45:10Z_p915689_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Today",
+      "episodeTitle": "Christmas Special",
+      "description": "NBA experts and insiders deliver thorough reporting, trade talk and fresh storylines from across the league.",
+      "scheduledDate": 1798142400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_SH040441750000_117472260429_2021-11-02T16:57:12Z_p20706981_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SC: Stories",
+      "episodeTitle": "Volume 41",
+      "description": "Presents impressive stories of athletes who have excelled in sports.",
+      "scheduledDate": 1798146000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "News",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_SH046772320000_105518246248_2023-03-14T05:26:40Z_p24188974_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "Best of 2026",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798147800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 for 30",
+      "episodeTitle": "The New York Sack Exchange",
+      "description": "The Jets' 1980s high-octane defensive line featuring the larger than life personalities of Mark Gastineau, Marty Lyons, Joe Klecko and Abdul Salaam became New York legends.",
+      "scheduledDate": 1798149600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_EP023926430142_111154626769_2024-12-24T09:23:25Z_p28829331_e_h11_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798153200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Films Presents",
+      "episodeTitle": "The HBCU Effect",
+      "description": "An exploration of the rise of former NFL players as head coaches at HBCUs featuring Michael Vick, Desean Jackson, Marshall Faulk, Sean Gilbert, Terrell Buckley and Cris Dishman.",
+      "scheduledDate": 1798155000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_EP033308300147_117472995471_2026-12-09T13:55:06Z_p34790068_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

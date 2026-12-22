@@ -1,70 +1,26 @@
 {
   "channel": "FS3",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "kayo",
-  "fetchedAt": 1797874728618,
-  "fetchedAtIST": "21/12/2026, 11:08:48 pm",
+  "fetchedAt": 1797904744832,
+  "fetchedAtIST": "22/12/2026, 7:29:04 am",
   "events": [
     {
-      "programTitle": "2026 U.S. Women's Open Golf Championship",
-      "episodeTitle": "Final Round",
-      "description": "",
-      "scheduledDate": 1797802200000,
-      "duration": 120,
+      "programTitle": "European PGA Tour Highlights",
+      "episodeTitle": "Race to Dubai",
+      "description": "All the action and highlights from European Tour golf.",
+      "scheduledDate": 1797886800000,
+      "duration": 30,
       "parentalRating": "",
-      "programType": "Sports event",
+      "programType": "Sports non-event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-20_SH064542250000_117224860820_2026-05-18T04:35:47Z_p32655999_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "2026 AIG Women's Open",
-      "episodeTitle": "Final Round",
-      "description": "From Royal Lytham & St. Annes Golf Club in Lancashire, England.",
-      "scheduledDate": 1797809400000,
-      "duration": 120,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-20_SH065393740000_117224860806_2026-06-24T18:05:53Z_p33089184_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "WTGL Golf",
-      "episodeTitle": "New York Golf Club vs. Atlanta Drive GC",
-      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
-      "scheduledDate": 1797816600000,
-      "duration": 90,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "2026 Presidents Cup",
-      "episodeTitle": "Final Day",
-      "description": "From Medinah Country Club in Medinah, Ill.",
-      "scheduledDate": 1797822000000,
-      "duration": 120,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH066278790000_117224860794_2026-08-05T21:07:29Z_p33597240_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "WTGL Golf",
-      "episodeTitle": "New York Golf Club vs. Atlanta Drive GC",
-      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
-      "scheduledDate": 1797829200000,
-      "duration": 90,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH037026900000_116981180056_2022-09-05T13:56:59Z_p9656797_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "LPGA Tour Golf",
       "episodeTitle": "Cme Group Tour Championship, Final Round",
       "description": "Professional female golfers compete against each other during the LPGA Tour Dow Championship to win the title.",
-      "scheduledDate": 1797834600000,
+      "scheduledDate": 1797888600000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports non-event",
@@ -72,81 +28,136 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH047138530000_117224860810_2025-08-07T09:24:15Z_p8768636_i_h10_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Test Cricket",
-      "episodeTitle": "2nd Test, Day 5: Australia vs New Zealand",
-      "description": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval.",
-      "scheduledDate": 1797841800000,
-      "duration": 60,
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "New York Golf Club vs. Atlanta Drive GC",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1797895800000,
+      "duration": 90,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Test Cricket",
-      "episodeTitle": "2nd Test, Day 5: Australia vs New Zealand",
-      "description": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval.",
-      "scheduledDate": 1797845400000,
-      "duration": 60,
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "Los Angeles Golf Club vs. Motor City Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1797901200000,
+      "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH033446590000_117264254340_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "PGA Tour Specials",
-      "episodeTitle": "Fitz",
+      "programTitle": "2026 U.S. Women's Open Golf Championship",
+      "episodeTitle": "Final Round",
       "description": "",
-      "scheduledDate": 1797849000000,
-      "duration": 30,
+      "scheduledDate": 1797908400000,
+      "duration": 120,
       "parentalRating": "",
-      "programType": "Series",
+      "programType": "Sports event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH042951570000_107487114339_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH064542250000_117224860820_2026-05-18T04:35:47Z_p32655999_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 Presidents Cup Official Film",
+      "episodeTitle": "",
+      "description": "The drama of a week in Chicago, Ill., is chronicled in the 2026 Presidents Cup Official Film.",
+      "scheduledDate": 1797915600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067580070000_117203544361_2026-11-19T17:15:40Z_p34649591_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 FedExCup Playoffs Official Film",
+      "episodeTitle": "",
+      "description": "A look back at the final three events of the 2026 PGA Tour season with exclusive coverage of the Tour Championship.",
+      "scheduledDate": 1797919200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067765790000_117294629229_2026-10-02T12:32:03Z_p34254134_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "Los Angeles Golf Club vs Motor City Golf Club",
+      "description": "",
+      "scheduledDate": 1797922800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Champions Golf",
+      "episodeTitle": "PNC Championship",
+      "description": "Elite golfers aged 50 and over compete in the PGA Tour's official senior tournament circuit.",
+      "scheduledDate": 1797928200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH051073670000_115412344384_2020-11-09T05:21:00Z_p18099468_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "Los Angeles Golf Club vs Motor City Golf Club",
+      "description": "",
+      "scheduledDate": 1797931800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH067016670000_117235574037_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Snooker",
-      "episodeTitle": "Championship League Snooker Invitational: Day 1, Session 1",
+      "episodeTitle": "Championship League Snooker Invitational: Day 2, Session 1",
       "description": "Coverage of action from snooker games around the world.",
-      "scheduledDate": 1797850800000,
+      "scheduledDate": 1797937200000,
       "duration": 270,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Snooker",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH033377910000_100534249538_2024-06-05T11:13:33Z_p489879_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH033377910000_100534249538_2024-06-05T11:13:33Z_p489879_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "How Good is Golf",
-      "episodeTitle": "Royal Hobart Golf Club",
+      "episodeTitle": "Wantima Golf Club",
       "description": "Paul Gow talks everything golf, taking people through the greatest game of all, showing them how to play, where to play and what equipment to use.",
-      "scheduledDate": 1797867000000,
+      "scheduledDate": 1797953400000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH047697570000_112826563949_2026-01-16T17:55:26Z_p24911210_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH047697570000_112826563949_2026-01-16T17:55:26Z_p24911210_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "How Good is Golf",
-      "episodeTitle": "St Michaels Golf Club",
+      "episodeTitle": "Warringah Golf Club",
       "description": "Paul Gow talks everything golf, taking people through the greatest game of all, showing them how to play, where to play and what equipment to use.",
-      "scheduledDate": 1797868800000,
+      "scheduledDate": 1797955200000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH047697570000_112826563949_2026-01-16T17:55:26Z_p24911210_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH047697570000_112826563949_2026-01-16T17:55:26Z_p24911210_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Snooker",
-      "episodeTitle": "Championship League Snooker Invitational: Day 1, Session 2",
+      "episodeTitle": "Championship League Snooker Invitational: Day 2, Session 2",
       "description": "Coverage of action from snooker games around the world.",
-      "scheduledDate": 1797870600000,
+      "scheduledDate": 1797957000000,
       "duration": 270,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Snooker",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-21_SH033377910000_100534249538_2024-06-05T11:13:33Z_p489879_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-22_SH033377910000_100534249538_2024-06-05T11:13:33Z_p489879_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
