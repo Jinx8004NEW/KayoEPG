@@ -1,174 +1,174 @@
 {
   "channel": "ES2",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "kayo",
-  "fetchedAt": 1797937418330,
-  "fetchedAtIST": "22/12/2026, 4:33:38 pm",
+  "fetchedAt": 1797965508715,
+  "fetchedAtIST": "23/12/2026, 12:21:48 am",
   "events": [
     {
+      "programTitle": "College Football",
+      "episodeTitle": "Miami (Ohio) vs. Delaware",
+      "description": "From the Juan Ramon Loubriel Stadium in Bayamon, Puerto Rico.",
+      "scheduledDate": 1797964200000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP064738033764_117302000594_2026-12-09T16:56:24Z_GNLZZGG003KLGBK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Georgia Southern vs. Toledo",
+      "description": "From the Acrisure Bounce House in Orlando, Fla.",
+      "scheduledDate": 1797976800000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP064738033765_117306097867_2026-12-17T00:33:31Z_GNLZZGG003Q6N53/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "",
+      "episodeTitle": "No Easy Victories: The 1994 New York Rangers",
+      "description": "After 54 years without a Stanley Cup, the city of New York and the New York Rangers find inspiration in one of their own. It's a detective who was shot and paralysed in the line of duty, who then helped galvanise a team and lift a curse.",
+      "scheduledDate": 1797989400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH033308270000_115011273216_2019-10-17T14:20:31Z_p229472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "NHL Hockey",
-      "episodeTitle": "Toronto Maple Leafs vs Washington Capitals",
-      "description": "From Scotiabank Arena in Toronto.",
-      "scheduledDate": 1797879600000,
+      "episodeTitle": "Anaheim Ducks vs Vegas Golden Knights",
+      "description": "From the Honda Center in Anaheim, Calif.",
+      "scheduledDate": 1797993000000,
       "duration": 150,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Hockey",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-21_EP033422285063_117279641680_2026-08-02T05:37:39Z_GNLZZGG003DJRGC/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_EP033422285078_117539535496_2026-08-02T08:36:53Z_GNLZZGG003DJXHW/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Equestrianism",
-      "episodeTitle": "CHI Geneva",
-      "description": "Features highlights and action from global equestrian events.",
-      "scheduledDate": 1797888600000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Classic sport event, Equestrian",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-21_SH033378090000_117268419342_2026-02-23T05:36:25Z_p8199266_i_h10_ap/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "The Rich Eisen Show",
-      "episodeTitle": "",
-      "description": "Host Rich Eisen covers sports, pop culture and humour with a blend of humour and insight, featuring an array of signature guests.",
-      "scheduledDate": 1797892200000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Sports talk",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-21_SH060883280000_117257362081_2025-09-03T19:34:05Z_p31028239_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Nothing But Net",
-      "episodeTitle": "",
-      "description": "Kane Pitman and Ryan Broekhoff preview the upcoming NBA and NBL action through their Aussie lens, with guest interviews, highlights and breaking news.",
-      "scheduledDate": 1797895800000,
+      "programTitle": "Peyton's Places",
+      "episodeTitle": "Sneak Attack!",
+      "description": "Hall of Fame member Peyton Manning visits important places associated with the NFL's 100 years of history.",
+      "scheduledDate": 1798002000000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports non-event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-21_SH047654740000_108130071776_2023-06-02T12:16:33Z_p24869175_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NBA Basketball",
-      "episodeTitle": "Cleveland Cavaliers vs New York Knicks",
-      "description": "From Rocket Arena in Cleveland.",
-      "scheduledDate": 1797897600000,
-      "duration": 150,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP030658785617_117294629447_2026-09-02T04:59:10Z_GNLZZGG003M55RE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Nothing But Net",
-      "episodeTitle": "",
-      "description": "Kane Pitman and Ryan Broekhoff preview the upcoming NBA and NBL action through their Aussie lens, with guest interviews, highlights and breaking news.",
-      "scheduledDate": 1797906600000,
-      "duration": 180,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_SH047654740000_108130071776_2023-06-02T12:16:33Z_p24869175_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NBA Basketball",
-      "episodeTitle": "Los Angeles Lakers vs Indiana Pacers",
-      "description": "From Crypto.com Arena in Los Angeles.",
-      "scheduledDate": 1797908400000,
-      "duration": 150,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP030658785886_117279641867_2026-09-03T01:50:32Z_GNLZZGG003MB1PL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NFL Football",
-      "episodeTitle": "Kansas City Chiefs vs New England Patriots",
-      "description": "From Arrowhead Stadium in Kansas City, MO.",
-      "scheduledDate": 1797917400000,
-      "duration": 150,
-      "parentalRating": "",
-      "programType": "Sports event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP029371132057_117477406753_2026-07-15T07:35:54Z_GNLZZGG0039Q3BM/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH033308220000_110511162111_2021-02-15T04:16:32Z_p17183615_i_h11_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Oklahoma City Thunder vs Detroit Pistons",
+      "description": "From Paycom Center in Oklahoma City.",
+      "scheduledDate": 1798003800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_EP030658786717_117282030856_2026-10-26T20:01:12Z_GNLZZGG003V36KB/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "ESPN FC",
       "episodeTitle": "",
       "description": "ESPN FC brings you a round-up of the latest news from the world of football, including in-depth analysis and exclusive interviews.",
-      "scheduledDate": 1797924600000,
+      "scheduledDate": 1798011000000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Soccer, Sports talk",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "WNBL",
-      "episodeTitle": "Adelaide Lightning vs Bendigo Spirit",
-      "description": "From Adelaide Entertainment Centre in Hindmarsh, South Australia, Australia.",
-      "scheduledDate": 1797926400000,
+      "episodeTitle": "Townsville Fire vs. Tasmania Jewels",
+      "description": "From Townsville Entertainment and Convention Centre in Townsville, Queensland, Australia.",
+      "scheduledDate": 1798012800000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP029292910346_117282030386_2024-10-28T21:59:34Z_p28629868_tb2_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_EP029292910587_117294607877_2026-12-18T07:50:28Z_GNLZZGG003QD5PN/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "NBA Basketball",
-      "episodeTitle": "Cleveland Cavaliers vs New York Knicks",
-      "description": "From Rocket Arena in Cleveland.",
-      "scheduledDate": 1797933600000,
-      "duration": 120,
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026-27: Dallas Mavericks at Golden State Warriors",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1798020000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Kansas vs Indiana State",
+      "description": "From Allen Fieldhouse in Lawrence, Kan.",
+      "scheduledDate": 1798021800000,
+      "duration": 90,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP030658785617_117294629447_2026-09-02T04:59:10Z_GNLZZGG003M55RE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_EP066460662656_117466359072_2026-12-19T02:28:09Z_GNLZZGG003QSQ9K/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "NBA Basketball",
-      "episodeTitle": "Los Angeles Lakers vs Indiana Pacers",
-      "description": "From Crypto.com Arena in Los Angeles.",
-      "scheduledDate": 1797940800000,
+      "programTitle": "College Football",
+      "episodeTitle": "Washington vs. Arizona State",
+      "description": "From Independence Stadium in Shreveport, La.",
+      "scheduledDate": 1798027200000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP030658785886_117279641867_2026-09-03T01:50:32Z_GNLZZGG003MB1PL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_EP064738033766_117302284963_2026-12-15T05:35:51Z_GNLZZGG003LWR4N/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Women's College Volleyball",
-      "episodeTitle": "Louisville vs. Pittsburgh",
-      "description": "From L&N Federal Credit Union Arena in Louisville, Ky.",
-      "scheduledDate": 1797948000000,
-      "duration": 120,
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026: Detroit Pistons vs. Oklahoma City Thunder",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1798034400000,
+      "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Playoff sports, Volleyball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_EP062509053285_117304642535_2026-12-18T07:49:51Z_GNLZZGG003QD5FL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026-27: Dallas Mavericks at Golden State Warriors",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1798036200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Get Up",
+      "episodeTitle": "",
+      "description": "Mike Greenberg, Laura Rutledge and Jalen Rose discuss and analyse the latest news from the world of sports.",
+      "scheduledDate": 1798038000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "First Take",
       "episodeTitle": "",
       "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
-      "scheduledDate": 1797955200000,
-      "duration": 60,
+      "scheduledDate": 1798045200000,
+      "duration": 120,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Sports talk, News, Debate",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "The Pat McAfee Show",
-      "episodeTitle": "",
-      "description": "Former NFL punter Pat McAfee brings his humour, sarcasm and candour to the microphone to highlight the day's top stories.",
-      "scheduledDate": 1797958800000,
-      "duration": 90,
-      "parentalRating": "",
-      "programType": "Series",
-      "genre": "Sports talk",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-22_SH048483860000_111648065422_2020-09-10T14:31:07Z_p18762527_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-23_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
