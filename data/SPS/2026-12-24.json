@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-24",
   "source": "kayo",
-  "fetchedAt": 1797904744848,
-  "fetchedAtIST": "22/12/2026, 7:29:04 am",
+  "fetchedAt": 1797937418320,
+  "fetchedAtIST": "22/12/2026, 4:33:38 pm",
   "events": [
     {
       "programTitle": "Moto2 GP Racing",
@@ -161,13 +161,13 @@
     },
     {
       "programTitle": "FIA Formula 2 Championship",
-      "episodeTitle": "Belgium, Feature Race",
+      "episodeTitle": "Round 8: Spa-Francorchamps, Feature Race",
       "description": "From Circuit de Spa-Francorchamps in Francorchamps, Liège, Belgium.",
       "scheduledDate": 1798093800000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports event",
-      "genre": "Motorsports, Auto racing",
+      "genre": "Auto racing, Motorsports",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-24_SH033280150000_116006778950_2024-03-04T05:43:06Z_p13929005_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
@@ -252,7 +252,7 @@
       "episodeTitle": "Perth Race 23",
       "description": "Championship leader Matt Payne enters the weekend; Brodie Kostecki targets a seventh seasonal win at his home track.",
       "scheduledDate": 1798114800000,
-      "duration": 20,
+      "duration": 24,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Auto racing",
@@ -264,6 +264,17 @@
       "description": "In an effort to kickstart his Sprint Cup hopes, Broc Feeney will be looking to turn around a mid-season slump.",
       "scheduledDate": 1798116000000,
       "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-24_SH035786470000_105377021933_2020-08-20T08:30:31Z_p18624449_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Mini",
+      "episodeTitle": "Perth Race 24",
+      "description": "In an effort to kickstart his Sprint Cup hopes, Broc Feeney will be looking to turn around a mid-season slump.",
+      "scheduledDate": 1798116240000,
+      "duration": 16,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Auto racing",

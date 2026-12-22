@@ -2,8 +2,8 @@
   "channel": "FS1",
   "date": "2026-12-23",
   "source": "kayo",
-  "fetchedAt": 1797904744824,
-  "fetchedAtIST": "22/12/2026, 7:29:04 am",
+  "fetchedAt": 1797937418296,
+  "fetchedAtIST": "22/12/2026, 4:33:38 pm",
   "events": [
     {
       "programTitle": "Test Cricket",
@@ -241,7 +241,7 @@
       "episodeTitle": "Sydney Thunder vs Sydney Sixers",
       "description": "From Engie Stadium in Sydney.",
       "scheduledDate": 1798030800000,
-      "duration": 195,
+      "duration": 185,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket",
@@ -257,6 +257,17 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-23_SH027575020000_116888308301_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Perth Scorchers v Hobart Hurricanes",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1798041900000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-23_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash",
