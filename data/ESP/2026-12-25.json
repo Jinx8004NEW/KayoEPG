@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-25",
   "source": "kayo",
-  "fetchedAt": 1797965508710,
-  "fetchedAtIST": "23/12/2026, 12:21:48 am",
+  "fetchedAt": 1797984716496,
+  "fetchedAtIST": "23/12/2026, 5:41:56 am",
   "events": [
     {
       "programTitle": "SportsCenter Special",
@@ -24,7 +24,7 @@
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
-      "genre": "Sports talk, Basketball",
+      "genre": "Holiday, Sports talk, Basketball",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_SH040441750000_117472260429_2021-11-02T16:57:12Z_p20706981_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
@@ -81,6 +81,182 @@
       "programType": "Sports non-event",
       "genre": "Football, Documentary",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-24_EP033308300147_117472995471_2026-12-09T13:55:06Z_p34790068_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Films Presents",
+      "episodeTitle": "The Long Road",
+      "description": "Eagles tight end Zach Ertz and the six months he spent trying to come back from injury.",
+      "scheduledDate": 1798156800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_EP033308300148_117472995498_2026-12-12T03:55:22Z_p34835850_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798158600000,
+      "duration": 45,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Philadelphia Eagles vs Houston Texans",
+      "description": "Live from Lincoln Financial Field in Philadelphia. Start time: 12pm AEDT.",
+      "scheduledDate": 1798161300000,
+      "duration": 195,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_EP029371132058_117548929684_2026-07-15T07:36:19Z_GNLZZGG0039QL5V/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Films Presents",
+      "episodeTitle": "Juice's Dream",
+      "description": "The story of how Ojay Harris, a former college football player and Philadelphia Eagles fan with autism, achieved remarkable goals.",
+      "scheduledDate": 1798173000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH033308300000_115072052056_2026-09-18T18:36:12Z_p448767_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "Best of 2026",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798174800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "Best of 2026",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798176600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Films Presents",
+      "episodeTitle": "Juice's Dream",
+      "description": "The story of how Ojay Harris, a former college football player and Philadelphia Eagles fan with autism, achieved remarkable goals.",
+      "scheduledDate": 1798178400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH033308300000_115072052056_2026-09-18T18:36:12Z_p448767_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798180200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Nothing But Net",
+      "episodeTitle": "",
+      "description": "Kane Pitman and Ryan Broekhoff preview the upcoming NBA and NBL action through their Aussie lens, with guest interviews, highlights and breaking news.",
+      "scheduledDate": 1798182000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH047654740000_108130071776_2023-06-02T12:16:33Z_p24869175_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL Pregame",
+      "episodeTitle": "",
+      "description": "A preview of upcoming games from the National Basketball League.",
+      "scheduledDate": 1798185600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH048723300000_116979419714_2023-09-20T11:04:17Z_p25650942_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Sydney Kings vs. Illawarra Hawks",
+      "description": "Live from Qudos Bank Arena. Tip off at 7:36PM AEDT.",
+      "scheduledDate": 1798187400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_EP029269501471_117472994985_2026-12-09T07:49:31Z_GNLZZGG003KKWMC/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Philadelphia Eagles vs Houston Texans",
+      "description": "Live from Lincoln Financial Field in Philadelphia. Start time: 12pm AEDT.",
+      "scheduledDate": 1798194600000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_EP029371132058_117548929684_2026-07-15T07:36:19Z_GNLZZGG0039QL5V/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Get Up",
+      "episodeTitle": "",
+      "description": "Mike Greenberg, Laura Rutledge and Jalen Rose discuss and analyse the latest news from the world of sports.",
+      "scheduledDate": 1798203600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "First Take",
+      "episodeTitle": "",
+      "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
+      "scheduledDate": 1798210800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, News, Debate",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Tip-Off",
+      "episodeTitle": "",
+      "description": "Sports Broadcasting Hall of Famer Ernie Johnson hosts with analysts Charles Barkley, Shaquille O'Neal and Kenny Smith.",
+      "scheduledDate": 1798214400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_SH061297720000_117472995349_2026-06-05T22:05:12Z_p267533_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "New York Knicks vs San Antonio Spurs",
+      "description": "From Madison Square Garden in New York.",
+      "scheduledDate": 1798218000000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-25_EP030658785906_117528158935_2026-09-03T01:50:44Z_GNLZZGG003MB1WG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

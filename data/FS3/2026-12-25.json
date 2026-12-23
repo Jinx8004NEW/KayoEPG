@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-25",
   "source": "kayo",
-  "fetchedAt": 1797965508675,
-  "fetchedAtIST": "23/12/2026, 12:21:48 am",
+  "fetchedAt": 1797984716466,
+  "fetchedAtIST": "23/12/2026, 5:41:56 am",
   "events": [
     {
       "programTitle": "2026 Open Championship",
@@ -37,6 +37,160 @@
       "programType": "Sports event",
       "genre": "Playoff sports, Golf",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-24_SH067016670000_117525405576_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 Presidents Cup",
+      "episodeTitle": "Final Day",
+      "description": "From Medinah Country Club in Medinah, Ill.",
+      "scheduledDate": 1798156800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH066278790000_117224860794_2026-08-05T21:07:29Z_p33597240_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 Solheim Cup",
+      "episodeTitle": "Final Day",
+      "description": "From Bernardus GC in the Netherlands.",
+      "scheduledDate": 1798164000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH065998810000_117472995496_2026-08-05T21:08:37Z_p33713632_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "European PGA Tour Highlights",
+      "episodeTitle": "Race to Dubai",
+      "description": "All the action and highlights from European Tour golf.",
+      "scheduledDate": 1798171200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH037026900000_116981180056_2022-09-05T13:56:59Z_p9656797_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Fitz",
+      "description": "",
+      "scheduledDate": 1798173000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH042951570000_107487114339_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Getting a Round In",
+      "episodeTitle": "Season Review",
+      "description": "Australian professional golfer, Paul Gow hosts celebrities as his playing partners who share his love for the game of golf.",
+      "scheduledDate": 1798174800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf, Interview",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH048121120000_110998856207_2023-07-18T05:56:16Z_p25221374_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SailGP: Racing on the Edge",
+      "episodeTitle": "Episode 8",
+      "description": "Go under the hood of the supercharged F50 catamaran developed specifically for SailGP, find out how the concept for the league was born, watch the first rivalries emerge and more.",
+      "scheduledDate": 1798176600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sailing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH038439390000_116435556547_2021-04-20T21:06:12Z_p19817224_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Season in Review",
+      "description": "Moments from the season.",
+      "scheduledDate": 1798178400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH042951570000_107487114339_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 Masters Official Film",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798182000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH067700830000_117472995026_2026-11-23T21:26:29Z_p32845152_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Championship",
+      "episodeTitle": "2026: Final Round",
+      "description": "Shows final round action of the PGA Championship from Aronimink Golf Club, Pennsylvania.",
+      "scheduledDate": 1798185600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH038743610000_117472995261_2023-08-21T16:03:48Z_p19984518_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 U.S. Open Golf Championship",
+      "episodeTitle": "Final Round",
+      "description": "From Shinnecock Hills Golf Club in Southampton, N.Y.",
+      "scheduledDate": 1798192800000,
+      "duration": 124,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH064542240000_117530033550_2026-05-15T14:55:51Z_p32512180_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 The Open Official Film",
+      "episodeTitle": "",
+      "description": "Relive an unforgettable week at the Royal Birkdale Golf Club.",
+      "scheduledDate": 1798200240000,
+      "duration": 56,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_SH066540960000_117521784805_2026-10-31T07:20:24Z_p34323455_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "BMW Australian PGA Championship, First Round",
+      "description": "From The Lakes Golf Club in Sydney.",
+      "scheduledDate": 1798203600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_EP040914080741_117472995517_2026-11-24T19:34:49Z_GNLZZGG003ZYMFJ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "BMW Australian PGA Championship, Second Round",
+      "description": "From The Lakes Golf Club in Sydney.",
+      "scheduledDate": 1798210800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_EP040914080742_117472995324_2026-11-24T19:34:33Z_GNLZZGG003ZYM9F/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "BMW Australian PGA Championship, Third Round",
+      "description": "From The Lakes Golf Club in Sydney.",
+      "scheduledDate": 1798218000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-25_EP040914080743_117472995301_2026-11-24T19:34:43Z_GNLZZGG003ZYMCZ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
