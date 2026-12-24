@@ -1,0 +1,64 @@
+{
+  "channel": "ES2",
+  "date": "2026-12-27",
+  "source": "kayo",
+  "fetchedAt": 1798126106382,
+  "fetchedAtIST": "24/12/2026, 8:58:26 pm",
+  "events": [
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798309800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-26_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Pittsburgh vs. James Madison",
+      "description": "From Fenway Park in Boston.",
+      "scheduledDate": 1798311600000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-26_EP064738033773_117578494485_2026-12-22T11:15:26Z_GNLZZGG003Y5X7B/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "Best of 2026",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798324200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-26_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798326000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-26_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN Documentaries",
+      "episodeTitle": "Portrait of an Artist: Stephen Curry",
+      "description": "The most amazing, moving and exciting stories in the world of sports.",
+      "scheduledDate": 1798327800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Documentary, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-26_SH038390350000_117519006964_2024-12-05T15:03:46Z_p8417669_i_h11_ag/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

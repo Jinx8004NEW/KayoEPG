@@ -2,8 +2,8 @@
   "channel": "FS1",
   "date": "2026-12-26",
   "source": "kayo",
-  "fetchedAt": 1798091492460,
-  "fetchedAtIST": "24/12/2026, 11:21:32 am",
+  "fetchedAt": 1798126106326,
+  "fetchedAtIST": "24/12/2026, 8:58:26 pm",
   "events": [
     {
       "programTitle": "BBL Minis",
@@ -73,7 +73,7 @@
     },
     {
       "programTitle": "Fox Cricket Pre Game",
-      "episodeTitle": "Australia v New Zealand, 3rd Test Day 1",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test Day 1",
       "description": "The team present an extensive preview of all the action to come with the latest news, the best analysis, entertainment and interviews.",
       "scheduledDate": 1798237800000,
       "duration": 60,
@@ -83,15 +83,136 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-25_SH035786310000_116629992668_2025-11-20T06:27:30Z_p18624259_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "The Tea Break",
-      "episodeTitle": "Australia vs New Zealand 3rd Test, Day 1",
-      "description": "Join our commentary team as they re-cap the day's play and analyse all the action.",
+      "programTitle": "Test Cricket",
+      "episodeTitle": "3rd Test, Day 1 Session 1: Australia vs. New Zealand",
+      "description": "Coverage of Test cricket matches contested by international teams.",
       "scheduledDate": 1798241400000,
       "duration": 120,
       "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-25_EP029804992074_117634070530_2026-12-24T07:47:08Z_GNLZZGG003YWTTD/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "The Big Break",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test Day 1",
+      "description": "A panel of experts, including former players, dissect cricket results, offering insight into all aspects of the game.",
+      "scheduledDate": 1798248600000,
+      "duration": 40,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_SH034008090000_108259248819_2025-11-20T06:07:29Z_p17754052_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "3rd Test, Day 1 Session 2: Australia vs. New Zealand",
+      "description": "Coverage of Test cricket matches contested by international teams.",
+      "scheduledDate": 1798251000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_EP029804992075_117634070543_2026-12-24T07:47:26Z_GNLZZGG003YWTWS/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "3rd Test, Day 1: Tea Break - Australia v New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1798258200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "3rd Test, Day 1 Session 3: Australia vs. New Zealand",
+      "description": "Coverage of Test cricket matches contested by international teams.",
+      "scheduledDate": 1798259400000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_EP029804992076_117634070623_2026-12-24T07:47:39Z_GNLZZGG003YWTXG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Sydney Sixers vs Brisbane Heat",
+      "description": "Live from the SCG. Start time: 6:05pm AEDT.",
+      "scheduledDate": 1798268400000,
+      "duration": 195,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_EP029260530771_117274759132_2026-11-04T23:08:09Z_GNLZZGG003WKRC9/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Perth Scorchers vs Melbourne Stars",
+      "description": "Live from Optus Stadium. Start time: 9:15pm AEDT.",
+      "scheduledDate": 1798280100000,
+      "duration": 195,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_EP029260530797_117274649009_2026-12-15T14:03:12Z_GNLZZGG003LK4P2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Post-Game: Perth Scorchers vs Melbourne Stars",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1798291800000,
+      "duration": 10,
+      "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-25_SH034094570000_112570766596_2025-11-20T06:26:39Z_p17650797_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Renegades vs Hobart Hurricanes",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1798292400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test Day 1",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1798293600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2008/09: Australia v New Zealand, 1st Test",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1798297200000,
+      "duration": 40,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's T20 Cricket",
+      "episodeTitle": "South Africa vs India, Game 1",
+      "description": "Action and highlights from women's Twenty20 cricket matches.",
+      "scheduledDate": 1798299600000,
+      "duration": 260,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-26_SH034485650000_117523595336_2023-03-09T10:56:30Z_p15533178_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

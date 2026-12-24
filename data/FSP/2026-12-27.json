@@ -1,0 +1,64 @@
+{
+  "channel": "FSP",
+  "date": "2026-12-27",
+  "source": "kayo",
+  "fetchedAt": 1798126106356,
+  "fetchedAtIST": "24/12/2026, 8:58:26 pm",
+  "events": [
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test Day 1",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1798311600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-26_SH031158690000_115552335863_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2024: New Zealand v Australia, 2nd Test",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1798315200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-26_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Sydney Sixers vs Brisbane Heat",
+      "description": "Live from the SCG. Start time: 6:05pm AEDT.",
+      "scheduledDate": 1798318800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-26_EP029260530771_117274759132_2026-11-04T23:08:09Z_GNLZZGG003WKRC9/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Perth Scorchers vs Melbourne Stars",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1798322400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-26_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Super Smash T20 Cricket",
+      "episodeTitle": "Auckland Aces vs Northern Brave",
+      "description": "From Eden Park in Auckland, New Zealand.",
+      "scheduledDate": 1798326000000,
+      "duration": 480,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103075_2026-12-26_EP041036210169_117634070465_2026-12-15T14:01:35Z_GNLZZGG003LK3JQ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
