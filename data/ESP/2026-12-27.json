@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-27",
   "source": "kayo",
-  "fetchedAt": 1798174572302,
-  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "fetchedAt": 1798212623105,
+  "fetchedAtIST": "25/12/2026, 9:00:23 pm",
   "events": [
     {
       "programTitle": "College Football",
@@ -36,7 +36,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP064738033775_117649262518_2026-12-17T00:18:11Z_GNLZZGG003Q6BVH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP064738033775_117686699122_2026-12-17T00:18:11Z_GNLZZGG003Q6BVH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NBL",
@@ -76,7 +76,7 @@
       "episodeTitle": "LA Clippers vs Memphis Grizzlies",
       "description": "From Intuit Dome in Inglewood, Calif.",
       "scheduledDate": 1798365600000,
-      "duration": 120,
+      "duration": 240,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Basketball",
@@ -98,7 +98,7 @@
       "episodeTitle": "",
       "description": "Highlights and all the action from the National Football League.",
       "scheduledDate": 1798380000000,
-      "duration": 30,
+      "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Family, Football, News, Newsmagazine",

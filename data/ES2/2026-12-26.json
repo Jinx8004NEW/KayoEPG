@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-26",
   "source": "kayo",
-  "fetchedAt": 1798174572308,
-  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "fetchedAt": 1798212623111,
+  "fetchedAtIST": "25/12/2026, 9:00:23 pm",
   "events": [
     {
       "programTitle": "Saban",
@@ -80,7 +80,7 @@
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Football, Documentary",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-26_EP033308300149_117636882897_2026-12-24T09:02:21Z_p34902694_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-26_EP033308300149_117678432244_2026-12-25T08:21:55Z_p34902694_e_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Super Bowl Highlights",
@@ -208,7 +208,7 @@
       "episodeTitle": "2026: Los Angeles Rams vs. Seattle Seahawks (Week 16)",
       "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the field.",
       "scheduledDate": 1798302600000,
-      "duration": 30,
+      "duration": 60,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Football, News",

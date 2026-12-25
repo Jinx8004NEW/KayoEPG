@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-26",
   "source": "kayo",
-  "fetchedAt": 1798174572302,
-  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "fetchedAt": 1798212623104,
+  "fetchedAtIST": "25/12/2026, 9:00:23 pm",
   "events": [
     {
       "programTitle": "NBA Basketball",
@@ -43,7 +43,7 @@
       "episodeTitle": "Minnesota Timberwolves vs Oklahoma City Thunder",
       "description": "From the Target Center in Minneapolis.",
       "scheduledDate": 1798246800000,
-      "duration": 150,
+      "duration": 300,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Basketball",
@@ -131,7 +131,7 @@
       "episodeTitle": "Minnesota Timberwolves vs Oklahoma City Thunder",
       "description": "From the Target Center in Minneapolis.",
       "scheduledDate": 1798288200000,
-      "duration": 120,
+      "duration": 240,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Basketball",

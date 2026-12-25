@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-27",
   "source": "kayo",
-  "fetchedAt": 1798174572264,
-  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "fetchedAt": 1798212623056,
+  "fetchedAtIST": "25/12/2026, 9:00:23 pm",
   "events": [
     {
       "programTitle": "DP World Tour Golf",
@@ -358,15 +358,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-27_SH048121120000_110998856207_2023-07-18T05:56:16Z_p25221374_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "TGL",
-      "episodeTitle": "Boston Common Golf v Motor City Golf Club",
-      "description": "At the SoFi Centre, Boston Common and Motor City get the TGL season underway.",
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Boston Common Golf vs Motor City Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
       "scheduledDate": 1798394400000,
       "duration": 120,
       "parentalRating": "",
-      "programType": "Sports non-event",
+      "programType": "Sports event",
       "genre": "Golf",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-27_SH055250460000_117538914521_2025-01-03T08:33:51Z_p29111508_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-27_EP054857450057_117675004454_2026-12-12T01:59:50Z_GNLZZGG003LD407/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

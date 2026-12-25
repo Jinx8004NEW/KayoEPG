@@ -2,8 +2,8 @@
   "channel": "SP2",
   "date": "2026-12-25",
   "source": "kayo",
-  "fetchedAt": 1798174572253,
-  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "fetchedAt": 1798212623035,
+  "fetchedAtIST": "25/12/2026, 9:00:23 pm",
   "events": [
     {
       "programTitle": "NRL",
@@ -347,15 +347,48 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-25_SH049399330000_104383157826_2023-11-24T05:43:06Z_p26154284_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "To Be Announced",
-      "episodeTitle": "",
-      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1798214400000,
-      "duration": 240,
+      "programTitle": "NRL",
+      "episodeTitle": "Penrith Panthers vs Canterbury-Bankstown Bulldogs",
+      "description": "From CommBank Stadium in Parramatta, New South Wales, Australia.",
+      "scheduledDate": 1798210800000,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "TBA",
-      "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-25_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-25_EP031720961225_117676552793_2026-02-24T08:06:27Z_GNLZZGG002YE0T2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Gold Coast Titans vs South Sydney Rabbitohs",
+      "description": "From Cbus Super Stadium in Robina, Australia.",
+      "scheduledDate": 1798214400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-25_EP031720961226_117676552999_2026-02-10T13:20:05Z_GNLZZGG002QFEW3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL Classic Match",
+      "episodeTitle": "2026 Round 26: Sydney Roosters v Dolphins",
+      "description": "Re-live some of the best rugby league clashes from the Premiership's past.",
+      "scheduledDate": 1798218000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby, Classic sport event, Rugby league",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-25_SH034822800000_100794011205_2020-04-08T22:50:08Z_p18168517_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "North Queensland Cowboys vs Wests Tigers",
+      "description": "From Queensland Country Bank Stadium in Townsville, Queensland, Australia.",
+      "scheduledDate": 1798221600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-25_EP031720961228_117676552792_2026-02-24T16:28:41Z_GNLZZGG002E1VMR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
