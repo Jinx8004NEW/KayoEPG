@@ -1,0 +1,42 @@
+{
+  "channel": "FS3",
+  "date": "2026-12-28",
+  "source": "kayo",
+  "fetchedAt": 1798174572264,
+  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "events": [
+    {
+      "programTitle": "TGL",
+      "episodeTitle": "Jupiter Links GC v Los Angeles Golf Club",
+      "description": "The opening exchanges of the 2027 TGL season, Tiger Woods' Jupiter Links Golf Club face defending SoFi Cup champion Los Angeles Golf Club.",
+      "scheduledDate": 1798401600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-27_SH055250460000_117538914521_2025-01-03T08:33:51Z_p29111508_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL Golf",
+      "episodeTitle": "Finale, Game 1: Motor City Golf Club vs New York Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798408800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-27_SH067016670000_117640802257_2026-10-26T23:20:42Z_p34198343_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WTGL",
+      "episodeTitle": "Finals, Match 2: New York Golf Club v Motor City Golf Club",
+      "description": "The inaugural WTGL finals continue with match two at the SoFi Centre.",
+      "scheduledDate": 1798414200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-27_SH066911130000_117472994782_2026-10-27T13:15:13Z_p34457857_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-27",
   "source": "kayo",
-  "fetchedAt": 1798146285552,
-  "fetchedAtIST": "25/12/2026, 2:34:45 am",
+  "fetchedAt": 1798174572302,
+  "fetchedAtIST": "25/12/2026, 10:26:12 am",
   "events": [
     {
       "programTitle": "College Football",
@@ -15,6 +15,127 @@
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-26_EP064738033774_117579422002_2026-12-22T11:15:34Z_GNLZZGG003Y5X9D/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football Scoreboard",
+      "episodeTitle": "",
+      "description": "Highlights and up to the minute scores during the college football season, with a look at the major storylines in the competition.",
+      "scheduledDate": 1798329600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_SH033268260000_112437273027_2019-12-21T18:40:07Z_p629287_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "UCF vs. Minnesota",
+      "description": "From Mountain America Stadium in Tempe, Ariz.",
+      "scheduledDate": 1798331400000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP064738033775_117649262518_2026-12-17T00:18:11Z_GNLZZGG003Q6BVH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Illawarra Hawks vs New Zealand Breakers",
+      "description": "From WIN Entertainment Centre in Wollongong, New South Wales, Australia.",
+      "scheduledDate": 1798344000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP029269501302_110219593339_2026-01-12T18:40:05Z_GNLZZGG002RE9TK/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Brisbane Bullets vs. Cairns Taipans",
+      "description": "From Brisbane Entertainment Centre in Boondall, Queensland, Australia.",
+      "scheduledDate": 1798351200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP029269501537_117579421615_2026-12-23T07:52:54Z_GNLZZGG003YG40B/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Chicago Bulls vs Detroit Pistons",
+      "description": "From the United Center in Chicago.",
+      "scheduledDate": 1798358400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP030658785916_117579421844_2026-09-03T01:54:01Z_GNLZZGG003MB3P1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "LA Clippers vs Memphis Grizzlies",
+      "description": "From Intuit Dome in Inglewood, Calif.",
+      "scheduledDate": 1798365600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP030658785918_117591507942_2026-09-03T01:55:30Z_GNLZZGG003MB4H4/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Pittsburgh vs. James Madison",
+      "description": "From Fenway Park in Boston.",
+      "scheduledDate": 1798372800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP064738033773_117578494485_2026-12-22T11:15:26Z_GNLZZGG003Y5X7B/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798380000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Matchup",
+      "episodeTitle": "",
+      "description": "Get the latest news, info, analysis and straight talk from around all the action of the National Football League.",
+      "scheduledDate": 1798381800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_SH033308410000_117578494475_2022-08-28T09:45:48Z_p816920_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Sunday NFL Countdown",
+      "episodeTitle": "",
+      "description": "Samantha Ponder, with a team of analysts, introduces the features and directs the storylines associated with the day's games.",
+      "scheduledDate": 1798383600000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_SH033308210000_117578494661_2019-09-06T20:20:11Z_p924452_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Pittsburgh Steelers vs Carolina Panthers",
+      "description": "From Acrisure Stadium in Pittsburgh.",
+      "scheduledDate": 1798394400000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP029371132133_117597301016_2026-12-15T05:48:26Z_GNLZZGG003LWZQM/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

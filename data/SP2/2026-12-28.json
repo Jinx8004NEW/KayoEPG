@@ -1,0 +1,64 @@
+{
+  "channel": "SP2",
+  "date": "2026-12-28",
+  "source": "kayo",
+  "fetchedAt": 1798174572255,
+  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "events": [
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "New Zealand Warriors vs Sydney Roosters",
+      "description": "From Go Media Stadium in Penrose, Auckland, New Zealand.",
+      "scheduledDate": 1798398000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-27_EP031720961037_117639580815_2026-02-24T16:29:36Z_GNLZZGG002E199E/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Brisbane Broncos vs Penrith Panthers",
+      "description": "From Suncorp Stadium in Milton, Queensland, Australia.",
+      "scheduledDate": 1798401600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-27_EP031720961038_117639580464_2026-02-24T16:43:39Z_GNLZZGG002E24SB/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Cronulla-Sutherland Sharks vs Gold Coast Titans",
+      "description": "Comprehensive coverage and full game replays of all the matches played in Australia's National Rugby League.",
+      "scheduledDate": 1798405200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-27_EP031720961039_117639580493_2026-02-24T16:23:57Z_GNLZZGG002E3PB3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Dolphins vs South Sydney Rabbitohs",
+      "description": "From Suncorp Stadium in Milton, Queensland, Australia.",
+      "scheduledDate": 1798408800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-27_EP031720961041_117639580450_2026-02-24T00:16:17Z_GNLZZGG002YVKZM/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NRL",
+      "episodeTitle": "Brisbane Broncos vs Parramatta Eels",
+      "description": "From Suncorp Stadium in Milton, Queensland, Australia.",
+      "scheduledDate": 1798412400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Rugby league, Rugby",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103065_2026-12-27_EP031720961042_117639580469_2026-02-24T16:25:56Z_GNLZZGG002E4E5B/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

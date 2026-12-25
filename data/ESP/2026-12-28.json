@@ -1,0 +1,31 @@
+{
+  "channel": "ESP",
+  "date": "2026-12-28",
+  "source": "kayo",
+  "fetchedAt": 1798174572303,
+  "fetchedAtIST": "25/12/2026, 10:26:12 am",
+  "events": [
+    {
+      "programTitle": "In Depth With Graham Bensinger",
+      "episodeTitle": "Gridiron Greats",
+      "description": "NFL greats reflect on the biggest moments of their career; Joe Namath, Jerry Rice, LaDainian Tomlinson and others share the lessons they learned along the way to the top.",
+      "scheduledDate": 1798405200000,
+      "duration": 25,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Sports talk, Interview",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP033308670127_117639580466_2025-07-23T15:24:10Z_p26440572_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Kansas City Chiefs vs San Francisco 49ers",
+      "description": "From Arrowhead Stadium in Kansas City, MO.",
+      "scheduledDate": 1798406700000,
+      "duration": 185,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-27_EP029371132066_117650947620_2026-07-15T07:36:32Z_GNLZZGG0039QM76/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
