@@ -1,0 +1,31 @@
+{
+  "channel": "FS1",
+  "date": "2026-12-29",
+  "source": "kayo",
+  "fetchedAt": 1798260852829,
+  "fetchedAtIST": "26/12/2026, 10:24:12 am",
+  "events": [
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "3rd Test, Day 3: Tea Break - Australia v New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1798482600000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-28_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1798488000000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-28_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

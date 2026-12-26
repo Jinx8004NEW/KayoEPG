@@ -1,0 +1,42 @@
+{
+  "channel": "ESP",
+  "date": "2026-12-29",
+  "source": "kayo",
+  "fetchedAt": 1798260852881,
+  "fetchedAtIST": "26/12/2026, 10:24:12 am",
+  "events": [
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Virginia Tech vs. Army",
+      "description": "From Navy-Marine Corps Memorial Stadium in Annapolis, Md.",
+      "scheduledDate": 1798484400000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-28_EP064738033777_117689869501_2026-12-14T16:56:03Z_GNLZZGG003LHJEH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1798497000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-28_SH033259060000_117229511372_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Monday Night Countdown",
+      "episodeTitle": "",
+      "description": "Analysts Matt Hasselbeck, Robert Griffin III and Scott Van Pelt discuss Sunday's NFL games and the latest league news.",
+      "scheduledDate": 1798498800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-28_SH033280040000_117689869480_2024-11-21T10:13:40Z_p806866_i_h11_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
