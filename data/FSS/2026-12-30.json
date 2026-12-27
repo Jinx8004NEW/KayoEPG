@@ -1,0 +1,42 @@
+{
+  "channel": "FSS",
+  "date": "2026-12-30",
+  "source": "kayo",
+  "fetchedAt": 1798346526381,
+  "fetchedAtIST": "27/12/2026, 10:12:06 am",
+  "events": [
+    {
+      "programTitle": "Darts",
+      "episodeTitle": "PDC World Darts Championship: Day 16, Night Session",
+      "description": "Covering of all the action from darts events around the world.",
+      "scheduledDate": 1798570800000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-29_SH032967320000_117689603952_2024-10-04T13:14:55Z_p644283_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "The Greatest Leg",
+      "description": "In 2023, both MVG and Michael Smith were on course to record a nine-dart leg; the Dutchman fell short by a single dart, but the Englishman achieved perfection.",
+      "scheduledDate": 1798585200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-29_EP049576240011_117633996023_2023-11-22T14:43:59Z_p26072351_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "Rob Cross, A Year To Remember",
+      "description": "At the first time of asking, Rob Cross shocked the world on his PDC World Darts Championship debut by defeating the retiring Phil Taylor in the final at Alexandra Palace in 2018.",
+      "scheduledDate": 1798587000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2026-12-29_EP049576240008_117633996015_2023-11-22T14:43:40Z_p26072292_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

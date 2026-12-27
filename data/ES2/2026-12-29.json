@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-29",
   "source": "kayo",
-  "fetchedAt": 1798327769844,
-  "fetchedAtIST": "27/12/2026, 4:59:29 am",
+  "fetchedAt": 1798346526391,
+  "fetchedAtIST": "27/12/2026, 10:12:06 am",
   "events": [
     {
       "programTitle": "NHL Hockey",
@@ -48,6 +48,138 @@
       "programType": "Sports non-event",
       "genre": "News, Sports talk",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-28_SH033259060000_117229511372_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SC: Stories",
+      "episodeTitle": "Best of 2026",
+      "description": "Presents impressive stories of athletes who have excelled in sports.",
+      "scheduledDate": 1798502400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "News",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_SH046772320000_105518246248_2023-03-14T05:26:40Z_p24188974_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Nothing But Net",
+      "episodeTitle": "",
+      "description": "Kane Pitman and Ryan Broekhoff preview the upcoming NBA and NBL action through their Aussie lens, with guest interviews, highlights and breaking news.",
+      "scheduledDate": 1798504200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_SH047654740000_108130071776_2023-06-02T12:16:33Z_p24869175_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Boston Celtics vs Cleveland Cavaliers",
+      "description": "From TD Garden in Boston.",
+      "scheduledDate": 1798506000000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP030658786719_117689869338_2026-10-26T20:01:51Z_GNLZZGG003V3765/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Denver Nuggets vs Minnesota Timberwolves",
+      "description": "From Ball Arena in Denver.",
+      "scheduledDate": 1798515000000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP030658786720_117689869341_2026-10-26T20:03:19Z_GNLZZGG003V3821/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WNBL",
+      "episodeTitle": "Sydney Flames vs. Tasmania Jewels",
+      "description": "Coverage of games played as part of Australia's professional women's basketball league.",
+      "scheduledDate": 1798524000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP029292910593_117689869492_2026-12-25T13:50:58Z_GNLZZGG003YYYK1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WNBL",
+      "episodeTitle": "Southside Melbourne Flyers vs. Townsville Fire",
+      "description": "From State Basketball Centre in Wantirna South, Victoria, Australia.",
+      "scheduledDate": 1798531200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP029292910594_117689869477_2026-12-25T13:49:47Z_GNLZZGG003YYY9F/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Detroit Lions vs New York Giants",
+      "description": "From Ford Field in Detroit.",
+      "scheduledDate": 1798538400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP029371132119_117722484625_2026-10-15T19:56:40Z_GNLZZGG003S7Q3S/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Denver Nuggets vs Minnesota Timberwolves",
+      "description": "From Ball Arena in Denver.",
+      "scheduledDate": 1798545600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP030658786720_117689869341_2026-10-26T20:03:19Z_GNLZZGG003V3821/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NHL Hockey",
+      "episodeTitle": "Minnesota Wild vs Vegas Golden Knights",
+      "description": "From Grand Casino Arena in St. Paul, Minn.",
+      "scheduledDate": 1798552800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Hockey",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP033422285097_117718004138_2026-08-02T05:39:29Z_GNLZZGG003DJ8WB/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Detroit Lions vs New York Giants",
+      "description": "From Ford Field in Detroit.",
+      "scheduledDate": 1798560000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_EP029371132069_117689869436_2026-07-15T07:36:32Z_GNLZZGG0039Y2CX/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026: Cleveland Cavaliers vs. Boston Celtics",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1798561800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "The Pat McAfee Show",
+      "episodeTitle": "",
+      "description": "Former NFL punter Pat McAfee brings his humour, sarcasm and candour to the microphone to highlight the day's top stories.",
+      "scheduledDate": 1798563600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-29_SH048483860000_111648065422_2020-09-10T14:31:07Z_p18762527_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
