@@ -2,9 +2,20 @@
   "channel": "FS3",
   "date": "2026-12-30",
   "source": "kayo",
-  "fetchedAt": 1798346526355,
-  "fetchedAtIST": "27/12/2026, 10:12:06 am",
+  "fetchedAt": 1798384066578,
+  "fetchedAtIST": "27/12/2026, 8:37:46 pm",
   "events": [
+    {
+      "programTitle": "European PGA Tour Highlights",
+      "episodeTitle": "Australian PGA Championship, Final Round",
+      "description": "All the action and highlights from European Tour golf.",
+      "scheduledDate": 1798570800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-29_SH037026900000_116981180056_2022-09-05T13:56:59Z_p9656797_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
     {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
@@ -15,6 +26,28 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-29_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Boston Common Golf vs Motor City Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798578000000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-29_EP054857450057_117675004454_2026-12-12T01:59:50Z_GNLZZGG003LD407/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Jupiter Links GC vs Los Angeles Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798583400000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-29_EP054857450052_117675004307_2026-11-12T23:08:52Z_GNLZZGG003XV6JE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
