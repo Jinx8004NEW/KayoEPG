@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-30",
   "source": "kayo",
-  "fetchedAt": 1798434389569,
-  "fetchedAtIST": "28/12/2026, 10:36:29 am",
+  "fetchedAt": 1798483223992,
+  "fetchedAtIST": "29/12/2026, 12:10:23 am",
   "events": [
     {
       "programTitle": "College Football",
@@ -36,7 +36,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-30_EP064738033780_117682634590_2026-12-14T16:53:43Z_GNLZZGG003LHJGC/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-30_EP064738033780_117771912571_2026-12-14T16:53:43Z_GNLZZGG003LHJGC/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "College Football",
@@ -98,11 +98,22 @@
       "episodeTitle": "",
       "description": "Mike Greenberg, Laura Rutledge and Jalen Rose discuss and analyse the latest news from the world of sports.",
       "scheduledDate": 1798639200000,
-      "duration": 150,
+      "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Sports talk",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-30_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "First Take",
+      "episodeTitle": "",
+      "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
+      "scheduledDate": 1798642800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, News, Debate",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-30_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "College Football",

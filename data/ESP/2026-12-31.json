@@ -2,9 +2,31 @@
   "channel": "ESP",
   "date": "2026-12-31",
   "source": "kayo",
-  "fetchedAt": 1798434389565,
-  "fetchedAtIST": "28/12/2026, 10:36:29 am",
+  "fetchedAt": 1798483223988,
+  "fetchedAtIST": "29/12/2026, 12:10:23 am",
   "events": [
+    {
+      "programTitle": "30 for 30 Shorts",
+      "episodeTitle": "Thicker Than Water / Ted Turner's Greatest Race",
+      "description": "Thicker Than Water: looks at Greg Louganis' 1988 Olympics campaign. Ted Turner's Big Race: Recounts the storm that happened when Ted Turner entered 'Tenacious' in the Fastnet race in 1979.",
+      "scheduledDate": 1798657200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-30_SH033234650000_114194209673_2019-12-24T10:40:17Z_p10143938_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "First Take",
+      "episodeTitle": "",
+      "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
+      "scheduledDate": 1798659000000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, News, Debate",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-30_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
     {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
@@ -15,6 +37,28 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-30_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NHL Hockey",
+      "episodeTitle": "New York Islanders vs Washington Capitals",
+      "description": "From UBS Arena in Elmont, N.Y.",
+      "scheduledDate": 1798664400000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Hockey",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-30_EP033422285115_117771543561_2026-09-10T03:34:06Z_GNLZZGG003NS3E1/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SC: Top Plays of 2026",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798673400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, News",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2026-12-30_SH067822810000_117648875047_2026-11-27T06:47:27Z_p34669245_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
