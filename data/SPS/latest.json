@@ -1,196 +1,251 @@
 {
   "channel": "SPS",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "kayo",
-  "fetchedAt": 1798545782700,
-  "fetchedAtIST": "29/12/2026, 5:33:02 pm",
+  "fetchedAt": 1798581696542,
+  "fetchedAtIST": "30/12/2026, 3:31:36 am",
   "events": [
     {
-      "programTitle": "Ultimate Pool Pro Cup",
-      "episodeTitle": "Day 2 (2)",
+      "programTitle": "F",
+      "episodeTitle": "",
       "description": "",
-      "scheduledDate": 1798484400000,
+      "scheduledDate": 1798570800000,
       "duration": 180,
       "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Billiards",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-28_SH062204120000_117578610518_2026-12-11T12:55:33Z_p31935642_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "",
+      "genre": "",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103078/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1798574400000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Pro Bull Riding",
       "episodeTitle": "",
       "description": "The best bull riders in Australia and the world compete for prize money on the professional bull riding circuit.",
-      "scheduledDate": 1798495200000,
+      "scheduledDate": 1798581600000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Bull riding",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-28_SH029446100000_108472165776_2018-05-25T09:42:00Z_p15394895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH029446100000_108472165776_2018-05-25T09:42:00Z_p15394895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Pro Bull Riding",
       "episodeTitle": "",
       "description": "The best bull riders in Australia and the world compete for prize money on the professional bull riding circuit.",
-      "scheduledDate": 1798498800000,
+      "scheduledDate": 1798585200000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Bull riding",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-28_SH029446100000_108472165776_2018-05-25T09:42:00Z_p15394895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH029446100000_108472165776_2018-05-25T09:42:00Z_p15394895_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NASCAR O'Reilly Auto Parts Series Highlights",
-      "episodeTitle": "The Progress Group 250",
+      "episodeTitle": "National Debt Relief 250",
       "description": "Highlights of the various races taking place at the NASCAR O'Reilly Auto Parts Series.",
-      "scheduledDate": 1798502400000,
+      "scheduledDate": 1798588800000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Auto racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH062934750000_114685964665_2026-10-27T00:15:05Z_p32273555_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH062934750000_114685964665_2026-10-27T00:15:05Z_p32273555_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NASCAR Cup Racing Series",
-      "episodeTitle": "Las Vegas Motor Speedway",
+      "episodeTitle": "Phoenix Raceway",
       "description": "Coverage of the NASCAR Cup Series, professional stock car racing in the United States.",
-      "scheduledDate": 1798506000000,
-      "duration": 60,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Classic sport event, Motorsports, Auto racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH056052770000_110216247140_2024-02-28T07:23:12Z_p8599472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "NASCAR Cup Racing Series",
-      "episodeTitle": "The Chase Charlotte",
-      "description": "Championship contenders Kyle Larson and Denny Hamlin battle it out at Charlotte Motor Speedway as playoff pressure peaks on the classic 1.5-mile oval.",
-      "scheduledDate": 1798509600000,
+      "scheduledDate": 1798592400000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Motorsports, Auto racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH056052770000_110216247140_2024-02-28T07:23:12Z_p8599472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH056052770000_110216247140_2024-02-28T07:23:12Z_p8599472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NASCAR Cup Racing Series",
+      "episodeTitle": "Talladega Superspeedway",
+      "description": "Coverage of the NASCAR Cup Series, professional stock car racing in the United States.",
+      "scheduledDate": 1798596000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Motorsports, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH056052770000_110216247140_2024-02-28T07:23:12Z_p8599472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "F1 Academy",
-      "episodeTitle": "Round 2: Canada",
-      "description": "Female drivers showcase their skills as they compete against each other to emerge victorious in the F1 Academy.",
-      "scheduledDate": 1798513200000,
+      "episodeTitle": "Great Britain",
+      "description": "Alisha Palmowski is the driver to beat as the F1 Academy makes its debut at Silverstone for Round 3 on the calendar.",
+      "scheduledDate": 1798599600000,
       "duration": 35,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Auto, Auto racing, Newsmagazine, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH047330970000_115227444950_2024-02-23T19:13:16Z_p24622061_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH047330970000_115227444950_2024-02-23T19:13:16Z_p24622061_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "The Isle of Man TT",
-      "episodeTitle": "Senior",
+      "episodeTitle": "Review 1",
       "description": "Isle of Man, a tiny country between England and Ireland, turns into motorcycle nirvana as the world's greatest road racers gather to test themselves against the incredible `Mountain Course'.",
-      "scheduledDate": 1798515300000,
+      "scheduledDate": 1798601700000,
       "duration": 55,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Motorcycle racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH035352430000_110603217822_2019-05-31T12:43:27Z_p3568619_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH035352430000_110603217822_2019-05-31T12:43:27Z_p3568619_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1798603200000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "International Brawling Championship",
       "episodeTitle": "Highlights: IBC02",
       "description": "Step inside the raw and uncompromising world of underground fight culture.",
-      "scheduledDate": 1798518600000,
+      "scheduledDate": 1798605000000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Mixed martial arts",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH065139570000_115084805497_2026-10-16T21:52:11Z_p33539447_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH065139570000_115084805497_2026-10-16T21:52:11Z_p33539447_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Moto2 GP Racing",
-      "episodeTitle": "Qatar Airways Grand Prix of Great Britain",
-      "description": "From Silverstone Circuit in Northamptonshire, England, United Kingdom.",
-      "scheduledDate": 1798522200000,
+      "episodeTitle": "Michelin Grand Prix of Aragon",
+      "description": "From MotorLand Aragón in Aragon, Spain.",
+      "scheduledDate": 1798608600000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Motorcycle racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH046925380000_115137788891_2025-11-10T09:54:32Z_p13059050_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_EP046925380372_117802268408_2026-09-17T17:27:09Z_GNLZZGG003PG4KQ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "FIA Formula 2 Championship",
-      "episodeTitle": "Round 10: Monza, Feature Race",
-      "description": "From Autodromo Nazionale Monza in Monza, Lombardy, Italy.",
-      "scheduledDate": 1798525800000,
+      "episodeTitle": "Round 11: Madrid, Feature Race",
+      "description": "From the Circuito de Madring in Madrid.",
+      "scheduledDate": 1798612200000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Auto racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_EP033280150275_117689869362_2026-09-11T09:40:33Z_GNLZZGG003NZNC0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_EP033280150277_117802268632_2026-09-16T03:22:24Z_GNLZZGG003P5TDR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Formula 1",
-      "episodeTitle": "São Paulo Grand Prix",
-      "description": "From Autódromo José Carlos Pace in Interlagos, São Paulo, Brazil.",
-      "scheduledDate": 1798529400000,
+      "episodeTitle": "Las Vegas Grand Prix",
+      "description": "From Las Vegas Strip Street Circuit in Las Vegas.",
+      "scheduledDate": 1798615800000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Auto racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_EP027326820890_117689869347_2026-11-05T11:25:52Z_GNLZZGG003WQY07/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_EP027326820892_117802268406_2026-11-10T21:25:04Z_GNLZZGG003XGQ38/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1798617600000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "MotoGP Racing",
-      "episodeTitle": "Grand Prix of Great Britain, Sprint Race",
+      "episodeTitle": "Grand Prix of Aragon, Sprint Race",
       "description": "Action from MotoGP racing.",
-      "scheduledDate": 1798536600000,
+      "scheduledDate": 1798623000000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Family, Classic sport event, Motorcycle racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH035853180000_117435887247_2026-12-17T13:56:09Z_p445588_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH035853180000_117435887247_2026-12-17T13:56:09Z_p445588_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "MotoGP Racing",
-      "episodeTitle": "Grand Prix of Great Britain, Race",
+      "episodeTitle": "Grand Prix of Aragon",
       "description": "Action from MotoGP racing.",
-      "scheduledDate": 1798538400000,
+      "scheduledDate": 1798624800000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Family, Classic sport event, Motorcycle racing",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH035853180000_117435887247_2026-12-17T13:56:09Z_p445588_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH035853180000_117435887247_2026-12-17T13:56:09Z_p445588_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Ultimate Pool Pro Cup",
-      "episodeTitle": "Day 3 (1)",
+      "episodeTitle": "Day 4 (1)",
       "description": "",
-      "scheduledDate": 1798542000000,
+      "scheduledDate": 1798628400000,
       "duration": 360,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Billiards",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH062204120000_117578610518_2026-12-11T12:55:33Z_p31935642_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH062204120000_117578610518_2026-12-11T12:55:33Z_p31935642_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Big Bash League",
-      "episodeTitle": "Sydney Sixers vs Brisbane Heat",
-      "description": "Live from the SCG. Start time: 6:05pm AEDT.",
-      "scheduledDate": 1798563600000,
-      "duration": 60,
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1798632000000,
+      "duration": 240,
       "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_EP029260530771_117274759132_2026-11-04T23:08:09Z_GNLZZGG003WKRC9/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "To Be Announced",
+      "episodeTitle": "",
+      "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
+      "scheduledDate": 1798646400000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "TBA",
+      "genre": "Special, Entertainment",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Big Bash",
-      "episodeTitle": "Perth Scorchers vs Melbourne Stars",
+      "episodeTitle": "Sydney Thunder vs Melbourne Renegades",
       "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
-      "scheduledDate": 1798567200000,
+      "scheduledDate": 1798650000000,
       "duration": 60,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-29_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash",
+      "episodeTitle": "Brisbane Heat vs Adelaide Strikers",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
+      "scheduledDate": 1798653600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2026-12-30_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
