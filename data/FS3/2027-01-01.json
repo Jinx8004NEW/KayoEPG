@@ -1,0 +1,64 @@
+{
+  "channel": "FS3",
+  "date": "2027-01-01",
+  "source": "kayo",
+  "fetchedAt": 1798512488920,
+  "fetchedAtIST": "29/12/2026, 8:18:08 am",
+  "events": [
+    {
+      "programTitle": "On The Bubble",
+      "episodeTitle": "",
+      "description": "Golfers on the brink fight to keep their careers and futures afloat.",
+      "scheduledDate": 1798743600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-31_SH067644590000_117633996063_2026-10-28T07:40:21Z_p34455622_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Boston Common Golf vs Motor City Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798745400000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-31_EP054857450057_117675004454_2026-12-12T01:59:50Z_GNLZZGG003LD407/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Jupiter Links GC vs Los Angeles Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798750800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-31_EP054857450052_117675004307_2026-11-12T23:08:52Z_GNLZZGG003XV6JE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Season in Review",
+      "description": "Moments from the season.",
+      "scheduledDate": 1798756200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-31_SH042951570000_117628250973_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 Masters Official Film",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798759800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-31_SH067700830000_117472995026_2026-11-23T21:26:29Z_p32845152_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
