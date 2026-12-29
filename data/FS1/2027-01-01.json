@@ -2,19 +2,30 @@
   "channel": "FS1",
   "date": "2027-01-01",
   "source": "kayo",
-  "fetchedAt": 1798512488906,
-  "fetchedAtIST": "29/12/2026, 8:18:08 am",
+  "fetchedAt": 1798545782671,
+  "fetchedAtIST": "29/12/2026, 5:33:02 pm",
   "events": [
     {
-      "programTitle": "Test Cricket",
-      "episodeTitle": "2nd Test, Day 5: Australia vs New Zealand",
-      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "programTitle": "Test Wrap",
+      "episodeTitle": "Australia v New Zealand, 2nd Test",
+      "description": "",
       "scheduledDate": 1798741800000,
-      "duration": 90,
+      "duration": 60,
       "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Cricket, Classic sport event",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH066958010000_117756846564_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Wrap",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test",
+      "description": "",
+      "scheduledDate": 1798745400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH066958010000_117756846564_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "To Be Announced",
@@ -26,6 +37,94 @@
       "programType": "TBA",
       "genre": "Special, Entertainment",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Adelaide Strikers vs Melbourne Stars",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1798749000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Perth Scorchers vs Sydney Thunder",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1798750200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Adelaide Strikers vs Melbourne Stars",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1798751400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Wrap",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test",
+      "description": "",
+      "scheduledDate": 1798752600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH066958010000_117756846564_2026-12-11T07:29:23Z_p34531703_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Adelaide Strikers vs Melbourne Stars",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1798756200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Perth Scorchers vs Sydney Thunder",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1798757400000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Adelaide Strikers vs Melbourne Stars",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1798758600000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "A Brief History Of Cricket Downunder",
+      "episodeTitle": "Epic Performances",
+      "description": "Dives into the history and development of cricket in Australia over the years.",
+      "scheduledDate": 1798759800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Documentary, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2026-12-31_SH066688310000_117747594009_2024-12-11T07:23:57Z_p26299675_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

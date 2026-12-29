@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-30",
   "source": "kayo",
-  "fetchedAt": 1798512488946,
-  "fetchedAtIST": "29/12/2026, 8:18:08 am",
+  "fetchedAt": 1798545782710,
+  "fetchedAtIST": "29/12/2026, 5:33:02 pm",
   "events": [
     {
       "programTitle": "First Take",
@@ -32,7 +32,7 @@
       "episodeTitle": "MLB Plays of the Year 2026",
       "description": "Showcasing the most exciting offensive and fielding plays from the past week throughout MLB, with exclusive interviews and play-by-play analyses.",
       "scheduledDate": 1798581600000,
-      "duration": 60,
+      "duration": 120,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Baseball",
@@ -175,7 +175,7 @@
       "episodeTitle": "2026: Houston Rockets vs. Los Angeles Lakers",
       "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
       "scheduledDate": 1798626600000,
-      "duration": 30,
+      "duration": 150,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Basketball",

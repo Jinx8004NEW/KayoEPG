@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-30",
   "source": "kayo",
-  "fetchedAt": 1798512488918,
-  "fetchedAtIST": "29/12/2026, 8:18:08 am",
+  "fetchedAt": 1798545782683,
+  "fetchedAtIST": "29/12/2026, 5:33:02 pm",
   "events": [
     {
       "programTitle": "European PGA Tour Highlights",
@@ -61,15 +61,59 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-30_SH067644590000_117633996063_2026-10-28T07:40:21Z_p34455622_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2nd Test, Day 4: South Africa v England",
+      "description": "Day four of the second Test in a three-match series between South Africa and England in Centurion.",
+      "scheduledDate": 1798590600000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-30_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "F",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798591800000,
+      "duration": 190,
+      "parentalRating": "",
+      "programType": "",
+      "genre": "",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/Fallback_LTV_103070/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2019/20 2nd Test, Australia v New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1798603200000,
+      "duration": 35,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-30_SH033446590000_117475688618_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
       "programTitle": "Super Smash T20 Cricket",
       "episodeTitle": "Northern Brave vs Central Stags",
       "description": "From Seddon Park in Hamilton, Waikato, New Zealand.",
-      "scheduledDate": 1798590600000,
-      "duration": 480,
+      "scheduledDate": 1798605300000,
+      "duration": 215,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Cricket",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-30_EP041036210168_117742928840_2026-12-15T14:02:16Z_GNLZZGG003LK3EH/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "T20 Cricket",
+      "episodeTitle": "3rd T20: India vs Sri Lanka",
+      "description": "All the action and highlights from Twenty20 cricket matches.",
+      "scheduledDate": 1798618200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2026-12-30_SH033516560000_114889348974_2023-09-05T14:04:06Z_p8414564_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Day",

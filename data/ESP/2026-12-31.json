@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-31",
   "source": "kayo",
-  "fetchedAt": 1798512488947,
-  "fetchedAtIST": "29/12/2026, 8:18:08 am",
+  "fetchedAt": 1798545782711,
+  "fetchedAtIST": "29/12/2026, 5:33:02 pm",
   "events": [
     {
       "programTitle": "30 for 30 Shorts",
@@ -142,7 +142,7 @@
       "episodeTitle": "",
       "description": "A preview of upcoming games from the National Basketball League.",
       "scheduledDate": 1798696800000,
-      "duration": 30,
+      "duration": 150,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Basketball",
@@ -219,7 +219,7 @@
       "episodeTitle": "Nebraska vs. Florida",
       "description": "From Raymond James Stadium in Tampa, Fla.",
       "scheduledDate": 1798736400000,
-      "duration": 180,
+      "duration": 210,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
