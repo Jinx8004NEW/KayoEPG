@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2027-01-01",
   "source": "kayo",
-  "fetchedAt": 1798607966486,
-  "fetchedAtIST": "30/12/2026, 10:49:26 am",
+  "fetchedAt": 1798645799119,
+  "fetchedAtIST": "30/12/2026, 9:19:59 pm",
   "events": [
     {
       "programTitle": "To Be Announced",
@@ -73,14 +73,25 @@
     },
     {
       "programTitle": "NFL Films Presents",
-      "episodeTitle": "",
-      "description": "A unique perspective on the heroes and personalities of the NFL and how they influenced the history of the sport.",
+      "episodeTitle": "Detroit to Deutschland",
+      "description": "Lions WR Amon-Ra St. Brown and his family visit Germany for the Lions game vs. New England.",
       "scheduledDate": 1798777800000,
-      "duration": 150,
+      "duration": 30,
       "parentalRating": "",
       "programType": "Sports non-event",
-      "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-01_SH033308300000_117801777469_2026-09-18T18:36:12Z_p448767_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "genre": "Football, Documentary",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-01_EP033308300150_117836042268_2026-12-26T07:33:30Z_p34969980_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Nebraska vs. Florida",
+      "description": "From Raymond James Stadium in Tampa, Fla.",
+      "scheduledDate": 1798779600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-01_EP064738033783_117764727203_2026-12-16T23:54:59Z_GNLZZGG003Q5EG9/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "NFL Football",
