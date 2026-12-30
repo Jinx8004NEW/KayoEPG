@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2027-01-01",
   "source": "kayo",
-  "fetchedAt": 1798581696557,
-  "fetchedAtIST": "30/12/2026, 3:31:36 am",
+  "fetchedAt": 1798607966490,
+  "fetchedAtIST": "30/12/2026, 10:49:26 am",
   "events": [
     {
       "programTitle": "The Mina Kimes Show Featuring Lenny",
@@ -59,6 +59,160 @@
       "programType": "Sports event",
       "genre": "Hockey",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2026-12-31_EP033422285125_117794988762_2026-08-02T08:38:06Z_GNLZZGG003DJEGE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Phoenix Suns vs New York Knicks",
+      "description": "From Mortgage Matchup Center in Phoenix.",
+      "scheduledDate": 1798768800000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_EP030658785958_117803760436_2026-09-03T04:46:48Z_GNLZZGG003MBJGR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "",
+      "episodeTitle": "Being Ben",
+      "description": "ESPN presents in-depth stories relating to American and international sports, featuring some of the biggest names in the field.",
+      "scheduledDate": 1798777800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033308270000_117817216684_2019-10-17T14:20:31Z_p229472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Films Presents",
+      "episodeTitle": "",
+      "description": "A unique perspective on the heroes and personalities of the NFL and how they influenced the history of the sport.",
+      "scheduledDate": 1798781400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033308300000_117801777469_2026-09-18T18:36:12Z_p448767_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Bad Beats",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798783200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Gaming",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH040518500000_117794988697_2021-10-05T15:17:13Z_p20777822_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "Year in Review",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1798785000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033259060000_117229511372_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN FC",
+      "episodeTitle": "",
+      "description": "ESPN FC brings you a round-up of the latest news from the world of football, including in-depth analysis and exclusive interviews.",
+      "scheduledDate": 1798786800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Soccer, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Cincinnati Bengals vs Baltimore Ravens",
+      "description": "From Paycor Stadium in Cincinnati.",
+      "scheduledDate": 1798788600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_EP029371132070_117807902140_2026-07-15T07:36:38Z_GNLZZGG0039QWQL/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Missouri vs. Baylor",
+      "description": "American college football action.",
+      "scheduledDate": 1798795800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_EP064738033785_117794988659_2026-12-11T14:00:28Z_GNLZZGG003L9YVG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Ole Miss vs. USC",
+      "description": "From Allegiant Stadium in Las Vegas.",
+      "scheduledDate": 1798803000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_EP064738033784_117794988698_2026-12-23T03:20:56Z_GNLZZGG003YDV7X/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Bad Beats",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798810200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Gaming",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH040518500000_117794988697_2021-10-05T15:17:13Z_p20777822_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Get Up",
+      "episodeTitle": "",
+      "description": "Mike Greenberg, Laura Rutledge and Jalen Rose discuss and analyse the latest news from the world of sports.",
+      "scheduledDate": 1798812000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033268270000_115655397261_2026-03-24T04:04:44Z_p15158780_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "First Take",
+      "episodeTitle": "",
+      "description": "Stephen A. Smith joins Molly Qerim Rose to debate the hottest topics in sports.",
+      "scheduledDate": 1798815600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, News, Debate",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033280060000_116888793467_2025-11-07T06:36:14Z_p186291_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "The Rose Parade Presented by Honda",
+      "episodeTitle": "",
+      "description": "Leeza Gibbons and Mark Steines host coverage of the 138th Rose Parade from Pasadena, CA.",
+      "scheduledDate": 1798819200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH067949190000_117794988715_2026-12-26T06:22:31Z_p34972031_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SC Featured",
+      "episodeTitle": "",
+      "description": "Compelling stories within the world of sports and athletes, ranging from dramatic, comedic and simply inspiring.",
+      "scheduledDate": 1798826400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033446440000_117195090300_2019-05-24T07:00:23Z_p10188339_i_h11_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
