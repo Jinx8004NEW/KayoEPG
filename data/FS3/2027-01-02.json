@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2027-01-02",
   "source": "kayo",
-  "fetchedAt": 1798694515413,
-  "fetchedAtIST": "31/12/2026, 10:51:55 am",
+  "fetchedAt": 1798732894487,
+  "fetchedAtIST": "31/12/2026, 9:31:34 pm",
   "events": [
     {
       "programTitle": "2026 FedExCup Playoffs Official Film",
@@ -109,7 +109,7 @@
       "episodeTitle": "Final Round",
       "description": "From Shinnecock Hills Golf Club in Southampton, N.Y.",
       "scheduledDate": 1798866000000,
-      "duration": 120,
+      "duration": 124,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Golf",
@@ -121,6 +121,17 @@
       "description": "From SoFi Center in Palm Beach Gardens, Fla.",
       "scheduledDate": 1798873200000,
       "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_EP054857450057_117675004454_2026-12-12T01:59:50Z_GNLZZGG003LD407/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Boston Common Golf vs Motor City Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798873440000,
+      "duration": 86,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Golf",
@@ -195,13 +206,13 @@
     {
       "programTitle": "Saudi League Soccer",
       "episodeTitle": "Al Qadsiah vs Al Khaleej",
-      "description": "From Prince Saud bin Jalawi Stadium in Ar Riyad, Saudi Arabia.",
+      "description": "From Aramco Stadium in Saudi Arabia.",
       "scheduledDate": 1798906500000,
       "duration": 135,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Soccer",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_EP046468500927_117764727211_2026-07-30T05:46:28Z_GNLZZGG003D0JWR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_EP046468500927_117893244869_2026-07-30T05:46:28Z_GNLZZGG003D0JWR/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

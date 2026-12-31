@@ -2,8 +2,8 @@
   "channel": "FS1",
   "date": "2027-01-01",
   "source": "kayo",
-  "fetchedAt": 1798694515402,
-  "fetchedAtIST": "31/12/2026, 10:51:55 am",
+  "fetchedAt": 1798732894456,
+  "fetchedAtIST": "31/12/2026, 9:31:34 pm",
   "events": [
     {
       "programTitle": "Test Wrap",
@@ -270,15 +270,15 @@
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-01_EP029260530777_117794988708_2026-11-27T16:59:22Z_GNLZZGG003K8MH3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "Big Bash League",
-      "episodeTitle": "Brisbane Heat vs Hobart Hurricanes",
-      "description": "From Brisbane Cricket Ground in Brisbane, Queensland, Australia.",
+      "programTitle": "Big Bash",
+      "episodeTitle": "Post-Game: Brisbane Heat vs Hobart Hurricanes",
+      "description": "Coverage of games from the Big Bash League, Australia's top Twenty20 cricket competition.",
       "scheduledDate": 1798803000000,
       "duration": 20,
       "parentalRating": "",
-      "programType": "Sports event",
+      "programType": "Sports non-event",
       "genre": "Cricket",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-01_EP029260530777_117794988708_2026-11-27T16:59:22Z_GNLZZGG003K8MH3/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-01_SH033045550000_116741166154_2019-05-09T09:20:12Z_p9580454_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Test Wrap",
