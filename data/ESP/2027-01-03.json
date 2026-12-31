@@ -1,0 +1,20 @@
+{
+  "channel": "ESP",
+  "date": "2027-01-03",
+  "source": "kayo",
+  "fetchedAt": 1798694515436,
+  "fetchedAtIST": "31/12/2026, 10:51:55 am",
+  "events": [
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Louisiana Tech vs. Memphis",
+      "description": "From Gerald J. Ford Stadium in Dallas.",
+      "scheduledDate": 1798921800000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_EP064738033787_117852979176_2026-12-11T13:59:17Z_GNLZZGG003L9Y0K/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

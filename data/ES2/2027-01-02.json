@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2027-01-02",
   "source": "kayo",
-  "fetchedAt": 1798667467340,
-  "fetchedAtIST": "31/12/2026, 3:21:07 am",
+  "fetchedAt": 1798694515440,
+  "fetchedAtIST": "31/12/2026, 10:51:55 am",
   "events": [
     {
       "programTitle": "NFL Football",
@@ -92,6 +92,171 @@
       "programType": "Sports non-event",
       "genre": "Newsmagazine",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-01_SH033308270000_117817216684_2019-10-17T14:20:31Z_p229472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Bad Beats",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798848000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Gaming",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH040518500000_117794988697_2021-10-05T15:17:13Z_p20777822_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798849800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Milwaukee Bucks vs Philadelphia 76ers",
+      "description": "From Fiserv Forum in Milwaukee.",
+      "scheduledDate": 1798851600000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP033458715684_117764727074_2026-09-03T04:46:21Z_GNLZZGG003MBJ79/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "Best of 2026",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798860600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WNBL",
+      "episodeTitle": "Tasmania Jewels vs. Perth Lynx",
+      "description": "From Silverdome in Launceston, Tasmania.",
+      "scheduledDate": 1798862400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP029292910598_117802268739_2026-12-29T10:49:51Z_GNLZZGG003EPCEG/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "episodeTitle": "Notre Dame vs. Iowa",
+      "description": "From AT&T Stadium in Arlington, Texas.",
+      "scheduledDate": 1798869600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP067926300001_117854320584_2026-12-19T22:44:54Z_GNLZZGG003QXR5L/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "WNBL",
+      "episodeTitle": "Geelong Venom vs. Bendigo Spirit",
+      "description": "From Geelong Arena in North Geelong, Victoria, Australia.",
+      "scheduledDate": 1798876800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP029292910506_117802269887_2026-01-21T16:35:42Z_GNLZZGG002TKX7C/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN FC",
+      "episodeTitle": "",
+      "description": "ESPN FC brings you a round-up of the latest news from the world of football, including in-depth analysis and exclusive interviews.",
+      "scheduledDate": 1798884000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Soccer, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH033236780000_109573421566_2026-05-25T06:15:30Z_p10106369_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+      "episodeTitle": "Georgia vs. BYU",
+      "description": "From Mercedes-Benz Stadium in Atlanta.",
+      "scheduledDate": 1798885800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP067927100001_117854334772_2026-12-19T07:48:50Z_GNLZZGG003QWBGZ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Minis",
+      "episodeTitle": "2026-27: Philadelphia 76ers vs Milwaukee Bucks",
+      "description": "A collection of special condensed replays featuring the best highlights and all the key moments on the court.",
+      "scheduledDate": 1798893000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH035801090000_116896761623_2020-08-10T05:50:19Z_p18627080_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "ESPN Documentaries",
+      "episodeTitle": "Portrait of an Artist: Stephen Curry",
+      "description": "The most amazing, moving and exciting stories in the world of sports.",
+      "scheduledDate": 1798894800000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Documentary, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH038390350000_117802267953_2024-12-05T15:03:46Z_p8417669_i_h11_ag/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Bad Beats",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798900200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Gaming",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH040518500000_117794988697_2021-10-05T15:17:13Z_p20777822_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1798902000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH033259060000_117229511372_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1798905600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH033259060000_117229511372_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Tennessee vs Vanderbilt",
+      "description": "From Thompson-Boling Arena in Knoxville, Tenn.",
+      "scheduledDate": 1798909200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP066460662983_117851494213_2026-10-28T20:18:02Z_GNLZZGG003VJ8GC/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

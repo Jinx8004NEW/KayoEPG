@@ -1,0 +1,64 @@
+{
+  "channel": "FS3",
+  "date": "2027-01-03",
+  "source": "kayo",
+  "fetchedAt": 1798694515413,
+  "fetchedAtIST": "31/12/2026, 10:51:55 am",
+  "events": [
+    {
+      "programTitle": "Golf",
+      "episodeTitle": "Victorian PGA Championship, Final Round",
+      "description": "A full coverage of golf tournaments and events from around the world, featuring all the action and highlights.",
+      "scheduledDate": 1798914600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_SH032772030000_117792779315_2025-04-03T19:44:22Z_p706015_i_h8_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Boston Common Golf vs Motor City Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798918200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_EP054857450057_117675004454_2026-12-12T01:59:50Z_GNLZZGG003LD407/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "Jupiter Links GC vs Los Angeles Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1798923600000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_EP054857450052_117874863621_2026-12-30T22:46:28Z_GNLZZGG003EYTQE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "On The Bubble",
+      "episodeTitle": "",
+      "description": "Golfers on the brink fight to keep their careers and futures afloat.",
+      "scheduledDate": 1798929000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_SH067644590000_117633996063_2026-10-28T07:40:21Z_p34455622_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Season in Review",
+      "description": "Moments from the season.",
+      "scheduledDate": 1798930800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-02_SH042951570000_117628250973_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

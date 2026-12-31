@@ -1,0 +1,42 @@
+{
+  "channel": "ES2",
+  "date": "2027-01-03",
+  "source": "kayo",
+  "fetchedAt": 1798694515440,
+  "fetchedAtIST": "31/12/2026, 10:51:55 am",
+  "events": [
+    {
+      "programTitle": "ESPN Documentaries",
+      "episodeTitle": "Portrait of an Artist: Stephen Curry",
+      "description": "The most amazing, moving and exciting stories in the world of sports.",
+      "scheduledDate": 1798916400000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Documentary, Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_SH038390350000_117802267953_2024-12-05T15:03:46Z_p8417669_i_h11_ag/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NHL Hockey",
+      "episodeTitle": "Detroit Red Wings vs Edmonton Oilers",
+      "description": "From Little Caesars Arena in Detroit, Mich.",
+      "scheduledDate": 1798921800000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Hockey",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP033422285133_117808511151_2026-09-03T17:10:14Z_GNLZZGG003MFSP9/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Basketball",
+      "episodeTitle": "Texas vs Florida",
+      "description": "From Moody Center in Austin, Texas.",
+      "scheduledDate": 1798930800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP066460663055_117851387335_2026-12-16T20:56:57Z_GNLZZGG003Q39H2/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

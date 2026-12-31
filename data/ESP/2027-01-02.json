@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2027-01-02",
   "source": "kayo",
-  "fetchedAt": 1798667467335,
-  "fetchedAtIST": "31/12/2026, 3:21:07 am",
+  "fetchedAt": 1798694515436,
+  "fetchedAtIST": "31/12/2026, 10:51:55 am",
   "events": [
     {
       "programTitle": "Ram Trucks Postgame",
@@ -48,6 +48,182 @@
       "programType": "Sports event",
       "genre": "Football",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-01_EP067927100001_117854334772_2026-12-19T07:48:50Z_GNLZZGG003QWBGZ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ram Trucks Postgame",
+      "episodeTitle": "",
+      "description": "Football post-game analysis and highlights.",
+      "scheduledDate": 1798850400000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH067927340000_117764727389_2022-06-17T23:55:58Z_p21366197_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football Scoreboard",
+      "episodeTitle": "",
+      "description": "Highlights and up to the minute scores during the college football season, with a look at the major storylines in the competition.",
+      "scheduledDate": 1798851000000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH033268260000_112437273027_2019-12-21T18:40:07Z_p629287_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football Kickoff Show",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798851600000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH041355040000_117764727387_2021-12-22T06:17:00Z_p8227294_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "CFP Quarterfinal at the Rose Bowl",
+      "episodeTitle": "Wake Forest vs. Texas",
+      "description": "From the Rose Bowl in Pasadena, Calif.",
+      "scheduledDate": 1798852200000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_EP067927200001_117854403658_2026-12-20T04:44:54Z_GNLZZGG003QZ7TN/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ram Trucks Postgame",
+      "episodeTitle": "",
+      "description": "Football post-game analysis and highlights.",
+      "scheduledDate": 1798864800000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH067927340000_117764727389_2022-06-17T23:55:58Z_p21366197_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter With Scott Van Pelt",
+      "episodeTitle": "",
+      "description": "Scott Van Pelt presents the day in sport through his unique perspective with highlights, special guests and his One Big Thing commentary.",
+      "scheduledDate": 1798865400000,
+      "duration": 70,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH034580420000_117646340444_2017-02-22T22:01:00Z_p13816005_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798869600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Illawarra Hawks vs Cairns Taipans",
+      "description": "",
+      "scheduledDate": 1798871400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_EP029269500965_117764727107_2023-12-12T18:02:31Z_p26309247_tb2_h8_ag/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Adelaide 36ers vs South East Melbourne Phoenix",
+      "description": "From Adelaide Entertainment Centre in Hindmarsh, South Australia, Australia.",
+      "scheduledDate": 1798878600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH029269500000_117486217003_2023-10-31T00:13:32Z_p14448104_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Milwaukee Bucks vs Philadelphia 76ers",
+      "description": "From Fiserv Forum in Milwaukee.",
+      "scheduledDate": 1798885800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_EP033458715684_117764727074_2026-09-03T04:46:21Z_GNLZZGG003MBJ79/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "CFP Quarterfinal at the Rose Bowl",
+      "episodeTitle": "Wake Forest vs. Texas",
+      "description": "From the Rose Bowl in Pasadena, Calif.",
+      "scheduledDate": 1798893000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_EP067927200001_117854403658_2026-12-20T04:44:54Z_GNLZZGG003QZ7TN/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Blitz",
+      "episodeTitle": "Best of 2026",
+      "description": "Highlights and all the action from the National Football League.",
+      "scheduledDate": 1798900200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Family, Football, News, Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH060667300000_117472121948_2022-09-12T05:46:51Z_p22911383_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "Best of 2026",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798902000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SC: Top Plays of 2026",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798903800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, News",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH067822810000_117648875047_2026-11-27T06:47:27Z_p34669245_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "",
+      "episodeTitle": "Being Ben",
+      "description": "ESPN presents in-depth stories relating to American and international sports, featuring some of the biggest names in the field.",
+      "scheduledDate": 1798905600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Newsmagazine",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_SH033308270000_117817216684_2019-10-17T14:20:31Z_p229472_i_h10_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Wisconsin vs. Oklahoma",
+      "description": "From Camping World Stadium in Orlando, Fla.",
+      "scheduledDate": 1798909200000,
+      "duration": 210,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_EP064738033786_117852907295_2026-12-15T03:49:58Z_GNLZZGG003LV03T/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "channel": "FSS",
+  "date": "2027-01-03",
+  "source": "kayo",
+  "fetchedAt": 1798694515433,
+  "fetchedAtIST": "31/12/2026, 10:51:55 am",
+  "events": [
+    {
+      "programTitle": "Darts",
+      "episodeTitle": "William Hill World Darts Championship - Semi-finals",
+      "description": "Covering of all the action from darts events around the world.",
+      "scheduledDate": 1798918200000,
+      "duration": 240,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2027-01-02_SH032967320000_117689603952_2024-10-04T13:14:55Z_p644283_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "30 Years of the PDC World Championships",
+      "episodeTitle": "Peter Wright, Double Champ",
+      "description": "Peter Wright broke into the darts world by reaching the 2014 World Championship final. However, he had to wait six years before finally getting his hands on the coveted Sid Waddell Trophy.",
+      "scheduledDate": 1798932600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Darts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103081_2027-01-02_EP049576240009_117639580492_2023-11-22T14:43:33Z_p26072307_e_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}
