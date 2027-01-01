@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2027-01-02",
   "source": "kayo",
-  "fetchedAt": 1798766032264,
-  "fetchedAtIST": "1/1/2027, 6:43:52 am",
+  "fetchedAt": 1798805699073,
+  "fetchedAtIST": "1/1/2027, 5:44:59 pm",
   "events": [
     {
       "programTitle": "NFL Football",
@@ -157,7 +157,7 @@
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP067926300001_117899856292_2026-12-19T22:44:54Z_GNLZZGG003QXR5L/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP067926300001_117916561341_2027-01-01T02:50:42Z_GNLZZGG0040CQKW/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "WNBL",
@@ -249,14 +249,14 @@
     },
     {
       "programTitle": "College Basketball",
-      "episodeTitle": "Tennessee vs Vanderbilt",
-      "description": "From Thompson-Boling Arena in Knoxville, Tenn.",
+      "episodeTitle": "Iowa State vs Arizona",
+      "description": "From Hilton Coliseum in Ames, Iowa.",
       "scheduledDate": 1798909200000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Basketball",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP066460662983_117899047949_2026-10-28T20:18:02Z_GNLZZGG003VJ8GC/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103360_2027-01-02_EP066460663068_117897519387_2026-12-16T21:01:22Z_GNLZZGG003Q3CRF/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
