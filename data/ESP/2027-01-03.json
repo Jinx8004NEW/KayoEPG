@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2027-01-03",
   "source": "kayo",
-  "fetchedAt": 1798732894571,
-  "fetchedAtIST": "31/12/2026, 9:31:34 pm",
+  "fetchedAt": 1798766032258,
+  "fetchedAtIST": "1/1/2027, 6:43:52 am",
   "events": [
     {
       "programTitle": "College Football",
@@ -15,6 +15,138 @@
       "programType": "Sports event",
       "genre": "Playoff sports, Football",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-02_EP064738033787_117852979176_2026-12-11T13:59:17Z_GNLZZGG003L9Y0K/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Bad Beats",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1798934400000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Gaming",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_SH040518500000_117794988697_2021-10-05T15:17:13Z_p20777822_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "Best of 2026",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798936200000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Chicago Bulls vs Los Angeles Lakers",
+      "description": "From the United Center in Chicago.",
+      "scheduledDate": 1798938000000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_EP030658785971_117898729476_2026-09-03T04:50:57Z_GNLZZGG003MBNQ6/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Ball or Nothin'",
+      "episodeTitle": "",
+      "description": "Freddy and Nick unpack NBA playoff storylines, Australian players in the league, sneakers and broader basketball culture with lively banter and sharp takes.",
+      "scheduledDate": 1798947000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_SH066608350000_117472876891_2026-10-23T07:25:17Z_p34357847_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "New Zealand Breakers vs Perth Wildcats",
+      "description": "From Spark Arena in Auckland, Auckland, New Zealand.",
+      "scheduledDate": 1798948800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_EP029269501293_112101003745_2025-12-10T19:53:12Z_GNLZZGG002N4VF0/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBL",
+      "episodeTitle": "Brisbane Bullets vs Melbourne United",
+      "description": "From Gold Coast Sports and Leisure Centre in Carrara, Queensland, Australia.",
+      "scheduledDate": 1798956000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_SH029269500000_117486217003_2023-10-31T00:13:32Z_p14448104_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NBA Basketball",
+      "episodeTitle": "Chicago Bulls vs Los Angeles Lakers",
+      "description": "From the United Center in Chicago.",
+      "scheduledDate": 1798963200000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Basketball",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_EP030658785971_117898729476_2026-09-03T04:50:57Z_GNLZZGG003MBNQ6/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Wisconsin vs. Oklahoma",
+      "description": "From Camping World Stadium in Orlando, Fla.",
+      "scheduledDate": 1798970400000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_EP064738033786_117852907295_2026-12-15T03:49:58Z_GNLZZGG003LV03T/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "College Football",
+      "episodeTitle": "Louisiana Tech vs. Memphis",
+      "description": "From Gerald J. Ford Stadium in Dallas.",
+      "scheduledDate": 1798977600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Playoff sports, Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_EP064738033787_117852979176_2026-12-11T13:59:17Z_GNLZZGG003L9Y0K/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SportsCenter",
+      "episodeTitle": "",
+      "description": "The team deliver the latest news, highlights, and inside information from the wide world of sports, as well as trending topics across social media platforms.",
+      "scheduledDate": 1798984800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "News, Sports talk",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_SH033259060000_117229511372_2018-04-18T10:39:00Z_p186674_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Sunday NFL Countdown",
+      "episodeTitle": "",
+      "description": "Samantha Ponder, with a team of analysts, introduces the features and directs the storylines associated with the day's games.",
+      "scheduledDate": 1798988400000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_SH033308210000_117802268568_2019-09-06T20:20:11Z_p924452_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Carolina Panthers vs Seattle Seahawks",
+      "description": "From Bank of America Stadium in Charlotte, N.C.",
+      "scheduledDate": 1798999200000,
+      "duration": 180,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_EP029371132074_117905604158_2026-07-15T07:37:03Z_GNLZZGG0039QLFY/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

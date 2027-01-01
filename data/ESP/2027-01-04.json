@@ -1,0 +1,31 @@
+{
+  "channel": "ESP",
+  "date": "2027-01-04",
+  "source": "kayo",
+  "fetchedAt": 1798766032259,
+  "fetchedAtIST": "1/1/2027, 6:43:52 am",
+  "events": [
+    {
+      "programTitle": "ESPN FC Shorts",
+      "episodeTitle": "Vinnie Jones & The Crazy Gang - A Different Era of Football",
+      "description": "Presents top football highlights in YouTube Shorts.",
+      "scheduledDate": 1799010000000,
+      "duration": 25,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Soccer",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_SH046564100000_117764727232_2023-05-17T15:16:11Z_p24027877_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "NFL Football",
+      "episodeTitle": "Chicago Bears vs Detroit Lions",
+      "description": "From Soldier Field in Chicago.",
+      "scheduledDate": 1799011500000,
+      "duration": 185,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103358_2027-01-03_EP029371132078_117904149462_2026-07-15T07:35:42Z_GNLZZGG0039QEBF/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    }
+  ]
+}

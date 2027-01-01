@@ -1,306 +1,273 @@
 {
   "channel": "FAF",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "kayo",
-  "fetchedAt": 1798732894497,
-  "fetchedAtIST": "31/12/2026, 9:31:34 pm",
+  "fetchedAt": 1798766032214,
+  "fetchedAtIST": "1/1/2027, 6:43:52 am",
   "events": [
     {
       "programTitle": "To Be Announced",
       "episodeTitle": "",
       "description": "The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.",
-      "scheduledDate": 1798660800000,
+      "scheduledDate": 1798747200000,
       "duration": 240,
       "parentalRating": "",
       "programType": "TBA",
       "genre": "Special, Entertainment",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-30_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH027575020000_117624250153_2021-11-15T14:36:19Z_p514472_b_h8_dp/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFL Women's Premiership",
-      "episodeTitle": "Gold Coast SUNS vs St. Kilda Saints",
-      "description": "From People First Stadium in Gold Coast, Queensland, Australia.",
-      "scheduledDate": 1798662600000,
+      "episodeTitle": "Richmond Tigers vs Geelong Cats",
+      "description": "From IKON Park in Melbourne, Victoria, Australia.",
+      "scheduledDate": 1798749000000,
       "duration": 90,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-30_EP029247970801_117770348737_2026-07-21T00:18:09Z_GNLZZGG003BVG3H/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_EP029247970803_116235716768_2026-07-24T02:50:30Z_GNLZZGG003CC07H/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFL Mini",
-      "episodeTitle": "Round 9: North Melbourne Kangaroos vs Sydney Swans",
+      "episodeTitle": "Round 9: Geelong Cats v Collingwood Magpies",
       "description": "Condensed highlights, reaction and analysis of the biggest sport stories from Australia and around the world.",
-      "scheduledDate": 1798668000000,
+      "scheduledDate": 1798754400000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-30_SH042238570000_104529301600_2022-03-07T04:36:21Z_p21759801_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH042238570000_104529301600_2022-03-07T04:36:21Z_p21759801_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFL Mini",
-      "episodeTitle": "Round 9: Greater Western Sydney Giants v Essendon Bombers",
+      "episodeTitle": "Round 9: Melbourne Demons v West Coast Eagles",
       "description": "Condensed highlights, reaction and analysis of the biggest sport stories from Australia and around the world.",
-      "scheduledDate": 1798669200000,
+      "scheduledDate": 1798755600000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-30_SH042238570000_104529301600_2022-03-07T04:36:21Z_p21759801_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH042238570000_104529301600_2022-03-07T04:36:21Z_p21759801_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFL Mini",
-      "episodeTitle": "Round 9: Gold Coast Suns v St Kilda Saints",
+      "episodeTitle": "Round 9: Richmond Tigers v Adelaide Crows",
       "description": "Condensed highlights, reaction and analysis of the biggest sport stories from Australia and around the world.",
-      "scheduledDate": 1798670400000,
+      "scheduledDate": 1798756800000,
       "duration": 20,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-30_SH042238570000_104529301600_2022-03-07T04:36:21Z_p21759801_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH042238570000_104529301600_2022-03-07T04:36:21Z_p21759801_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "1998 Round 10: West Coast v Western Bulldogs",
+      "episodeTitle": "1994 Round 16: Richmond Tigers vs Footscray",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798671600000,
+      "scheduledDate": 1798758000000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-30_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Footy Legends",
-      "episodeTitle": "Daniher",
+      "episodeTitle": "Sloane",
       "description": "Australian footy icons revisit iconic matches, career triumphs and life beyond the game.",
-      "scheduledDate": 1798678800000,
+      "scheduledDate": 1798765200000,
       "duration": 150,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH067028820000_117792819825_2026-11-07T07:34:59Z_p34564338_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH067028820000_117792819825_2026-11-07T07:34:59Z_p34564338_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "2007 Round 5: Fremantle v Adelaide",
+      "episodeTitle": "2007 Essendon v Melbourne",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798687800000,
+      "scheduledDate": 1798774200000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "2018 Round 20: Hawthorn Hawks vs Essendon Bombers",
+      "episodeTitle": "2018 Round 20: Sydney Swans vs Collingwood Magpies",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798695000000,
+      "scheduledDate": 1798781400000,
       "duration": 120,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "2018 Grand Final: West Coast v Collingwood",
+      "episodeTitle": "1994 Preliminary Final: Geelong Cats v North Melbourne Kangaroos",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798702200000,
-      "duration": 125,
+      "scheduledDate": 1798788600000,
+      "duration": 120,
       "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "programType": "Sports non-event",
+      "genre": "Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Open Mike Top 30",
-      "episodeTitle": "Jim Stynes",
+      "episodeTitle": "Alan Stoneham",
       "description": "Respected AFL journalist Mike Sheahan takes a trip down memory lane with his top 30 interviews with legends of the game.",
-      "scheduledDate": 1798709400000,
+      "scheduledDate": 1798795800000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Series",
       "genre": "Australian rules football, Interview",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH038194500000_116256540148_2021-04-06T05:16:45Z_p19742105_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Open Mike Top 30",
-      "episodeTitle": "Jim Stynes",
-      "description": "Respected AFL journalist Mike Sheahan takes a trip down memory lane with his top 30 interviews with legends of the game.",
-      "scheduledDate": 1798709700000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Series",
-      "genre": "Australian rules football, Interview",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH038194500000_117792819564_2021-04-06T05:16:45Z_p19742105_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH038194500000_117792819564_2021-04-06T05:16:45Z_p19742105_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "2014: Essendon Bombers v West Coast Eagles",
+      "episodeTitle": "2014 Round 23: Sydney v Richmond",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798711200000,
+      "scheduledDate": 1798797600000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "2014: Essendon Bombers v West Coast Eagles",
+      "episodeTitle": "2014: Western Bulldogs v Greater Western Sydney Giants",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798711500000,
-      "duration": 29,
-      "parentalRating": "",
-      "programType": "Sports event",
-      "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Classic AFL",
-      "episodeTitle": "2014 Round 23: Carlton Blues v Essendon Bombers",
-      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798713000000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Classic AFL",
-      "episodeTitle": "2014 Round 23: Carlton Blues v Essendon Bombers",
-      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798713240000,
-      "duration": 26,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Classic AFL",
-      "episodeTitle": "Best Games Ever: 2015 Round 16, Adelaide Crows vs Port Adelaide Power",
-      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798714800000,
+      "scheduledDate": 1798799400000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "2024 Round 14: North Melbourne v Collingwood",
+      "episodeTitle": "Best Games Ever: 2016 Preliminary Final, Greater Western Sydney Giants vs Western Bulldogs",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798716600000,
+      "scheduledDate": 1798801200000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "Classic AFL",
-      "episodeTitle": "1970 Grand Final: Collingwood vs Carlton",
+      "episodeTitle": "2024 Round 17: Greater Western Sydney Giants v Carlton",
       "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
-      "scheduledDate": 1798718400000,
-      "duration": 30,
-      "parentalRating": "",
-      "programType": "Sports non-event",
-      "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
-    },
-    {
-      "programTitle": "Classic AFL",
-      "episodeTitle": "Mini Match: 2017 Grand Final Adelaide v Richmond",
-      "description": "Victory is sweet at the best of times but especially when it's against the odds. A look at the biggest AFL upsets.",
-      "scheduledDate": 1798720200000,
+      "scheduledDate": 1798803000000,
       "duration": 30,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Classic sport event, Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "1972 GF RIC v CAR",
+      "description": "Relive the action behind the 1972 grand final match between Carlton Football Club and Richmond Football Club.",
+      "scheduledDate": 1798804800000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Classic AFL",
+      "episodeTitle": "Mini Match: 2018 Grand Final West Coast v Collingwood",
+      "description": "Condensed highlights and a look back at full replays of some of the greatest encounters from the Australian Football League.",
+      "scheduledDate": 1798806600000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Australian rules football",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH028096630000_102142641835_2018-11-27T09:00:00Z_p14740563_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFLW Mini",
-      "episodeTitle": "Geelong v St Kilda",
+      "episodeTitle": "Melbourne v Greater Western Sydney",
       "description": "Condensed highlights of some of the greatest encounters from the AFL Women's competition.",
-      "scheduledDate": 1798722000000,
+      "scheduledDate": 1798808400000,
       "duration": 15,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFLW Mini",
-      "episodeTitle": "Brisbane Lions vs North Melbourne Kangaroos",
+      "episodeTitle": "Carlton vs Adelaide Crows",
       "description": "Condensed highlights of some of the greatest encounters from the AFL Women's competition.",
-      "scheduledDate": 1798722900000,
+      "scheduledDate": 1798809300000,
       "duration": 15,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFLW Mini",
-      "episodeTitle": "Sydney Swans vs Essendon",
+      "episodeTitle": "Melbourne v Greater Western Sydney",
       "description": "Condensed highlights of some of the greatest encounters from the AFL Women's competition.",
-      "scheduledDate": 1798723800000,
+      "scheduledDate": 1798810200000,
       "duration": 15,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFLW Mini",
-      "episodeTitle": "Collingwood Magpies v Fremantle Dockers",
+      "episodeTitle": "Greater Western Sydney Giants vs Port Adelaide",
       "description": "Condensed highlights of some of the greatest encounters from the AFL Women's competition.",
-      "scheduledDate": 1798724700000,
+      "scheduledDate": 1798811100000,
       "duration": 15,
       "parentalRating": "",
       "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH038251630000_111269523232_2025-10-16T04:55:13Z_p19768743_b_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
-      "programTitle": "AFL",
-      "episodeTitle": "Collingwood vs Hawthorn",
-      "description": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia.",
-      "scheduledDate": 1798725600000,
+      "programTitle": "AFL Mini",
+      "episodeTitle": "Round 8: Adelaide Crows v Port Adelaide Power",
+      "description": "At the Adelaide Oval, the Crows and Power face off in a high-stakes showdown.",
+      "scheduledDate": 1798812000000,
       "duration": 150,
       "parentalRating": "",
-      "programType": "Sports event",
+      "programType": "Sports non-event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_EP029151671291_111353623203_2026-03-11T04:33:58Z_GNLZZGG0030GY4N/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_SH042238570000_104529301600_2022-03-07T04:36:21Z_p21759801_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFL Women's Premiership",
-      "episodeTitle": "Carlton Blues vs Hawthorn Hawks",
-      "description": "From IKON Park in Melbourne, Victoria, Australia.",
-      "scheduledDate": 1798734600000,
+      "episodeTitle": "GWS GIANTS vs Essendon Bombers",
+      "description": "From Henson Park in Marrickville, New South Wales, Australia.",
+      "scheduledDate": 1798821000000,
       "duration": 90,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_EP029247970802_116235717939_2026-07-24T02:50:48Z_GNLZZGG003CC40Z/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_EP029247970804_117794988742_2026-07-24T02:50:05Z_GNLZZGG003CC494/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     },
     {
       "programTitle": "AFL",
-      "episodeTitle": "Western Bulldogs vs Fremantle",
+      "episodeTitle": "Essendon vs Brisbane Lions",
       "description": "From Marvel Stadium in Melbourne, Australia.",
-      "scheduledDate": 1798740000000,
+      "scheduledDate": 1798826400000,
       "duration": 150,
       "parentalRating": "",
       "programType": "Sports event",
       "genre": "Australian rules football",
-      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2026-12-31_EP029151671292_111353623262_2026-03-21T02:49:11Z_GNLZZGG0031G34M/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103064_2027-01-01_EP029151671294_117794988799_2026-03-21T02:54:09Z_GNLZZGG0031FK3C/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
