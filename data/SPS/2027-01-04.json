@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2027-01-04",
   "source": "kayo",
-  "fetchedAt": 1798840753978,
-  "fetchedAtIST": "2/1/2027, 3:29:13 am",
+  "fetchedAt": 1798866559149,
+  "fetchedAtIST": "2/1/2027, 10:39:19 am",
   "events": [
     {
       "programTitle": "Supercars Mini",
@@ -59,6 +59,204 @@
       "programType": "Sports non-event",
       "genre": "Bull riding",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-03_SH050286490000_114115084943_2021-05-20T02:26:11Z_p12888727_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "SailGP Highlights",
+      "episodeTitle": "Brazil",
+      "description": "Highlights from Round 5 as the SailGP heads to Rio de Janeiro for the first time.",
+      "scheduledDate": 1799020800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sailing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH039043160000_117844681384_2026-12-30T12:00:44Z_p17178369_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "British Superbike Championship Highlights",
+      "episodeTitle": "Round 4: Snetterton",
+      "description": "The British Superbike Championship heads to Snetterton for Round 4. Standings leader Kyle Ryde aims to defend his advantage against a hard-charging Scott Redding.",
+      "scheduledDate": 1799024400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Sports talk, Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH048348510000_95139729292_2022-06-29T15:47:12Z_p600954_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "FIM Speedway Grand Prix Series",
+      "episodeTitle": "Round 3-4: Great Britain",
+      "description": "Professional riders compete in a motorcycle speedway racing competition organised by the International Motorcycling Federation (FIM) to emerge victorious and win the coveted title.",
+      "scheduledDate": 1799028000000,
+      "duration": 55,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Motorcycle",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_EP052529490014_117802268589_2026-06-11T23:05:30Z_p33305071_e_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "F2: Chasing the Dream",
+      "episodeTitle": "GP Spielberg",
+      "description": "Follows the journey of professional racers as they compete for the F2 championship, and highlights some of the best moments from the races.",
+      "scheduledDate": 1799031300000,
+      "duration": 15,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Documentary, Auto racing, Motorsports",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH047243960000_115599099178_2026-03-19T09:26:17Z_p18049858_i_h10_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Formula 1",
+      "episodeTitle": "Archive: 2021 Abu Dhabi Grand Prix",
+      "description": "Highlights from Formula 1 racing around the world.",
+      "scheduledDate": 1799032200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Motorsports, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH032875880000_117928934311_2026-03-02T13:06:35Z_p9525921_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Porsche Carrera Cup Highlights",
+      "episodeTitle": "Round 2: Darwin",
+      "description": "Highlights and all the excitement from the Porsche Carrera Cup Australia Championship, taking place on the many exhilarating circuits around Australia.",
+      "scheduledDate": 1799035800000,
+      "duration": 55,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH028104900000_104205968067_2018-04-17T14:01:00Z_p14745524_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "International Brawling Championship",
+      "episodeTitle": "Highlights: IBC01",
+      "description": "Step inside the raw and uncompromising world of underground fight culture.",
+      "scheduledDate": 1799039100000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Mixed martial arts",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH065139570000_115084805497_2026-10-16T21:52:11Z_p33539447_i_h8_ac/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Moto2 GP Racing",
+      "episodeTitle": "Petronas Grand Prix of Malaysia",
+      "description": "From Petronas Sepang International Circuit in Sepang, Malaysia.",
+      "scheduledDate": 1799040900000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_EP046925380401_117837072600_2026-10-28T11:23:49Z_GNLZZGG003VDE1V/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Highlights",
+      "episodeTitle": "Dunlop Series: Perth",
+      "description": "Highlights from the V8 Supercars racing series from each round from tracks across Australia and New Zealand.",
+      "scheduledDate": 1799044500000,
+      "duration": 55,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Motorsports",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH028105410000_117587457843_2025-02-24T11:53:36Z_p14745625_i_h11_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Championship",
+      "episodeTitle": "ITM Christchurch Super 440, Race 10",
+      "description": "Supercars compete in a series across Australia and New Zealand.",
+      "scheduledDate": 1799047800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH027326760000_116247062376_2026-08-07T01:36:07Z_p522547_i_h10_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Championship",
+      "episodeTitle": "ITM Christchurch Super 440, Race 11",
+      "description": "Supercars compete in a series across Australia and New Zealand.",
+      "scheduledDate": 1799051400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH027326760000_116247062376_2026-08-07T01:36:07Z_p522547_i_h10_ad/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "Malaysia Grand Prix, Sprint Race",
+      "description": "From Sepang International Circuit in Selangor, Malaysia.",
+      "scheduledDate": 1799055000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH028104880000_116227569555_2025-04-17T20:03:48Z_p445587_i_h8_ae/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "MotoGP Racing",
+      "episodeTitle": "Petronas Grand Prix of Malaysia",
+      "description": "From Petronas Sepang International Circuit in Sepang, Malaysia.",
+      "scheduledDate": 1799056800000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Motorcycle racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_EP028104881600_117837072599_2026-10-28T11:23:05Z_GNLZZGG003VDYSB/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Snooker",
+      "episodeTitle": "Championship League Snooker Invitational: Day 5, Session 1",
+      "description": "Coverage of action from snooker games around the world.",
+      "scheduledDate": 1799060400000,
+      "duration": 270,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Snooker",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH033377910000_100534249538_2024-06-05T11:13:33Z_p489879_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Mini",
+      "episodeTitle": "Melbourne: Race 4",
+      "description": "Australia's premier touring car racing competition, known for high-powered V8 machines and intense, close-quarters racing.",
+      "scheduledDate": 1799076600000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH035786470000_105377021933_2020-08-20T08:30:31Z_p18624449_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Mini",
+      "episodeTitle": "Melbourne SuperSprint: Race 5",
+      "description": "The cars hit the Albert Park streets for Race 5, with championship leader Matt Payne starting on pole.",
+      "scheduledDate": 1799077800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH035786470000_105377021933_2020-08-20T08:30:31Z_p18624449_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Supercars Mini",
+      "episodeTitle": "Melbourne SuperSprint: Race 6",
+      "description": "The Supercars hit the streets of Albert Park for Race Six. Broc Feeney starts on pole leading a Ford front-row lockout ahead of Aaron Cameron.",
+      "scheduledDate": 1799079000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Auto racing",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH035786470000_105377021933_2020-08-20T08:30:31Z_p18624449_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Snooker",
+      "episodeTitle": "Championship League Snooker Invitational: Day 5, Session 2",
+      "description": "Coverage of action from snooker games around the world.",
+      "scheduledDate": 1799080200000,
+      "duration": 270,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Snooker",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103078_2027-01-04_SH033377910000_100534249538_2024-06-05T11:13:33Z_p489879_i_h8_ah/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

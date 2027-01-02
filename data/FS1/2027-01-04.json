@@ -2,8 +2,8 @@
   "channel": "FS1",
   "date": "2027-01-04",
   "source": "kayo",
-  "fetchedAt": 1798840753958,
-  "fetchedAtIST": "2/1/2027, 3:29:13 am",
+  "fetchedAt": 1798866559125,
+  "fetchedAtIST": "2/1/2027, 10:39:19 am",
   "events": [
     {
       "programTitle": "Test Wrap",
@@ -81,6 +81,193 @@
       "programType": "Sports event",
       "genre": "Cricket",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-03_EP029804992086_117887709465_2026-12-30T07:45:58Z_GNLZZGG003EXNFE/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "The Big Break",
+      "episodeTitle": "Australia vs New Zealand, 4th Test Day 1",
+      "description": "A panel of experts, including former players, dissect cricket results, offering insight into all aspects of the game.",
+      "scheduledDate": 1799026200000,
+      "duration": 40,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Sports talk, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH034008090000_117831817986_2025-11-20T06:07:29Z_p17754052_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "4th Test, Day 1 Session 2: Australia vs. New Zealand",
+      "description": "Coverage of Test cricket matches contested by international teams.",
+      "scheduledDate": 1799028600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_EP029804992087_117887709307_2026-12-30T07:45:37Z_GNLZZGG003EXN7X/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "The Tea Break",
+      "episodeTitle": "Australia vs New Zealand, 4th Test Day 1",
+      "description": "Join our commentary team as they re-cap the day's play and analyse all the action.",
+      "scheduledDate": 1799035800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH034094570000_112570766596_2025-11-20T06:26:39Z_p17650797_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "4th Test, Day 1 Session 3: Australia vs. New Zealand",
+      "description": "Coverage of Test cricket matches contested by international teams.",
+      "scheduledDate": 1799037000000,
+      "duration": 150,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_EP029804992088_117887709631_2026-12-30T07:46:23Z_GNLZZGG003EXNSZ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Melbourne Stars vs Melbourne Renegades",
+      "description": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia.",
+      "scheduledDate": 1799046000000,
+      "duration": 195,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_EP029260530780_117772170900_2026-11-27T16:56:33Z_GNLZZGG003K8JZF/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "Perth Scorchers vs Brisbane Heat",
+      "description": "From RAC Arena in Perth, Western Australia, Australia.",
+      "scheduledDate": 1799057700000,
+      "duration": 195,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_EP029260530781_117772212628_2026-11-27T16:56:46Z_GNLZZGG003K8JKM/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Big Bash League",
+      "episodeTitle": "",
+      "description": "Coverage of matches from the Big Bash League.",
+      "scheduledDate": 1799069400000,
+      "duration": 10,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH029260530000_116785705516_2023-12-07T06:34:18Z_p13610893_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Stars vs Melbourne Renegades",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1799070000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test Day 1",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1799071200000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH031158690000_117887398292_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Stars vs Melbourne Renegades",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1799074800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "4th Test, Day 1: Australia vs New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1799076000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH033446590000_117821819587_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Perth Scorchers vs Brisbane Heat",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1799077200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Day",
+      "episodeTitle": "Australia vs New Zealand, 3rd Test Day 1",
+      "description": "A look at some of the highlights from the recent test match play, with an analysis of some of the best moments.",
+      "scheduledDate": 1799078400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH031158690000_117887398292_2024-01-19T05:13:15Z_p16331760_i_h10_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2019/20 2nd Test, Australia v New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1799082000000,
+      "duration": 30,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH033446590000_117821819587_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Melbourne Stars vs Melbourne Renegades",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1799083800000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "4th Test, Day 1: Australia vs New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1799085000000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH033446590000_117821819587_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "BBL Minis",
+      "episodeTitle": "Perth Scorchers vs Brisbane Heat",
+      "description": "Highlights and all the action from another thrilling season of the Big Bash League.",
+      "scheduledDate": 1799086200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Classic sport event, Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103068_2027-01-04_SH049556170000_117571279363_2023-12-11T03:13:32Z_p26275540_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }

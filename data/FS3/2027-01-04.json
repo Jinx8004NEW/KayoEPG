@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2027-01-04",
   "source": "kayo",
-  "fetchedAt": 1798840753965,
-  "fetchedAtIST": "2/1/2027, 3:29:13 am",
+  "fetchedAt": 1798866559134,
+  "fetchedAtIST": "2/1/2027, 10:39:19 am",
   "events": [
     {
       "programTitle": "TGL Golf",
@@ -37,6 +37,138 @@
       "programType": "Sports event",
       "genre": "Golf",
       "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-03_EP054857450060_117874892881_2026-12-30T22:47:06Z_GNLZZGG003EYV6X/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "3rd Test, Day 1: South Africa v England",
+      "description": "Cape Town is the venue for the third and final Test between South Africa and England as day one at Newlands gets underway.",
+      "scheduledDate": 1799022600000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_SH033446590000_117821819587_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Women's Super Smash",
+      "episodeTitle": "Canterbury Magicians vs. Otago Sparks",
+      "description": "Action from the domestic Twenty20 women's cricket competition in New Zealand.",
+      "scheduledDate": 1799023800000,
+      "duration": 190,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_SH067977490000_117842894786_2023-11-15T13:44:17Z_p19409041_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "2019/20 2nd Test, Australia v New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1799035200000,
+      "duration": 35,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_SH033446590000_117821819587_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Super Smash T20 Cricket",
+      "episodeTitle": "Canterbury Kings vs. Otago Volts",
+      "description": "From Hagley Oval in Christchurch, Canterbury, New Zealand.",
+      "scheduledDate": 1799037300000,
+      "duration": 215,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_EP041036210171_117877950196_2026-12-22T07:46:20Z_GNLZZGG003Y41F9/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "Test Cricket",
+      "episodeTitle": "4th Test, Day 1: Australia vs New Zealand",
+      "description": "Coverage from a Test match, a contest between two international teams played over five days.",
+      "scheduledDate": 1799050200000,
+      "duration": 20,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Cricket, Classic sport event",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_SH033446590000_117821819587_2023-09-29T14:53:53Z_p8163404_i_h8_ab/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "PGA Tour Specials",
+      "episodeTitle": "Season in Review",
+      "description": "Moments from the season.",
+      "scheduledDate": 1799051400000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Series",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_SH042951570000_117628250973_2021-12-21T11:37:11Z_p21254737_i_h10_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 Masters Official Film",
+      "episodeTitle": "",
+      "description": "",
+      "scheduledDate": 1799055000000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Special",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_SH067700830000_117472995026_2026-11-23T21:26:29Z_p32845152_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "2026 The Open Official Film",
+      "episodeTitle": "",
+      "description": "Relive an unforgettable week at the Royal Birkdale Golf Club.",
+      "scheduledDate": 1799058600000,
+      "duration": 60,
+      "parentalRating": "",
+      "programType": "Sports non-event",
+      "genre": "Special, Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_SH066540960000_117521784805_2026-10-31T07:20:24Z_p34323455_i_h8_aa/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "TGL Golf",
+      "episodeTitle": "The Bay Golf Club vs New York Golf Club",
+      "description": "From SoFi Center in Palm Beach Gardens, Fla.",
+      "scheduledDate": 1799062200000,
+      "duration": 90,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_EP054857450060_117874892881_2026-12-30T22:47:06Z_GNLZZGG003EYV6X/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "BMW Australian PGA Championship, First Round",
+      "description": "From The Lakes Golf Club in Sydney.",
+      "scheduledDate": 1799067600000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_EP040914080741_117472995517_2026-11-24T19:34:49Z_GNLZZGG003ZYMFJ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "BMW Australian PGA Championship, Second Round",
+      "description": "From The Lakes Golf Club in Sydney.",
+      "scheduledDate": 1799074800000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_EP040914080742_117472995324_2026-11-24T19:34:33Z_GNLZZGG003ZYM9F/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
+    },
+    {
+      "programTitle": "DP World Tour Golf",
+      "episodeTitle": "BMW Australian PGA Championship, Third Round",
+      "description": "From The Lakes Golf Club in Sydney.",
+      "scheduledDate": 1799082000000,
+      "duration": 120,
+      "parentalRating": "",
+      "programType": "Sports event",
+      "genre": "Golf",
+      "imageUrl": "https://image.discovery.indazn.com/jp/v3/jp/none/103070_2027-01-04_EP040914080743_117472995301_2026-11-24T19:34:43Z_GNLZZGG003ZYMCZ/fill/none/top/none/80/1920/1080/webp/image?brand=kayo"
     }
   ]
 }
